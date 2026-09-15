@@ -26,7 +26,7 @@ For anything related to evaluation, deployment questions, pricing (there is none
   <div class="card">
     <h3>Technical support</h3>
     <p>Already running Stratum Gateway? Send us your version (visible in the panel under <em>System → About</em>) and a description of what you're seeing.</p>
-    <a href="mailto:info@stratumfw.com?subject=Stratum%20Support" class="card-link">Request support →</a>
+    <a href="mailto:support@stratumfw.com?subject=Stratum%20Support" class="card-link">Request support →</a>
   </div>
 
   <div class="card">
@@ -38,7 +38,7 @@ For anything related to evaluation, deployment questions, pricing (there is none
   <div class="card">
     <h3>Security disclosures</h3>
     <p>If you've found a vulnerability in Stratum Gateway, please disclose responsibly. Include reproduction steps and affected version. We take these seriously.</p>
-    <a href="mailto:info@stratumfw.com?subject=Security%20Disclosure" class="card-link">Report a vulnerability →</a>
+    <a href="mailto:support@stratumfw.com?subject=Security%20Disclosure" class="card-link">Report a vulnerability →</a>
   </div>
 
 </div>
