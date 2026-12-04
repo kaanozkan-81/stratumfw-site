@@ -62,5 +62,20 @@
     <p class="footer-cookie-note">
       {{ if eq .Site.Language.Lang "tr" }}Bu site çerez kullanmaz. Detaylar için <a href="/tr/legal/privacy/">Gizlilik Politikamıza</a> göz atın.{{ else }}This site does not use cookies. See our <a href="/legal/privacy/">Privacy Policy</a> for details.{{ end }}
     </p>
+    <!-- BEGIN STRATUM_PLUSCLOUDS_FOOTER -->
+    <div class="pc-footer-bar">
+      <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-footer-badge">
+        <span class="pc-ribbon-dot"></span>
+        <span>Powered by <strong>PlusClouds</strong></span>
+      </a>
+      <span>
+        {{ if eq .Site.Language.Lang "tr" }}
+          stratumfw.com, hotspot.stratumfw.com ve Stratum Backup sunucuları <a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#38BDF8;text-decoration:none;font-weight:600;">plusclouds.com</a> bulut altyapısında çalışır · <a href="/tr/plusclouds/" style="color:#FBBF24;text-decoration:none;font-weight:600;">Detaylar &rarr;</a>
+        {{ else }}
+          stratumfw.com, hotspot.stratumfw.com &amp; Stratum Backup servers run on <a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#38BDF8;text-decoration:none;font-weight:600;">plusclouds.com</a> · <a href="/plusclouds/" style="color:#FBBF24;text-decoration:none;font-weight:600;">Learn more &rarr;</a>
+        {{ end }}
+      </span>
+    </div>
+    <!-- END STRATUM_PLUSCLOUDS_FOOTER -->
   </div>
 </footer>

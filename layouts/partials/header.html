@@ -1,4 +1,25 @@
 <header class="site-header">
+  <!-- BEGIN STRATUM_PLUSCLOUDS_RIBBON -->
+  <div class="pc-top-ribbon">
+    <div class="pc-top-ribbon-inner">
+      <div class="pc-ribbon-left">
+        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-ribbon-pill">
+          <span class="pc-ribbon-dot"></span>
+          <span>Powered by <strong>PlusClouds</strong></span>
+        </a>
+        <span class="pc-ribbon-tagline">
+          {{ if eq .Site.Language.Lang "tr" }}stratumfw.com, hotspot.stratumfw.com ve Stratum Backup altyapısı PlusClouds bulut omurgasında barındırılmaktadır.{{ else }}stratumfw.com, hotspot.stratumfw.com &amp; Stratum Backup servers run on PlusClouds cloud infrastructure.{{ end }}
+        </span>
+      </div>
+      <div class="pc-ribbon-right">
+        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-ribbon-link">
+          {{ if eq .Site.Language.Lang "tr" }}Altyapıyı İncele &rarr;{{ else }}Infrastructure Story &rarr;{{ end }}
+        </a>
+        <a href="https://plusclouds.com" target="_blank" rel="noopener" class="pc-ribbon-ext">plusclouds.com ↗</a>
+      </div>
+    </div>
+  </div>
+  <!-- END STRATUM_PLUSCLOUDS_RIBBON -->
   <div class="wrap">
     <nav class="site-nav" aria-label="Main navigation">
       <a href="{{ .Site.Home.RelPermalink }}" class="brand">

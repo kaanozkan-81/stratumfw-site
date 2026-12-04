@@ -1,0 +1,411 @@
+{{ define "main" }}
+{{- $isTR := eq .Site.Language.Lang "tr" -}}
+<div class="pc-page-wrap">
+
+  <section class="pc-hero">
+    <div class="pc-container">
+      <div class="pc-hero-top">
+        <span class="pc-eyebrow-pill">
+          <span class="pc-ribbon-dot"></span>
+          Powered by PlusClouds · Altyapı &amp; Bulut Omurgası
+        </span>
+        {{- range .Translations -}}
+          <a href="{{ .RelPermalink }}" class="pc-lang-switch">
+            {{- if eq .Language.Lang "tr" -}}TR · Türkçe Oku{{- else -}}EN · Read in English{{- end -}}
+          </a>
+        {{- end -}}
+      </div>
+
+      {{ if $isTR }}
+        <h1>Stratum Ekosisteminin Sarsılmaz Dijital Omurgası: <span>PlusClouds</span></h1>
+        <p class="pc-hero-sub">
+          Siber güvenlikte kusursuzluk iddiası, yalnızca yazılımın satırlarında değil; o yazılımı dünyaya taşıyan, güncelleyen ve koruyan veri merkezinin asaletinde sınanır. Stratum ailesinin tüm kritik bulut kaleleri, gücünü <strong>PlusClouds</strong> mühendisliğinden alır.
+        </p>
+        <div class="pc-btn-row">
+          <a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-primary">cloud.plusclouds.com Bulut Paneli ↗</a>
+          <a href="https://plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-secondary">plusclouds.com Resmî Web Sitesi ↗</a>
+        </div>
+      {{ else }}
+        <h1>The Unyielding Cloud Backbone of the Stratum Ecosystem: <span>PlusClouds</span></h1>
+        <p class="pc-hero-sub">
+          In network security, engineering excellence is measured not only by the code running on the appliance, but by the resilience of the sovereign cloud fabric standing behind it. Every critical cloud pillar of the Stratum family is proudly powered by <strong>PlusClouds</strong>.
+        </p>
+        <div class="pc-btn-row">
+          <a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-primary">Open cloud.plusclouds.com Panel ↗</a>
+          <a href="https://plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-secondary">Visit plusclouds.com ↗</a>
+        </div>
+      {{ end }}
+    </div>
+  </section>
+
+  <div class="pc-container" style="padding: 0 24px;">
+
+    {{ if $isTR }}
+    <!-- BÖLÜM 1: AĞDALI / PRESTİJLİ STRATUM BARINDIRMA MANİFESTOSU -->
+    <section class="pc-manifesto-card">
+      <span class="pc-sec-eyebrow">Stratejik Altyapı Güvencesi</span>
+      <h2>Üç Kritik Kale, Tek Sarsılmaz Bulut İrade: Stratum Neden PlusClouds Üzerinde Yükseliyor?</h2>
+      <div class="pc-manifesto-prose">
+        <p>
+          Ağ güvenliği gibi saniyelerin dahi telafisi olmayan bir disiplinde, bir güvenlik mimarisinin itibarı üzerinde yükseldiği zeminin sağlamlığıyla doğrudan mütenasiptir. Gece gündüz demeden siber tehditlere karşı siper olan güvenlik duvarlarının ardındaki komuta ve ikmal hatları, en ufak bir tereddüde, gecikmeye yahut kesintiye tahammül edemez.
+        </p>
+        <p>
+          İşte bu tavizsiz mühendislik iradesiyle; dünyaya açılan resmî yüzümüz ve kriptografik imzalı yazılım dağıtım üssümüz <strong><a href="https://stratumfw.com" style="color:#0284C7;">stratumfw.com</a></strong>, binlerce misafir oturumunu milisaniyeler mertebesinde doğrulayan çok kiracılı bulut kimlik doğrulama kümemiz <strong><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" style="color:#0284C7;">hotspot.stratumfw.com</a></strong> ve sahadaki güvenlik duvarlarının en mahrem yapılandırma ile kriptografik anahtar emanetlerini muhafaza eden <strong>Stratum Backup Sunucuları</strong>, bütünüyle <strong><a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#0284C7;">PlusClouds</a></strong>'un yüksek erişilebilirlikli veri merkezi ve bulut mimarisi üzerinde barındırılmaktadır. PlusClouds; Stratum ekosisteminin yalnızca bir barındırma sağlayıcısı değil, kesintisiz çalışma ahdinin sessiz ve kudretli teminatıdır.
+        </p>
+      </div>
+
+      <div class="pc-triad-grid">
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">stratumfw.com</span>
+          <h3>Resmî Portal, İmzalı Güncelleme Havuzu &amp; Canlı Demo</h3>
+          <p>
+            Sahadaki tüm Stratum FW cihazlarının her gece başvurduğu imzalı FreeBSD paket deposu (<code>update.stratumfw.com</code>), kurulum imajları ve yalıtılmış Canlı Demo sanal makinesi (<code>demo.stratumfw.com</code>), PlusClouds sunucu kümesi üzerinde kesintisiz yayın yapar.
+          </p>
+        </div>
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">hotspot.stratumfw.com</span>
+          <h3>Merkezi Bulut RADIUS &amp; Misafir Wi‑Fi Orkestrasyonu</h3>
+          <p>
+            Oteller, kampüsler, lojmanlar ve çok şubeli işletmelerin anlık misafir kimlik doğrulama (UDP <code>1812/1813</code>) ve karşılama ekranı trafiği, PlusClouds'un düşük gecikmeli ve yedekli ağ omurgası üzerinde sıfır darboğazla işlenir.
+          </p>
+        </div>
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">Stratum Backup Sunucuları</span>
+          <h3>Şifreli Konfigürasyon ve Felaket Kurtarma Kasası</h3>
+          <p>
+            Uç noktalardaki güvenlik duvarlarının <code>AES-256-GCM</code> ile mühürlenmiş sistem yedekleri, VPN sertifikaları ve felaket kurtarma arşivleri, PlusClouds'un yüksek dayanımlı depolama zırhı altında tam veri egemenliğiyle saklanır.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- İSTATİSTİK ŞERİDİ -->
+    <div class="pc-stats-strip">
+      <div class="pc-stat-box">
+        <strong>18+ Yıl</strong>
+        <span>2007'den Beri Bulut &amp; Veri Merkezi Mühendisliği</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>1.800+</strong>
+        <span>PlusClouds Altyapısına Güvenen Kurum</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>%99,98 SLA</strong>
+        <span>N+1 Yedekli Sunucu &amp; %99,99 CAS Dayanıklılığı</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>&lt; 60 Saniye</strong>
+        <span>Sunucu Kurulumu · 0 ₺ Veri Çıkış (Egress) Ücreti</span>
+      </div>
+    </div>
+
+    <!-- BÖLÜM 2: PLUSCLOUDS KİMDİR & CLOUD.PLUSCLOUDS.COM NELER SUNAR? -->
+    <section class="pc-section">
+      <div class="pc-section-head">
+        <span class="pc-sec-eyebrow">PlusClouds &amp; cloud.plusclouds.com İncelemesi</span>
+        <h2>PlusClouds Kimdir ve Hangi Bulut Hizmetlerini Sunar?</h2>
+        <p>
+          2007 yılında mühendislik hizmetleriyle yola çıkan <strong>PlusClouds</strong>; <strong>Bulut Altyapısı (IaaS)</strong>, <strong>Otonom Veri Merkezi Orkestrasyonu (Leo)</strong> ve <strong>7/24 Yönetilen DevOps Mühendisliği</strong> olmak üzere üç ana eksende faaliyet gösteren, TÜBİTAK ve Avrupa Birliği ödüllü Ar-Ge projelerine imza atmış kurumsal bir bulut teknoloji şirketidir. <strong><a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" style="color:#0284C7;">cloud.plusclouds.com</a></strong> kontrol paneli üzerinden tek bir sistem yöneticisine dahi ihtiyaç bırakmadan uçtan uca tüm veri merkezi kaynakları dakikalar içinde devreye alınır.
+        </p>
+      </div>
+
+      <div class="pc-services-grid">
+        <div class="pc-svc-card">
+          <div>
+            <h3>1. Hassas Ölçeklenen Bulut Sunucular (P5000, P9000 &amp; X7000 AI/HPC)</h3>
+            <p>
+              <code>cloud.plusclouds.com</code> panelinden 60 saniyenin altında Ubuntu, Debian, AlmaLinux, CloudLinux, Windows Server, ağ güvenlik duvarı, TrueNAS, Zabbix ve n8n kurulumları yapılır. Saniye/saat bazlı öngörülebilir OPEX faturalandırma, <strong>sıfır veri çıkış ücreti (Zero Egress Fee)</strong> ve sunucuyu kapatmadan canlı kaynak artırımı sunar. Her sunucuda <strong>CloudLinux OS (KernelCare canlı çekirdek yamalama)</strong> ve <strong>Imunify360 (WAF, zararlı yazılım tarama ve DDoS koruması)</strong> ücretsiz olarak hazır gelir; yapay zekâ eğitimi ve HPC iş yükleri için özelleştirilmiş <code>X7000</code> fiziksel sunucu serisi sunulur.
+            </p>
+          </div>
+          <div class="pc-svc-meta">cloud.plusclouds.com · P5000 / P9000 / X7000 Serisi</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>2. Cloud Attached Storage (CAS) — Eksabayt Ölçekli Depolama</h3>
+            <p>
+              Yüksek ön donanım yatırımı (CAPEX) gerektiren geleneksel depolama ünitelerinin yerine geçen, <code>1 TB</code>'tan <code>1,2 EB</code> boyutuna kadar kesintisiz büyüyebilen bulut tabanlı NAS/blok depolama hizmetidir. Duruşta ve aktarımda <strong>AES-256 şifreleme</strong>, çok bölgeli <code>N+1</code> yedeklilik ve <strong>%99,99 veri dayanıklılığı SLA</strong> garantisiyle yalnızca depolanan veri kadar ödeme (OPEX) imkânı sağlayarak depolama maliyetlerini <strong>%60'a kadar düşürür</strong>.
+            </p>
+          </div>
+          <div class="pc-svc-meta">AES-256 Şifreli · %99,99 Dayanıklılık SLA</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>3. Sanal Özel Veri Merkezi (vDC) ve SDN Ağ İzolasyonu</h3>
+            <p>
+              Hiçbir fiziksel veri merkezi yatırımı yapmadan dakikalar içinde tamamen izole bir özel bulut (Private Cloud) kurmanızı sağlar. Yazılım Tanımlı Ağ (<strong>SDN</strong>) teknolojisi, adanmış güvenlik duvarı ve özel iç ağ topolojileriyle <strong>65.000 bağlı cihaza</strong> kadar ölçeklenir. Dileyen kurumlar kendi fiziksel donanımlarını da bağlayarak (<em>Bring Your Own Cloud</em>) aynı panel üzerinden hibrit bulutlarını yönetebilir.
+            </p>
+          </div>
+          <div class="pc-svc-meta">SDN İzolasyonu · 65.000 Cihaza Kadar Ölçek</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>4. Bulut Güvenliği, Otomatik Yedekleme ve Felaket Kurtarma</h3>
+            <p>
+              Sınır güvenlik duvarı yönetimi, şifreli kurumsal VPN tünelleri, SSL yönetimi ve ülke bazlı erişim kısıtlamalarıyla saldırıları sunucuya ulaşmadan durdurur. <code>CAS</code> depolama katmanına alınan sürümlemeli ve şifreli otomatik yedekler sayesinde fidye yazılımı veya donanım arızası senaryolarında günler yerine <strong>dakikalar içinde geri dönüş</strong> ve aktif-aktif felaket kurtarma (DR) mimarisi sağlar; ayrıca sızma testi (penetrasyon testi) hizmetleri sunar.
+            </p>
+          </div>
+          <div class="pc-svc-meta">Sürümlemeli Yedekleme · Aktif-Aktif Felaket Kurtarma</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>5. Otonom Veri Merkezi Orkestrasyonu: Orchestrator Leo / Leo4</h3>
+            <p>
+              Yüzde yüz yerli mühendislikle geliştirilen <strong>Orchestrator Leo (Leo4)</strong>, bir veri merkezinin ihtiyaç duyduğu <strong>75'ten fazla gömülü bulut modülünü</strong> tek çatı altında birleştiren yazılım tanımlı veri merkezi (SDDC) platformudur. Yapay zekâ destekli <strong>Leo MCP</strong> yetenekleriyle doğal dilde yazılan komutlarla 35–40 saniyede sunucu ayağa kaldırır; veri merkezi donanım ve lisans maliyetlerinde <strong>%50 ila %70 tasarruf</strong> sağlar.
+            </p>
+          </div>
+          <div class="pc-svc-meta">75+ Gömülü Modül · %50–%70 CAPEX/OPEX Tasarrufu</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>6. Yönetilen DevOps, 7/24 Mühendislik ve Ödüllü Ar-Ge</h3>
+            <p>
+              Kurum içinde ayrı bir sistem veya DevOps ekibi istihdam etmeye gerek bırakmayan (<em>Zero In-House IT Needed</em>) mimari tasarım, buluta taşıma, <strong>BT Check-Up</strong> optimizasyonu ve 7/24 Türkçe/İngilizce mühendis desteği sunar. TÜBİTAK ve AB ödüllü <em>Intel DPDK Yüksek Performanslı Sanal Anahtar</em>, <em>HSM-as-a-Service Bulut Şifreleme</em>, <em>Dağıtık Yapay Zekâ Dokusu</em> ile <strong>Eaglet CRM / LeadOcean</strong> ve <strong>Kolay.AI</strong> iş otomasyonu çözümlerini geliştirir.
+            </p>
+          </div>
+          <div class="pc-svc-meta">7/24 Kıdemli DevOps · TÜBİTAK &amp; AB Ödüllü Ar-Ge</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BÖLÜM 3: ÖZET HİZMET TABLOSU -->
+    <section class="pc-section">
+      <div class="pc-section-head">
+        <span class="pc-sec-eyebrow">Hizmet Özeti</span>
+        <h2>PlusClouds Bulut ve Otomasyon Ekosistemi Özeti</h2>
+      </div>
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th>Hizmet Katmanı</th>
+              <th>Temel Yetenekler</th>
+              <th>Operasyonel Avantaj</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Bulut Kontrol Paneli (<code>cloud.plusclouds.com</code>)</strong></td>
+              <td>Sanal sunucu, sanal disk, özel/genel ağ, güvenlik duvarı, anlık görüntü (snapshot), sağlık izleme ve REST API otomasyonu</td>
+              <td>Sözleşmesiz, saniye/saat bazlı şeffaf kullanım ve 60 saniyenin altında anında kurulum</td>
+            </tr>
+            <tr>
+              <td><strong>Sunucu Ailesi (<code>P5000 / P9000 / X7000</code>)</strong></td>
+              <td>Linux, Windows Server, ağ ve depolama dağıtımları; yerleşik CloudLinux OS, KernelCare ve Imunify360; AI/HPC fiziksel sunucular</td>
+              <td>Kapatmadan canlı kaynak artırımı, <code>%99,98</code> SLA ve sıfır veri çıkış (egress) ücreti</td>
+            </tr>
+            <tr>
+              <td><strong>Depolama &amp; Yedekleme (<code>CAS</code>)</strong></td>
+              <td><code>1 TB – 1,2 EB</code> esnek kapasite, AES-256 şifreleme, sürümlemeli otomatik yedekler ve aktif-aktif felaket kurtarma</td>
+              <td><code>%99,99</code> veri dayanıklılığı ve geleneksel donanıma kıyasla <code>%60</code>'a varan maliyet düşüşü</td>
+            </tr>
+            <tr>
+              <td><strong>Veri Merkezi &amp; Yapay Zekâ (<code>Leo4 / Eaglet</code>)</strong></td>
+              <td>75+ modüllü SDDC orkestrasyonu, Leo MCP yapay zekâ yönetimi, DPDK sanal anahtar, HSM şifreleme, Eaglet CRM ve Kolay.AI</td>
+              <td>Veri merkezi CAPEX + OPEX giderlerinde <code>%50–%70</code> tasarruf ve otonom iş akışları</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="pc-cta-banner">
+      <div>
+        <h3>Kurumsal altyapınızı PlusClouds güvencesiyle ölçeklendirin</h3>
+        <p>Stratum ekosistemine güç veren yüksek erişilebilirlikli sunucu, depolama ve sanal veri merkezi çözümlerini doğrudan PlusClouds bulut panelinde deneyimleyin.</p>
+      </div>
+      <div class="pc-btn-row">
+        <a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-primary">cloud.plusclouds.com'a Git ↗</a>
+        <a href="https://plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-secondary">plusclouds.com ↗</a>
+      </div>
+    </div>
+
+    {{ else }}
+    <!-- ENGLISH COUNTERPART -->
+    <section class="pc-manifesto-card">
+      <span class="pc-sec-eyebrow">Sovereign Infrastructure Commitment</span>
+      <h2>Three Critical Citadels, One Unwavering Cloud Foundation: Why Stratum Runs on PlusClouds</h2>
+      <div class="pc-manifesto-prose">
+        <p>
+          In the unforgiving discipline of network security—where milliseconds matter and downtime is never an acceptable footnote—the authority of a security platform is inseparable from the integrity of the ground on which it stands. The command channels, cryptographic update vaults, and authentication engines supporting firewalls in the field demand an infrastructure of unimpeachable permanence.
+        </p>
+        <p>
+          Out of that uncompromising engineering conviction, our official web portal and cryptographically signed software repository <strong><a href="https://stratumfw.com" style="color:#0284C7;">stratumfw.com</a></strong>, our multi-tenant cloud RADIUS authentication cluster <strong><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" style="color:#0284C7;">hotspot.stratumfw.com</a></strong>, and the <strong>Stratum Backup Servers</strong> safeguarding encrypted appliance configurations and cryptographic keys are all hosted, shielded, and sustained upon the enterprise data center and cloud architecture of <strong><a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#0284C7;">PlusClouds</a></strong>. More than a hosting provider, PlusClouds stands as the silent, resilient guarantor of Stratum's round-the-clock operational trust.
+        </p>
+      </div>
+
+      <div class="pc-triad-grid">
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">stratumfw.com</span>
+          <h3>Official Portal, Signed Update Vault &amp; Live Demo</h3>
+          <p>
+            The signed FreeBSD repository queried nightly by deployed Stratum FW appliances (<code>update.stratumfw.com</code>), official installation images, and our isolated Live Demo sandbox (<code>demo.stratumfw.com</code>) operate continuously on PlusClouds compute clusters.
+          </p>
+        </div>
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">hotspot.stratumfw.com</span>
+          <h3>Centralized Cloud RADIUS &amp; Guest Wi‑Fi Plane</h3>
+          <p>
+            Real-time guest Wi‑Fi authentication, accounting (UDP <code>1812/1813</code>), and multi-tenant captive portal workflows for hotels, campuses, and multi-branch enterprises run with ultra-low latency across PlusClouds' redundant network fabric.
+          </p>
+        </div>
+        <div class="pc-triad-item">
+          <span class="pc-triad-tag">Stratum Backup Servers</span>
+          <h3>Encrypted Configuration &amp; Disaster Recovery Vault</h3>
+          <p>
+            <code>AES-256-GCM</code> encrypted firewall configuration archives, VPN keys, and disaster-recovery snapshots from production Stratum appliances are preserved with strict data sovereignty inside PlusClouds' high-durability storage layer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="pc-stats-strip">
+      <div class="pc-stat-box">
+        <strong>18+ Years</strong>
+        <span>Cloud &amp; Data Center Engineering Since 2007</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>1,800+</strong>
+        <span>Organizations Powered by PlusClouds</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>99.98% SLA</strong>
+        <span>N+1 Compute Uptime &amp; 99.99% CAS Durability</span>
+      </div>
+      <div class="pc-stat-box">
+        <strong>&lt; 60 Seconds</strong>
+        <span>Server Provisioning · Zero Egress Fees</span>
+      </div>
+    </div>
+
+    <section class="pc-section">
+      <div class="pc-section-head">
+        <span class="pc-sec-eyebrow">Inside PlusClouds &amp; cloud.plusclouds.com</span>
+        <h2>What PlusClouds Does &amp; The Services It Delivers</h2>
+        <p>
+          Founded in 2007, <strong>PlusClouds</strong> unites three core engineering disciplines—<strong>Enterprise Cloud Infrastructure (IaaS)</strong>, <strong>Autonomous Data Center Orchestration (Leo)</strong>, and <strong>24/7 Managed DevOps Engineering</strong>—backed by national (TÜBİTAK) and European Union award-winning R&amp;D breakthroughs. Through the self-service <strong><a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" style="color:#0284C7;">cloud.plusclouds.com</a></strong> control plane, teams provision, secure, and automate complete virtual data centers in seconds without vendor lock-in.
+        </p>
+      </div>
+
+      <div class="pc-services-grid">
+        <div class="pc-svc-card">
+          <div>
+            <h3>1. Precision Cloud Servers (P5000, P9000 &amp; X7000 AI/HPC)</h3>
+            <p>
+              Deploy Ubuntu, Debian, AlmaLinux, CloudLinux, Windows Server, network firewalls, TrueNAS, Zabbix, and n8n in under 60 seconds at <code>cloud.plusclouds.com</code>. Features predictable per-second/hourly OPEX billing, <strong>zero egress fees</strong>, hot resource scaling without server shutdowns, complimentary <strong>CloudLinux OS (KernelCare live patching)</strong> and <strong>Imunify360 (WAF, malware scanning &amp; DDoS defense)</strong>, plus custom <code>X7000</code> bare-metal clusters for AI training and HPC.
+            </p>
+          </div>
+          <div class="pc-svc-meta">cloud.plusclouds.com · P5000 / P9000 / X7000 Series</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>2. Cloud Attached Storage (CAS) — Terabytes to Exabytes</h3>
+            <p>
+              Eliminate upfront hardware CAPEX with elastic NAS and cloud storage scaling seamlessly from <code>1 TB</code> to <code>1.2 EB</code> with zero downtime. Protected by <strong>AES-256 encryption</strong> at rest and in transit, multi-region <code>N+1</code> redundancy, and a <strong>99.99% durability SLA</strong>, CAS cuts enterprise storage spending by up to <strong>60%</strong> on pure pay-for-what-you-store pricing.
+            </p>
+          </div>
+          <div class="pc-svc-meta">AES-256 Encrypted · 99.99% Durability SLA</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>3. Virtual Private Datacenter (vDC) &amp; SDN Isolation</h3>
+            <p>
+              Spin up a fully isolated Software-Defined Networking (<strong>SDN</strong>) private cloud in minutes with zero upfront hardware investment—complete with dedicated perimeter firewalling, private networking, and scalability up to <strong>65,000 connected devices</strong>, plus <em>Bring Your Own Cloud (BYOC)</em> support to orchestrate your own hardware from the same panel.
+            </p>
+          </div>
+          <div class="pc-svc-meta">SDN Private Cloud · Up to 65,000 Connected Devices</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>4. Cloud Security, Automated Backups &amp; Disaster Recovery</h3>
+            <p>
+              Stop threats at the perimeter with managed firewalls, encrypted VPN access, SSL lifecycle management, and geo-restrictions. Versioned, encrypted automated backups to <code>CAS</code> storage enable recovery from ransomware or hardware faults in <strong>minutes rather than days</strong>, complemented by active-active disaster recovery designs and penetration testing.
+            </p>
+          </div>
+          <div class="pc-svc-meta">Versioned CAS Backups · Active-Active DR</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>5. Autonomous Data Center Orchestration: Leo / Leo4</h3>
+            <p>
+              <strong>Orchestrator Leo (Leo4)</strong> is PlusClouds' Software-Defined Data Center (SDDC) platform uniting <strong>75+ embedded cloud-ready modules</strong> under a single autonomous control plane. Enhanced with AI-powered <strong>Leo MCP</strong> natural-language server provisioning (35–40 seconds), Leo reduces data center hardware and licensing CAPEX/OPEX by <strong>50% to 70%</strong>.
+            </p>
+          </div>
+          <div class="pc-svc-meta">75+ Embedded Modules · 50%–70% CAPEX/OPEX Savings</div>
+        </div>
+
+        <div class="pc-svc-card">
+          <div>
+            <h3>6. 24/7 Managed DevOps &amp; Award-Winning R&amp;D</h3>
+            <p>
+              Operate with <em>Zero In-House IT Needed</em>: senior PlusClouds engineers architect, migrate, optimize (IT Check-Up), and monitor production workloads 24/7. Backed by TÜBİTAK and EU medal-awarded R&amp;D—including an <em>Intel DPDK High-Performance Virtual Switch</em>, <em>HSM-as-a-Service Encryption</em>, <em>Distributed AI Compute Fabric</em>, <strong>Eaglet CRM / LeadOcean</strong>, and <strong>Kolay.AI</strong>.
+            </p>
+          </div>
+          <div class="pc-svc-meta">24/7 Senior DevOps · TÜBİTAK &amp; EU Awarded R&amp;D</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pc-section">
+      <div class="pc-section-head">
+        <span class="pc-sec-eyebrow">Platform Capabilities</span>
+        <h2>PlusClouds Cloud &amp; Automation Stack at a Glance</h2>
+      </div>
+      <div class="pc-table-wrap">
+        <table class="pc-table">
+          <thead>
+            <tr>
+              <th>Platform Layer</th>
+              <th>Core Capabilities</th>
+              <th>Operational Advantage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Cloud Control Panel (<code>cloud.plusclouds.com</code>)</strong></td>
+              <td>VMs, virtual disks, private/public SDN networking, firewalls, snapshots, health checks, and full API automation</td>
+              <td>Contract-free hourly/per-second billing and sub-60-second deployment</td>
+            </tr>
+            <tr>
+              <td><strong>Compute Fleet (<code>P5000 / P9000 / X7000</code>)</strong></td>
+              <td>Linux, Windows Server, firewall &amp; storage images; pre-installed CloudLinux OS, KernelCare &amp; Imunify360; AI/HPC bare-metal</td>
+              <td>Live resource scaling without reboot, <code>99.98%</code> uptime SLA, and zero egress fees</td>
+            </tr>
+            <tr>
+              <td><strong>Storage &amp; Backup (<code>CAS</code>)</strong></td>
+              <td><code>1 TB – 1.2 EB</code> elastic capacity, AES-256 encryption, versioned automated backups, and active-active DR</td>
+              <td><code>99.99%</code> durability SLA and up to <code>60%</code> lower storage cost vs. on-prem hardware</td>
+            </tr>
+            <tr>
+              <td><strong>Orchestration &amp; AI (<code>Leo4 / Eaglet</code>)</strong></td>
+              <td>75+ module SDDC orchestrator, Leo MCP AI operations, DPDK virtual switch, HSM encryption, Eaglet CRM &amp; Kolay.AI</td>
+              <td><code>50%–70%</code> data center CAPEX + OPEX reduction and event-driven automation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="pc-cta-banner">
+      <div>
+        <h3>Build and scale on the same cloud backbone that powers Stratum</h3>
+        <p>Explore PlusClouds compute, CAS storage, and Virtual Private Datacenter services directly inside the PlusClouds control panel.</p>
+      </div>
+      <div class="pc-btn-row">
+        <a href="https://cloud.plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-primary">Launch cloud.plusclouds.com ↗</a>
+        <a href="https://plusclouds.com/" target="_blank" rel="noopener" class="pc-btn-secondary">Visit plusclouds.com ↗</a>
+      </div>
+    </div>
+    {{ end }}
+
+  </div>
+</div>
+{{ end }}
