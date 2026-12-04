@@ -5,10 +5,11 @@
       <div class="pc-ribbon-left">
         <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-ribbon-pill">
           <span class="pc-ribbon-dot"></span>
+          <svg class="pc-ribbon-cloud-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
           <span>Powered by <strong>PlusClouds</strong></span>
         </a>
         <span class="pc-ribbon-tagline">
-          {{ if eq .Site.Language.Lang "tr" }}stratumfw.com, hotspot.stratumfw.com ve Stratum Backup altyapısı PlusClouds bulut omurgasında barındırılmaktadır.{{ else }}stratumfw.com, hotspot.stratumfw.com &amp; Stratum Backup servers run on PlusClouds cloud infrastructure.{{ end }}
+          {{ if eq .Site.Language.Lang "tr" }}<b>stratumfw.com</b>, <b>hotspot.stratumfw.com</b> ve <b>Stratum Backup</b> sunucuları PlusClouds bulut omurgasında barındırılmaktadır.{{ else }}<b>stratumfw.com</b>, <b>hotspot.stratumfw.com</b> &amp; <b>Stratum Backup</b> servers run on PlusClouds cloud infrastructure.{{ end }}
         </span>
       </div>
       <div class="pc-ribbon-right">
