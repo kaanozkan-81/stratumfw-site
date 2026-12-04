@@ -123,6 +123,33 @@ hide_pages: true
   </div>
 </div>
 
+<!-- BEGIN STRATUM_HOTSPOT_SOLUTION_CARD -->
+<div class="sol-block" style="margin-top:56px;">
+  <div class="sol-head">
+    <span class="eyebrow">Bulut RADIUS &amp; Misafir Wi-Fi Yönetimi</span>
+    <h2>Stratum Hotspot — Çok Kiracılı Merkezi Hotspot Paneli</h2>
+    <p>Otel, lojman, kampüs ve çok şubeli işletmelerdeki router ve güvenlik duvarları için <strong>hotspot.stratumfw.com</strong> üzerinde çalışan merkezi RADIUS kimlik doğrulama, geçici toplantı kodları ve çok dilli karşılama ekranı platformu.</p>
+  </div>
+  <div class="card-grid grid-3">
+    <div class="card">
+      <h3>Yönetici · Bayi · Müşteri Mimarisi</h3>
+      <p>Tek kurulumda bayileri, müşterileri ve çoklu şube lokasyonlarını tam veri izolasyonuyla yönetin; cihaz tarafında port yönlendirme (NAT) gerektirmeden UDP <code>1812/1813</code> RADIUS ile bağlayın.</p>
+      <a href="/tr/hotspot/" class="card-link">Genel Bakış ve Mimari →</a>
+    </div>
+    <div class="card">
+      <h3>Oda Hesapları, Toplantı Kodları &amp; MAC Listesi</h3>
+      <p>Hız ve süre paketleri, tek tıkla yazdırılabilir toplantı/misafir kodları, parolasız izinli MAC cihazları ve Excel uyumlu (UTF-8 CSV) oturum kayıtları.</p>
+      <a href="/tr/hotspot/user-manual/" class="card-link">Panel Kullanım Kılavuzu →</a>
+    </div>
+    <div class="card">
+      <h3>Canlı Önizlemeli 4 Dilli Karşılama Ekranı</h3>
+      <p>Türkçe, English, Русский ve Deutsch dillerinde işletme logosu, arka plan görseli ve marka rengiyle özelleştirilen karşılama paketini (<code>.zip</code>) indirip doğrudan cihazınıza yükleyin.</p>
+      <a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" class="card-link">hotspot.stratumfw.com ↗</a>
+    </div>
+  </div>
+</div>
+<!-- END STRATUM_HOTSPOT_SOLUTION_CARD -->
+
 <div class="sol-cta-box">
   <div>
     <h3>Kurulum yapmadan canlı sistem üzerinde test edin</h3>

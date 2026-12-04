@@ -123,6 +123,33 @@ hide_pages: true
   </div>
 </div>
 
+<!-- BEGIN STRATUM_HOTSPOT_SOLUTION_CARD -->
+<div class="sol-block" style="margin-top:56px;">
+  <div class="sol-head">
+    <span class="eyebrow">Cloud RADIUS &amp; Guest Wi-Fi Management</span>
+    <h2>Stratum Hotspot — Multi-Tenant Centralized Hotspot Panel</h2>
+    <p>Centralized RADIUS authentication, printable meeting vouchers, and multilingual captive portal customization at <strong>hotspot.stratumfw.com</strong> for hotels, staff residences, campuses, and multi-branch businesses.</p>
+  </div>
+  <div class="card-grid grid-3">
+    <div class="card">
+      <h3>Admin · Reseller · Customer Isolation</h3>
+      <p>Manage resellers, customer organizations, and multi-branch locations with strict server-side tenant isolation over outbound UDP <code>1812/1813</code> RADIUS—with zero NAT port forwarding required on site.</p>
+      <a href="/hotspot/" class="card-link">Overview &amp; Architecture →</a>
+    </div>
+    <div class="card">
+      <h3>Room Accounts, Vouchers &amp; MAC ACLs</h3>
+      <p>Define download/upload Mbps and duration packages, print batch meeting voucher cards, allowlist printers or TVs by MAC address, and export UTF-8 CSV session logs.</p>
+      <a href="/hotspot/user-manual/" class="card-link">Panel User Manual →</a>
+    </div>
+    <div class="card">
+      <h3>4-Language Captive Portal Builder</h3>
+      <p>Customize logo, background photo, and brand colors with a live mobile preview across Türkçe, English, Русский, and Deutsch, then export a ready-to-upload router <code>.zip</code> bundle.</p>
+      <a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" class="card-link">hotspot.stratumfw.com ↗</a>
+    </div>
+  </div>
+</div>
+<!-- END STRATUM_HOTSPOT_SOLUTION_CARD -->
+
 <div class="sol-cta-box">
   <div>
     <h3>Test-drive a real FreeBSD 15.1 appliance in your browser</h3>

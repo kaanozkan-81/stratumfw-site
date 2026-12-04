@@ -278,3 +278,73 @@ disableKinds = ["taxonomy", "term"]
         weight = 33
   identifier = 'tr-solutions-manual'
 # === STRATUM-USER-MANUAL-MENU-END ===
+
+# === STRATUM-HOTSPOT-MENU-START ===
+[[languages.en.menu.main]]
+  name = 'Hotspot'
+  identifier = 'en-hotspot-top'
+  url = '/hotspot/'
+  weight = 29
+
+[[languages.en.menu.main]]
+  name = 'Overview & Architecture'
+  parent = 'en-hotspot-top'
+  identifier = 'en-hotspot-ov'
+  url = '/hotspot/'
+  weight = 10
+
+[[languages.en.menu.main]]
+  name = 'Panel User Manual'
+  parent = 'en-hotspot-top'
+  identifier = 'en-hotspot-man'
+  url = '/hotspot/user-manual/'
+  weight = 20
+
+[[languages.en.menu.main]]
+  name = 'Hotspot Panel Login ↗'
+  parent = 'en-hotspot-top'
+  identifier = 'en-hotspot-panel'
+  url = 'https://hotspot.stratumfw.com'
+  weight = 30
+
+[[languages.tr.menu.main]]
+  name = 'Hotspot'
+  identifier = 'tr-hotspot-top'
+  url = '/tr/hotspot/'
+  weight = 29
+
+[[languages.tr.menu.main]]
+  name = 'Genel Bakış ve Mimari'
+  parent = 'tr-hotspot-top'
+  identifier = 'tr-hotspot-ov'
+  url = '/tr/hotspot/'
+  weight = 10
+
+[[languages.tr.menu.main]]
+  name = 'Panel Kullanım Kılavuzu'
+  parent = 'tr-hotspot-top'
+  identifier = 'tr-hotspot-man'
+  url = '/tr/hotspot/user-manual/'
+  weight = 20
+
+[[languages.tr.menu.main]]
+  name = 'Hotspot Paneline Giriş ↗'
+  parent = 'tr-hotspot-top'
+  identifier = 'tr-hotspot-panel'
+  url = 'https://hotspot.stratumfw.com'
+  weight = 30
+
+[[languages.en.menu.main]]
+  name = 'Stratum Hotspot'
+  parent = 'solutions'
+  identifier = 'en-solutions-hotspot'
+  url = '/hotspot/'
+  weight = 45
+
+[[languages.tr.menu.main]]
+  name = 'Stratum Hotspot'
+  parent = 'solutions'
+  identifier = 'tr-solutions-hotspot'
+  url = '/tr/hotspot/'
+  weight = 45
+# === STRATUM-HOTSPOT-MENU-END ===

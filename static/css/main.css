@@ -4749,3 +4749,12 @@ body .dl-layout .dl-changelog-body code {
   font-size: 12.8px;
 }
 /* === STRATUM-DL-CHANGELOG-CSS-END === */
+
+/* === STRATUM-HOTSPOT-STYLE-START === */
+.hotspot-shell .manual-prose th[style*="center"],
+.hotspot-shell .manual-prose td[style*="center"],
+.hotspot-shell .manual-prose th[align="center"],
+.hotspot-shell .manual-prose td[align="center"] {
+  text-align: center !important;
+}
+/* === STRATUM-HOTSPOT-STYLE-END === */
