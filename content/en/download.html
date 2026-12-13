@@ -1,7 +1,7 @@
 ---
 title: "Download"
-seo_title: "Download Stratum Firewall — Free FreeBSD 15.1 amd64 VGA ISO & Serial IMG (v0.40.1)"
-description: "Download verified Stratum Firewall FreeBSD 15.1 amd64 installer images (.iso for VGA displays/VMs and .img for headless serial consoles) with SHA-256 checksums and 1-click upgrades to v0.40.1."
+seo_title: "Download Stratum Firewall — Free FreeBSD 15.1 amd64 VGA ISO & Serial IMG (v0.43.1)"
+description: "Download verified Stratum Firewall FreeBSD 15.1 amd64 installer images (.iso for VGA displays/VMs and .img for headless serial consoles) with SHA-256 checksums and 1-click upgrades to v0.43.1."
 lead: "Download verified FreeBSD 15.1 amd64 installers (.iso for VGA displays & VMs, .img for headless serial consoles) with SHA-256 verification — $0/year, zero user or tunnel limits."
 url: "/download/"
 translationKey: "download"
@@ -668,16 +668,17 @@ body .dl-layout a.dl-link-btn-light:hover {
   border-color: #B45309 !important;
   color: #78350F !important;
 }
+body .dl-layout .dl-changelog-body ul.dl-cl-list li.dl-cl-subitem { margin-left: 20px !important; list-style-type: circle !important; }
 </style>
 
 <div class="dl-layout">
-<div id="v0401-online-upgrade-note" class="dl-upgrade-banner">
+<div id="v0431-online-upgrade-note" class="dl-upgrade-banner">
   <div class="dl-upgrade-top">
-    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>LATEST SIGNED RELEASE: v0.40.1 • NOVEMBER 26, 2026</span>
-    <a href="#changelog" class="dl-upgrade-link">Read v0.40.1 Release Notes &rarr;</a>
+    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>LATEST SIGNED RELEASE: v0.43.1 • DECEMBER 12, 2026</span>
+    <a href="#changelog" class="dl-upgrade-link">Read v0.43.1 Release Notes &rarr;</a>
   </div>
-  <h2>Install Verified v0.39.5 Media, Upgrade in One Click to v0.40.1</h2>
-  <p>Deploy using the verified <code>v0.39.5</code> installer below, then upgrade in one click via <strong>System &gt; Update</strong> (<code>stratum-update run</code>) with <strong>OpenZFS Boot Environment</strong> rollback safety directly to signed <strong>v0.40.1</strong> — unlocking <strong>HTTP/HTTPS Download Control &amp; Disguised Executable Detection</strong> (<code>Inspection CA</code>), <strong>Closed-by-Default Interfaces</strong> (<code>Allow internet access</code>), <strong>Web Filter Keywords</strong>, <strong>Capsicum Application Control</strong>, and the <strong>16-Tool Read-Only AI Assistant</strong>.</p>
+  <h2>Install Verified v0.39.5 Media, Upgrade in One Click to v0.43.1</h2>
+  <p>Deploy using the verified <code>v0.39.5</code> installer below, then upgrade in one click via <strong>System &gt; Update</strong> (<code>stratum-update run</code>) with <strong>OpenZFS Boot Environment</strong> rollback safety directly to signed <strong>v0.43.1</strong> (both the standard channel and the dedicated <strong>Stratum FW Cloud Edition</strong> channel carry <code>v0.43.1</code>) — unlocking <strong>Stratum Hotspot Captive Portal Compatibility</strong> (MAC sign-in &amp; UDP <code>5514</code> 5651 connection logs), <strong>WAN IPv6 &amp; IPv6 over PPPoE</strong> (<code>DHCPv6</code> / <code>SLAAC</code> / <code>Static</code>), <strong>HTTP/HTTPS Download Control</strong> (<code>Inspection CA</code>), <strong>Closed-by-Default Interfaces</strong>, and <strong>Capsicum Application Control</strong>.</p>
 </div>
 
 <div class="dl-meta-bar">
@@ -687,7 +688,7 @@ body .dl-layout a.dl-link-btn-light:hover {
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">LATEST SIGNED RELEASE</span>
-    <span class="dl-meta-val">v0.40.1 · 2026-11-26</span>
+    <span class="dl-meta-val">v0.43.1 · 2026-12-12</span>
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">IMAGE SIZES (.iso / .img)</span>
@@ -812,10 +813,17 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 
 <div class="dl-news-grid">
   <div class="dl-news-item">
-    <span class="dl-news-ver">v0.39.6 – v0.40.1 • NEW</span>
+    <span class="dl-news-ver">v0.41.1 – v0.43.1 • NEW</span>
+    <h3>Stratum Hotspot Captive Portal, WAN IPv6 (PPPoE) &amp; Cloud Edition</h3>
+    <p>Stand in directly for a MikroTik router in front of <strong>Stratum Hotspot</strong> with MAC sign-in (<code>AA:BB:CC:DD:EE:FF</code>) and <strong>5651 connection logs</strong> (UDP <code>5514</code>, 3,000 rec/s); enable closed-by-default <strong>WAN IPv6</strong> (<code>DHCPv6</code>, <code>SLAAC</code>, <code>Static</code> &amp; fibre <strong>PPPoE</strong> <code>IPv6CP</code>); and deploy zero-touch cloud firewalls with <strong>Stratum FW Cloud Edition</strong> (<code>cidata</code> + 22 <code>stratum.*</code> JSON agent ops). <a href="/manual/services-captive-portal/">Chapter 07.6 &rarr;</a></p>
+  </div>
+
+  <div class="dl-news-item">
+    <span class="dl-news-ver">v0.39.6 – v0.40.1</span>
     <h3>Download Control, Disguised File Inspection &amp; Closed Interfaces</h3>
     <p>Inspects HTTP/HTTPS downloads (including <code>gzip</code>/<code>deflate</code> streams) by their first bytes to catch <code>.exe</code> programs disguised as <code>.pdf</code>/<code>.jpg</code> while letting plain-text payloads (such as Google <code>response.bin</code> JSON) pass cleanly, alongside 1-click <code>Allow internet access</code> on closed-by-default interfaces. <a href="/manual/firewall-download-control/">Chapter 06.9 &rarr;</a></p>
   </div>
+
   <div class="dl-news-item">
     <span class="dl-news-ver">v0.38.0 – v0.39.5</span>
     <h3>Capsicum Application Control, HTTPS Block Page &amp; Keywords</h3>
@@ -839,12 +847,6 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
     <h3>Multi-Vendor S2S VPN, VLAN Matrix &amp; Backups</h3>
     <p>Kernel ESP (<code>enc0</code>) IPsec (<code>IKEv2/IKEv1</code>) for FortiGate, Cisco &amp; MikroTik, OpenSSL-backed <code>wg1+</code> WireGuard S2S, 30-day Inter-VLAN flow matrix, and scheduled encrypted SFTP/SMB backups (<code>AES-256-GCM</code>). <a href="/manual/vpn-ipsec/">Chapter 08.4 &rarr;</a></p>
   </div>
-
-  <div class="dl-news-item">
-    <span class="dl-news-ver">v0.27.1 – v0.31.6</span>
-    <h3>120 s Safe-Apply, TOTP 2FA &amp; OPNsense Migration</h3>
-    <p>Zero-lockout 120-second Safe-Apply auto-rollback (180 s on CLI), browser-local QR TOTP 2FA, hitless OS/Suricata updates with zero <code>igb/netmap</code> port flaps, and one-step OPNsense <code>config.xml</code> + OpenVPN PKI cutover. <a href="/manual/migrating-from-opnsense/">Chapter 12.1 &rarr;</a></p>
-  </div>
 </div>
 
 <!-- STRATUM-DL-CHANGELOG-START -->
@@ -854,6 +856,87 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 <p class="dl-cl-p">All notable changes to Stratum FW are listed here, newest first. Stratum FW updates itself from the signed</p>
 <p class="dl-cl-p">update server (System &gt; Update) or from an offline update file (<code>.sfu</code>); every update creates a ZFS boot</p>
 <p class="dl-cl-p">environment, so the previous version can be booted again at any time.</p>
+<p class="dl-cl-p">Newest first. The standard edition updates from the standard channel; the Cloud Edition from its own channel. Both channels carry the same version from 0.43.0 on.</p>
+<h3 class="dl-cl-ver">0.43.1 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Fixed</h4>
+<ul class="dl-cl-list">
+<li><strong>Cloud Edition: first start.</strong> The platform's settings were applied within seconds, but the start-up then waited 3 minutes for the services the settings had started (DHCP/DNS, DHCP client, time, log collectors) and stopped them when the time ran out: the first start took minutes and DHCP/DNS stayed off until the next restart. The start-up now waits only for the settings themselves; the services keep running.</li>
+</ul>
+<h4 class="dl-cl-sub">Notes</h4>
+<ul class="dl-cl-list">
+<li>Released on both update channels. Only the Cloud Edition is affected; nothing changes on the standard edition.</li>
+</ul>
+<h3 class="dl-cl-ver">0.43.0 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Added</h4>
+<ul class="dl-cl-list">
+<li><strong>Captive portal: works with Stratum Hotspot</strong> - the firewall can stand in for a MikroTik router in front of a Stratum Hotspot (or any RADIUS hotspot service built for MikroTik): the server needs no changes.</li>
+<li class="dl-cl-subitem"><strong>Sign-in by MAC address.</strong> With "Sign in devices by their MAC address" on, devices the RADIUS server accepts by their MAC address (Stratum Hotspot: the allowed MAC list) connect without the sign-in page - printers, TVs and other devices that never open a page too. As on MikroTik, the user name and password sent are the MAC address (AA:BB:CC:DD:EE:FF). A refused address is asked again after 5 minutes, an unanswered one after 1 minute.</li>
+<li class="dl-cl-subitem"><strong>5651 connection log.</strong> Every connection a signed-in device opens can be sent to a syslog server (Stratum Hotspot: the hotspot server, UDP 5514) in the MikroTik firewall-log line format its collector reads: time, device, interface, protocol, inside address and port, MAC address, destination and port. Repeated first packets of the same connection are sent once; at most 3000 records per second.</li>
+<li class="dl-cl-subitem"><strong>Hotspot name.</strong> The Called-Station-Id sent to the RADIUS server can be set per zone (default: the zone's name).</li>
+<li>Services &gt; Captive Portal warns when an interface of a zone has no pass rule: devices could sign in and still reach nothing, as every interface starts closed.</li>
+</ul>
+<h4 class="dl-cl-sub">Notes</h4>
+<ul class="dl-cl-list">
+<li>All new options are off by default; existing zones work as before.</li>
+<li>Speed limits from the server are applied in both forms: WISPr-Bandwidth-Max-Up/Down and Mikrotik-Rate-Limit.</li>
+</ul>
+<h3 class="dl-cl-ver">0.42.1 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Added</h4>
+<ul class="dl-cl-list">
+<li><strong>IPv6 over PPPoE.</strong> A PPPoE WAN can now use IPv6 (Interfaces &gt; WAN &gt; IPv6: DHCPv6 or SLAAC), as on most fibre lines with the modem in bridge mode. IPv6 is negotiated on the PPPoE session itself (IPv6CP); the address, the default route and the delegated prefix come over the session and are shown on Interfaces &gt; Assignments and on the dashboard. After a reconnect, IPv6 is set up again by itself.</li>
+<li>On a PPP connection the firewall uses a stable private IPv6 address (RFC 7217) instead of one built from a hardware address.</li>
+</ul>
+<h4 class="dl-cl-sub">Changed</h4>
+<ul class="dl-cl-list">
+<li>A static IPv6 address is not offered on PPPoE (DHCPv6 or SLAAC).</li>
+<li>Turning IPv6 on or off on a PPPoE WAN reconnects the PPPoE session once. Without IPv6 the PPPoE configuration is exactly as before: installing this update does not reconnect PPPoE.</li>
+</ul>
+<h4 class="dl-cl-sub">Fixed</h4>
+<ul class="dl-cl-list">
+<li><strong>DHCP WAN without an address after moving it between ports.</strong> On virtual network cards (KVM, XenServer, cloud images) restarting a port does not drop its link, so FreeBSD did not start the DHCP client again: a WAN moved to another port and back stayed without an address. The DHCP client is now started when it is not running.</li>
+<li>Interfaces &gt; WAN: a notice no longer touches the label of the field below it.</li>
+</ul>
+<h3 class="dl-cl-ver">0.42.0 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Added</h4>
+<ul class="dl-cl-list">
+<li><strong>IPv6 on the WAN (first step of IPv6 support).</strong> Interfaces &gt; WAN has a new <strong>IPv6 configuration</strong> section:</li>
+<li class="dl-cl-subitem"><strong>DHCPv6</strong> - an address and a delegated prefix from the provider (most fibre and cable lines). The prefix size to ask for (/48 to /64, usually /56 or /60) and whether to ask for an address can be chosen.</li>
+<li class="dl-cl-subitem"><strong>SLAAC</strong> - an address from the provider's router advertisements only.</li>
+<li class="dl-cl-subitem"><strong>Static</strong> - a fixed IPv6 address with its gateway (a global address or the router's fe80:: address).</li>
+<li class="dl-cl-subitem"><strong>None</strong> - the default: IPv6 stays completely off, as before.</li>
+<li>IPv6 is for the firewall itself: it gets an IPv6 address and default route, and the delegated prefix is recorded and shown. Internal networks stay IPv4 and nothing is routed over IPv6.</li>
+<li>The WAN's IPv6 address and delegated prefix are shown on Interfaces &gt; Assignments and on the dashboard's WAN card.</li>
+</ul>
+<h4 class="dl-cl-sub">Security</h4>
+<ul class="dl-cl-list">
+<li>IPv6 stays closed by default. With IPv6 on the WAN, the firewall still drops every IPv6 packet except what the connection needs: neighbour discovery and router advertisements (link-local only), the DHCPv6 client, inbound ICMPv6 errors (path MTU discovery), ping when WAN ping is allowed, and connections the firewall opens itself. The web panel, SSH and every other service are not reachable over IPv6. IPv6 forwarding stays off.</li>
+<li>The IPv6 client (dhcpcd) works on the WAN only and for IPv6 only: it never touches IPv4, the DNS servers (resolv.conf), the host name or the time servers.</li>
+</ul>
+<h4 class="dl-cl-sub">Changed</h4>
+<ul class="dl-cl-list">
+<li>Changing the WAN's IPv6 settings does not restart the WAN: IPv4 connections stay up while IPv6 is applied, and an unconfirmed change is reverted the same way.</li>
+<li>New dependency: dhcpcd (installed automatically with the update, and included in the install image).</li>
+</ul>
+<h4 class="dl-cl-sub">Notes</h4>
+<ul class="dl-cl-list">
+<li>IPv6 over PPPoE followed in 0.42.1.</li>
+</ul>
+<h3 class="dl-cl-ver">0.41.1 - 2026-12-06</h3>
+<h4 class="dl-cl-sub">Added</h4>
+<ul class="dl-cl-list">
+<li><strong>Stratum FW Cloud Edition.</strong> A separate edition for cloud providers, with its own install image (<code>stratum-fw-cloud-&lt;version&gt;-amd64.iso</code>) and its own signed update channel. The standard edition is unchanged and never receives the Cloud Edition's packages.</li>
+<li class="dl-cl-subitem"><strong>Configures itself at every start.</strong> The firewall reads the platform's config drive (<code>cidata</code>, <code>pc-meta-data.json</code>): network cards are matched by MAC address, the public network becomes WAN (DHCP) and the private networks become LAN / OPT with the platform's address, prefix and MTU; host name and administrator password follow the platform. Only what the platform changed is applied; the customer's own rules, NAT, VPN and DHCP settings are never overwritten. Internal networks get a DHCP server.</li>
+<li class="dl-cl-subitem"><strong>Install and run, no questions.</strong> The Cloud ISO installs itself on the first disk after a 10-second countdown (Enter opens the installer menu instead) and restarts into the installed system. The setup wizard never runs in the Cloud Edition: the settings come from the config drive. A disk that already holds Stratum FW is never overwritten.</li>
+<li class="dl-cl-subitem"><strong>Managed by the platform's agent.</strong> 22 <code>stratum.*</code> operations, JSON in and out, without signing in to the panel: state, sync, firewall rules, port forwards, DHCP and static mappings, OpenVPN users with certificates and <code>.ovpn</code> profiles, panel access from WAN, passwords. Invalid requests change nothing; passwords and keys are never logged.</li>
+<li class="dl-cl-subitem"><strong>PlusClouds agent package</strong> (<code>plusclouds-agent</code>), built from github.com/kaanozkan-81/stratum.agent: starts at boot, restarts itself after 30 seconds if it stops, and its log is rotated daily.</li>
+<li class="dl-cl-subitem"><strong>Template images.</strong> <code>stratum-cloud seal --yes --poweroff</code> removes every per-machine secret (panel certificate, SSH host keys, VPN certificate authority, the agent's copy of the config drive, logs, users other than admin), so every machine created from the template makes its own.</li>
+<li class="dl-cl-subitem"><strong>Web panel from the internet at the first start.</strong> The panel (not SSH) is reachable from WAN after the first start so the customer can make the first settings; once the customer restricts or closes it, it stays that way.</li>
+</ul>
+<h4 class="dl-cl-sub">Fixed</h4>
+<ul class="dl-cl-list">
+<li><strong>Installer: one installation at a time.</strong> On images whose installer runs on both the screen and the serial console, two installations could start at once and spoil the disk; the second console now waits for the first.</li>
+<li><strong>Installer: failed steps stop the installation.</strong> A disk that could not be partitioned, or a ZFS pool that could not be created, was reported as "ok" and the installation went on with confusing errors; it now stops at that step with the reason.</li>
+</ul>
 <h3 class="dl-cl-ver">0.40.1 - 2026-11-26</h3>
 <h4 class="dl-cl-sub">Fixed</h4>
 <ul class="dl-cl-list">
@@ -911,7 +994,7 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 <h3 class="dl-cl-ver">0.39.0 - 2026-11-23</h3>
 <h4 class="dl-cl-sub">Added</h4>
 <ul class="dl-cl-list">
-<li><strong>Firewall &gt; Application Control &gt; Rules: block applications.</strong> A rule covers interfaces, Stratum categories (VPN and proxies, Social media, Games ...), applications by name (also custom ones), and optionally *encrypted connections without a server name* - typical of VPN and tunnel apps - with devices as exceptions. The first matching rule decides.</li>
+<li><strong>Firewall &gt; Application Control &gt; Rules: block applications.</strong> A rule covers interfaces, Stratum categories (VPN and proxies, Social media, Games ...), applications by name (also custom ones), and optionally <em>encrypted connections without a server name</em> - typical of VPN and tunnel apps - with devices as exceptions. The first matching rule decides.</li>
 <li><strong>Monitor only</strong> (the default for every new rule) blocks nothing and records what would have been blocked.</li>
 <li><strong>Block</strong>: applications named by their server name are cut one connection at a time, during the TLS / QUIC handshake, and every new try again - nothing else on the same server address is touched. QUIC to that server is refused for 10 minutes, so browsers fall back to TCP, where every connection is checked by name. Connections without a server name (VPN tunnels) also block that device from that server for 10 minutes. The device sees "connection reset" at once.</li>
 <li>Only names the engine is sure of are acted upon - never a guess from a port or an address. Network services (DNS, DHCP, NTP), private addresses and connections already open when the engine started are never touched. Every block is lifted when the collector stops or the rule is switched off.</li>
@@ -944,7 +1027,7 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 <h3 class="dl-cl-ver">0.38.0 - 2026-11-23</h3>
 <h4 class="dl-cl-sub">Added</h4>
 <ul class="dl-cl-list">
-<li><strong>Firewall &gt; Application Control &gt; Rules: block applications.</strong> A rule covers interfaces, Stratum categories (VPN and proxies, Social media, Games ...), applications by name (also custom ones), and optionally *encrypted connections without a server name* - typical of VPN and tunnel apps - with devices as exceptions. The first matching rule decides.</li>
+<li><strong>Firewall &gt; Application Control &gt; Rules: block applications.</strong> A rule covers interfaces, Stratum categories (VPN and proxies, Social media, Games ...), applications by name (also custom ones), and optionally <em>encrypted connections without a server name</em> - typical of VPN and tunnel apps - with devices as exceptions. The first matching rule decides.</li>
 <li><strong>Monitor only</strong> (the default for every new rule) blocks nothing and records what would have been blocked.</li>
 <li><strong>Block</strong>: applications named by their server name are cut one connection at a time, during the TLS / QUIC handshake, and every new try again - nothing else on the same server address is touched. QUIC to that server is refused for 10 minutes, so browsers fall back to TCP, where every connection is checked by name. Connections without a server name (VPN tunnels) also block that device from that server for 10 minutes. The device sees "connection reset" at once.</li>
 <li>Only names the engine is sure of are acted upon - never a guess from a port or an address. Network services (DNS, DHCP, NTP), private addresses and connections already open when the engine started are never touched. Every block is lifted when the collector stops or the rule is switched off.</li>

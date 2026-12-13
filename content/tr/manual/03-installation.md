@@ -166,7 +166,7 @@ Reboot now? [Y/n]:
 
 İşlem birkaç dakika sürer. USB belleği çıkarın (veya sanal ISO medyasını ayırın), ardından yeniden başlatmak için <kbd>Enter</kbd> tuşuna basın.
 
-Herhangi bir adım başarısız olursa kurulum aracı **Installation FAILED at:** başlığıyla ilgili adımı ve günlük dosyasının son satırlarını gösterir, ardından menüye döner. Yeniden denemeden önce tüm günlüğü (`/tmp/stratum-install.log`) okumak için **2) Shell** seçeneğini kullanabilirsiniz. En sık karşılaşılan nedenler arızalı bir disk veya başka bir sistemin RAID ya da ZFS havuzu tarafından hâlâ kullanımda olan bir disktir.
+Aynı anda yalnızca tek bir kurulum çalışabilir (hem ekran hem seri konsol açıksa ikinci konsol birincinin tamamlanmasını bekler). Disk bölümlendirme veya ZFS havuzu oluşturma dahil herhangi bir adım başarısız olursa kurulum tam o adımda durur, **Installation FAILED at:** başlığıyla nedenini ve günlük dosyasının son satırlarını gösterir, ardından menüye döner. Yeniden denemeden önce tüm günlüğü (`/tmp/stratum-install.log`) okumak için **2) Shell** seçeneğini kullanabilirsiniz. En sık karşılaşılan nedenler arızalı bir disk veya başka bir sistemin RAID ya da ZFS havuzu tarafından hâlâ kullanımda olan bir disktir.
 
 ### Kurulum aracının oluşturduğu bölümler
 
@@ -330,6 +330,16 @@ Enter an option:
 Konsol menüsünden yapılan değişiklikler de sihirbazda olduğu gibi önce denetlenir, uygulanır ve onaylanır.
 
 > **Uyarı:** Güvenlik duvarının sahada her zaman onarılabilmesi için fiziksel konsol otomatik olarak `root` yetkisiyle oturum açar ve bu menüyü getirir. Konsola fiziksel erişimi olan herkes güvenlik duvarı üzerinde tam kontrole sahiptir: cihazı kilitli bir sistem odasında veya kabinette tutun ve seri konsol kablosunu bir anahtar gibi koruyun.
+
+## Stratum FW Cloud Edition (Bulut Sürümü)
+
+Bulut veri merkezi platformları ([**PlusClouds**](/tr/plusclouds/) dahil) için geliştirilen **Stratum FW Cloud Edition**, kendi kurulum imajı (`stratum-fw-cloud-<version>-amd64.iso`) ve kendi imzalı güncelleme kanalıyla dağıtılır (standart sürüm Cloud Edition paketlerini hiçbir zaman almaz; her iki kanal aynı sürüm takvimini taşır):
+
+- **Sorularsız otonom kurulum:** Cloud ISO ile açılan sanal makine 10 saniyelik geri sayımın ardından (<kbd>Enter</kbd> tuşu bunun yerine kurulum menüsünü açar) kendisini ilk diske kurar ve doğrudan kurulu sisteme yeniden başlar. Üzerinde zaten Stratum FW bulunan bir disk hiçbir zaman ezilmez ve ilk açılış sihirbazı çalıştırılmaz.
+- **Her açılışta yapılandırma diskinden otomatik kurulum (`cidata`):** Güvenlik duvarı açılışta bulut platformunun yapılandırma diskini (`cidata`, `pc-meta-data.json`) okur ve ağ kartlarını MAC adresleriyle eşleştirir: genel ağ **WAN (DHCP)** olur, özel ağlar ise platformun verdiği IP adresi, önek, MTU ve otomatik DHCP sunucusuyla **LAN / OPT** olarak yapılandırılır; sistem adı (`hostname`) ve `admin` parolası platformla eşitlenir. Yalnızca platform tarafında değişen ayarlar uygulanır; müşterinin kendi kuralları, NAT, VPN ve DHCP özelleştirmeleri asla ezilmez ve başlangıç süreci DHCP/DNS servislerini bekletmeden saniyeler içinde tamamlanır.
+- **İlk açılışta WAN üzerinden web paneli:** Müşterinin ilk ayarlarını yapabilmesi için ilk açılış sonrasında web paneli (SSH değil) WAN üzerinden erişilebilirdir; erişimi kısıtladığınızda veya kapattığınızda tercihiniz kalıcı olarak korunur.
+- **Platform ajanı ve 22 JSON işlemi (`plusclouds-agent`):** Bulut platformu, panele giriş yapmadan JSON girdi/çıktılı 22 `stratum.*` işlemiyle cihazı yönetir (durum, senkronizasyon, güvenlik duvarı kuralları, port yönlendirmeleri, DHCP ve statik eşleştirmeler, sertifikalı ve `.ovpn` profilli OpenVPN kullanıcıları, WAN panel erişimi ve parola yönetimi). Geçersiz istekler hiçbir ayarı değiştirmez; parolalar ve anahtarlar asla günlüğe yazılmaz. `plusclouds-agent` paketi (`github.com/kaanozkan-81/stratum.agent`) açılışta otomatik başlar, durursa 30 saniye sonra yeniden başlar ve günlükleri her gün döndürülür.
+- **Şablon (template) imaj mühürleme:** Bir sanal makineyi bulut şablonuna dönüştürmeden önce çalıştırılan `stratum-cloud seal --yes --poweroff` komutu makineye özgü tüm gizli anahtarları (panel sertifikası, SSH sunucu anahtarları, VPN sertifika otoritesi, ajanın yapılandırma diski kopyası, günlükler ve `admin` dışındaki kullanıcılar) siler; şablondan açılan her yeni makine kendi anahtarlarını üretir.
 
 ## Sıradaki adımlar
 

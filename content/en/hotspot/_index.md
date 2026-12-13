@@ -28,7 +28,7 @@ The Stratum Hotspot management panel operates at **[https://hotspot.stratumfw.co
 
 ## How it works
 
-1. **The hotspot network** (for example guest Wi‑Fi in a hotel, staff residence, or business) is broadcast by a router or firewall on site. Supported router and firewall types appear in the device-type list on the panel's *Devices* page (for example MikroTik RouterOS).
+1. **The hotspot network** (for example guest Wi‑Fi in a hotel, staff residence, or business) is broadcast by a router or firewall on site. Supported router and firewall types appear in the device-type list on the panel's *Devices* page (including **Stratum Firewall** via `Services > Captive Portal` — standing in directly for a MikroTik router with zero server changes, MAC-address sign-in, `Called-Station-Id`, and 5651 connection logging over UDP `5514` — as well as MikroTik RouterOS).
 2. When a guest joins the Wi‑Fi network, the router's **welcome screen (captive portal)** opens. Customers customize this welcome page in the panel with their own logo, brand color, and multilingual welcome text.
 3. The on-site router queries the central **RADIUS** server to verify credentials (authentication port `1812`, accounting/session port `1813`). The server checks the user account, assigned package (speed and session duration), and the allowed/blocked MAC list defined in the panel before returning an answer.
 4. The router also reports session start and stop accounting records back to the server. The panel displays these in real time across **Active sessions**, **Overview**, and **Logs**.

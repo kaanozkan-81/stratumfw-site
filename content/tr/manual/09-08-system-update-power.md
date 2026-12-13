@@ -14,7 +14,7 @@ translationKey: "manual-09-08-system-update-power"
 
 ![System > Update](/images/manual/update.png)
 
-Stratum FW doğrudan `stratumfw.com` üzerindeki kendi **kriptografik imzalı deposundan** güncellenir. Her güncelleme imzalıdır ve güvenlik duvarı imzası veya sağlama toplamı (checksum) eşleşmeyen hiçbir paketi kabul etmez - güncelleme paketlerine aktarım sırasında müdahale edilemez.
+Stratum FW doğrudan `stratumfw.com` üzerindeki kendi **kriptografik imzalı deposundan** güncellenir. Her güncelleme imzalıdır ve güvenlik duvarı imzası veya sağlama toplamı (checksum) eşleşmeyen hiçbir paketi kabul etmez - güncelleme paketlerine aktarım sırasında müdahale edilemez. Standart sürüm standart imzalı kanaldan, **Stratum FW Cloud Edition** ise kendi özel imzalı kanalından güncellenir; her iki kanal aynı sürüm takvimini taşır ve hiçbir sürüm diğerinin paketlerini almaz.
 
 ### Güncelleme kontrolü
 

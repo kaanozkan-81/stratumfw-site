@@ -25,7 +25,7 @@ Bir *arayüz* (interface), güvenlik duvarının parçası olduğu bir ağdır. 
 | **Interface** | Verdiğiniz açıklama (büyük) ve rol (küçük) - örneğin *GUESTS* / *OPT2*. OPT arayüzlerinde ayrıca türün **WAN** mı yoksa **LAN** mı olduğu gösterilir. **you are here** etiketi, tarayıcınızın panele ulaştığı arayüzü işaretler. Gri renkli satır devre dışı bırakılmış bir arayüzdür. |
 | **Network port** | Arayüzün kullandığı port; buradaki seçiciden değiştirilebilir (aşağıya bakınız). |
 | **Link** | Kablonun takılı ve bağlantının aktif olup olmadığı. |
-| **IPv4** | Arayüzün IP adresi (ve nasıl alındığı). |
+| **IPv4 / IPv6** | Arayüzün IPv4 adresi (ve nasıl alındığı); WAN üzerinde ayrıca etkinleştirilmişse IPv6 adresi ve devredilen önek (*delegated prefix*). |
 | **MAC address** | Portun donanım (MAC) adresi. |
 | **Actions** | **Edit**; OPT arayüzleri için ayrıca **Remove**. |
 
@@ -90,6 +90,22 @@ Bir iç arayüzün IP adresi başka bir alt ağa değiştirildiğinde DHCP ayarl
 
 *OPT2 ağı* gibi arayüz rolünü kullanan güvenlik duvarı kuralları yeni alt ağı otomatik olarak izler. Eski IP adreslerinin elle açıkça yazıldığı kurallar veya takma adlar (aliases) ise elle güncellenmelidir.
 
+## WAN üzerinde IPv6 yapılandırması (Ethernet ve PPPoE)
+
+**Interfaces > WAN** sayfasındaki **IPv6 configuration** bölümü, iç ağları tamamen IPv4 tutarken güvenlik duvarının kendisinin fiber, kablo ve köprü (bridge) kipindeki **PPPoE** hatlar üzerinden IPv6 bağlantısı kurmasını sağlar:
+
+| Kip | Ayarlar ve Desteklenen WAN Türleri | Notlar |
+| :--- | :--- | :--- |
+| **None** *(varsayılan)* | Ek ayar yok. | IPv6 tamamen kapalı kalır; yalnızca IPv4 davranışı korunur. |
+| **DHCPv6** | İstenen önek boyutu (`/48` ile `/64` arası, genellikle `/56` veya `/60`) ve tekil IPv6 adresi talebi. | Standart Ethernet/VLAN WAN ve **PPPoE** WAN (`IPv6CP`) üzerinde desteklenir. |
+| **SLAAC** | Ek ayar yok. | Sağlayıcının yönlendirici duyurularından (*router advertisements*) adres alır; standart WAN ve **PPPoE** WAN (`IPv6CP`) üzerinde çalışır. |
+| **Static** | **IPv6 adresi / önek** ve **Ağ geçidi** (küresel adres veya yönlendiricinin `fe80::` bağlantı-yerel adresi). | PPPoE dışındaki WAN hatlarında sunulur (PPPoE üzerinde statik IPv6 sunulmaz). |
+
+- **WAN IPv6 kapsamı:** Güvenlik duvarı bir IPv6 adresi ve varsayılan rota alır; devredilen önek (*delegated prefix*) kaydedilir ve hem **Interfaces > Assignments** tablosunda hem de **Kontrol Paneli (Dashboard)** WAN kartında gösterilir. İç ağlar IPv4 kalır ve IPv6 üzerinden iç ağ yönlendirmesi yapılmaz.
+- **PPPoE üzerinde IPv6 (`IPv6CP` ve `RFC 7217`):** Köprü kipindeki fiber hatlarda `DHCPv6` veya `SLAAC`, donanım MAC adresinden üretilen adres yerine kararlı özel IPv6 kimliği (`RFC 7217`) kullanılarak doğrudan PPPoE oturumu içinde (`IPv6CP`) müzakere edilir ve her yeniden bağlanmada kendiliğinden kurulur. PPPoE üzerinde IPv6'yı açmak veya kapatmak oturumu bir kez yeniden bağlar; IPv6 kapalıyken PPPoE yapılandırması hiç kesinti olmadan çalışır.
+- **Varsayılan kapalı IPv6 güvenliği:** WAN üzerinde IPv6 açıkken bile güvenlik duvarı zorunlu bağlantı trafiği (yalnızca *link-local* komşuluk keşfi ve yönlendirici duyuruları, DHCPv6 istemcisi, ICMPv6 MTU hata paketleri, izin verilmişse WAN ping ve güvenlik duvarının kendisinin başlattığı giden oturumlar) dışındaki tüm gelen IPv6 paketlerini düşürür. Web paneli, SSH ve diğer hiçbir servis IPv6 üzerinden erişilebilir değildir; IPv6 *forwarding* kapalı kalır.
+- **Yalıtılmış `dhcpcd` ve kesintisiz IPv4:** `dhcpcd` istemcisi yalnızca WAN üzerinde ve yalnızca IPv6 için çalışır; IPv4 adresine, `resolv.conf` DNS ayarlarına, sistem adına veya NTP sunucularına asla dokunmaz. PPPoE dışındaki WAN hatlarında IPv6 ayarını değiştirmek veya geri almak mevcut IPv4 bağlantılarını koparmaz.
+
 ## Bir arayüzü başka bir porta taşıma
 
 **Assigned interfaces** tablosundaki her satırda bir **Network port** seçicisi bulunur. Başka bir port seçip **Save assignments** düğmesine tıklayın. Arayüzün tüm yapılandırması - IP adresi, güvenlik duvarı kuralları, DHCP sunucusu - yeni porta taşınır. Her port aynı anda yalnızca tek bir arayüz tarafından kullanılabilir.
@@ -97,6 +113,8 @@ Bir iç arayüzün IP adresi başka bir alt ağa değiştirildiğinde DHCP ayarl
 Tipik kullanım senaryoları: fiziksel bir portun arızalanması, cihazın farklı port adlarına sahip yeni bir donanım modeliyle değiştirilmesi veya bir ağın fiziksel porttan VLAN yapısına geçirilmesi.
 
 > **Uyarı:** Üzerinden bağlı olduğunuz arayüzü başka bir porta taşımak, kabloyu yeni porta takana kadar bağlantınızı keser. 120 saniye içinde **Keep changes** düğmesine tıklayamazsanız değişiklik otomatik olarak geri alınır - bu nedenle ya kabloyu hızla yeni porta taşıyın ya da değişikliği başka bir arayüzden veya konsoldan (menü seçeneği **1) Assign interfaces**) yapın.
+
+Sanal ağ kartlarında (KVM, XenServer, bulut imajları) portu yeniden başlatmak hat durumunu (*link*) düşürmese bile, başka bir porta taşınan DHCP WAN arayüzünde DHCP istemcisi çalışmıyorsa otomatik olarak başlatılır.
 
 ## Bir arayüzü kaldırma
 

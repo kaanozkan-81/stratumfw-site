@@ -28,7 +28,7 @@ Stratum Hotspot yönetim paneli, Stratum FW ürün ailesinin resmî web sitesine
 
 ## Çalışma mantığı
 
-1. **Hotspot ağı** (örneğin otel, lojman veya işletmedeki Wi‑Fi) bir router ya da güvenlik duvarı üzerinde yayınlanır. Desteklenen cihazlar panelin *Cihazlar* sayfasındaki cihaz türü listesinde görünür (örneğin MikroTik RouterOS).
+1. **Hotspot ağı** (örneğin otel, lojman veya işletmedeki Wi‑Fi) bir router ya da güvenlik duvarı üzerinde yayınlanır. Desteklenen cihazlar panelin *Cihazlar* sayfasındaki cihaz türü listesinde görünür (sunucu tarafında hiçbir değişiklik gerektirmeden MAC adresiyle giriş, `Called-Station-Id` ve UDP `5514` üzerinden 5651 bağlantı kaydıyla doğrudan MikroTik yerine geçebilen **Stratum Firewall** `Services > Captive Portal` ve MikroTik RouterOS dahil).
 2. Misafir ağa bağlandığında cihazın **karşılama ekranı** açılır. Bu ekran müşterinin kendi logosu, rengi ve metinleriyle panelden özelleştirilir.
 3. Giriş bilgileri cihazdan merkezî **RADIUS** sunucusuna sorulur (kimlik doğrulama portu `1812`, hesap/oturum portu `1813`). Sunucu, panelde tanımlı kullanıcıyı, paketi (hız ve süre) ve izinli/engelli MAC listesini kontrol edip cevap verir.
 4. Cihaz, oturum başlangıç ve bitiş bilgilerini de sunucuya bildirir. Panel bu bilgileri **Anlık bağlılar**, **Genel bakış** ve **Kayıtlar** sayfalarında gösterir.
