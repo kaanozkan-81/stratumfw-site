@@ -112,6 +112,18 @@ once a minute - a close lower bound of the real figure.
 Every request carries a Message-Authenticator, and every answer is checked against the shared secret before it
 is believed - an answer with a wrong secret is treated as no answer.
 
+### Working with Stratum Hotspot (and MikroTik RADIUS services)
+
+Stratum FW can stand directly in place of a MikroTik router in front of [**Stratum Hotspot**](/hotspot/) (or any RADIUS hotspot service built for MikroTik) with **no changes on the RADIUS server**. All options below are off by default so existing zones continue to work unchanged:
+
+| Option | What it does |
+| :--- | :--- |
+| **Sign in devices by their MAC address** | Devices accepted by the RADIUS server via their MAC address (on Stratum Hotspot: the allowed MAC list) connect automatically without opening the sign-in page — including printers, smart TVs and headless devices. As on MikroTik, both user name and password are sent as `AA:BB:CC:DD:EE:FF`. Refused addresses are re-checked after **5 minutes**, unanswered ones after **1 minute**. |
+| **5651 connection log** | Streams every connection opened by a signed-in device to a syslog collector (on Stratum Hotspot: UDP port `5514`) in the exact MikroTik firewall-log line format its collector reads: time, device, interface, protocol, inside address and port, MAC address, destination address and port. Repeated first packets of the same connection are sent once, capped at **3,000 records per second**. |
+| **Hotspot name (`Called-Station-Id`)** | Sets the `Called-Station-Id` sent to the RADIUS server for this zone (empty: the zone's own name). |
+
+Speed limits returned by the RADIUS server are enforced automatically in both **`WISPr-Bandwidth-Max-Up/Down`** and **`Mikrotik-Rate-Limit`** formats. In addition, because every new interface starts closed by default, **Services > Captive Portal** displays a clear warning whenever an interface assigned to a zone has no firewall pass rule yet.
+
 ### The page
 
 | Field | Meaning |

@@ -28,7 +28,7 @@ is why a network can be moved to another port without touching its rules.
 | **Interface** | The description you gave (large) and the role (small) - for example *GUESTS* / *OPT2*. OPT interfaces also show whether they are a **WAN** or a **LAN**. **you are here** marks the interface your browser reaches the panel through. A greyed-out line is a disabled interface. |
 | **Network port** | The port the interface uses; it can be changed here (see below). |
 | **Link** | Whether a cable is connected and the link is up. |
-| **IPv4** | The address (and how it was obtained). |
+| **IPv4 / IPv6** | The IPv4 address (and how it was obtained), plus on the WAN any configured IPv6 address and delegated prefix. |
 | **MAC address** | The port's hardware address. |
 | **Actions** | **Edit**; **Remove** for OPT interfaces. |
 
@@ -105,6 +105,22 @@ Changing the address of an internal interface to another network carries its DHC
 Firewall rules that use *the network of OPT2* follow the new network automatically. Rules or aliases with the
 old addresses written out by hand have to be changed by hand.
 
+## IPv6 configuration on the WAN (Ethernet & PPPoE)
+
+**Interfaces > WAN** includes an **IPv6 configuration** section so the firewall itself can connect over IPv6 on fibre, cable, and bridge-mode **PPPoE** lines while keeping every internal network strictly IPv4:
+
+| Mode | Settings & Supported WAN Types | Notes |
+| :--- | :--- | :--- |
+| **None** *(default)* | None. | IPv6 stays completely off, exactly as on an IPv4-only deployment. |
+| **DHCPv6** | Delegated prefix size (`/48` to `/64`, typically `/56` or `/60`) and whether to request an IPv6 address. | Supported on standard Ethernet/VLAN WANs and **PPPoE** WANs (`IPv6CP`). |
+| **SLAAC** | None. | Obtains an IPv6 address from upstream router advertisements. Supported on standard WANs and **PPPoE** WANs (`IPv6CP`). |
+| **Static** | **IPv6 address / prefix** and **Gateway** (global address or `fe80::` link-local router address). | Supported on non-PPPoE WANs (static IPv6 is not offered on PPPoE). |
+
+- **What WAN IPv6 enables:** The firewall receives an IPv6 address and default route, records any delegated prefix, and displays both on **Interfaces > Assignments** and on the **Dashboard** WAN card. Internal networks remain IPv4 and no internal traffic is routed over IPv6.
+- **IPv6 over PPPoE (`IPv6CP` & `RFC 7217`):** On a PPPoE WAN (such as a fibre ONT/modem in bridge mode), `DHCPv6` or `SLAAC` is negotiated directly inside the PPPoE session via `IPv6CP` using a stable private IPv6 interface identifier (`RFC 7217`) rather than a MAC-derived EUI-64 address, and sets itself up automatically after every PPPoE reconnect. Toggling IPv6 on or off on a PPPoE WAN reconnects the PPPoE session once; when IPv6 is `None`, PPPoE works without reconnecting on updates.
+- **Closed-by-default IPv6 security:** Even with IPv6 enabled on the WAN, Stratum FW drops every unsolicited inbound IPv6 packet except link-local neighbour discovery and router advertisements, DHCPv6 client traffic, inbound ICMPv6 errors (path MTU discovery), WAN ping (only when WAN ping is allowed), and outbound connections opened by the firewall itself. The web panel, SSH, and every other service remain unreachable over IPv6, and IPv6 forwarding stays off.
+- **Isolated `dhcpcd` & live IPv4 continuity:** The `dhcpcd` client runs strictly on the WAN for IPv6 only — it never modifies IPv4, `resolv.conf`, the host name, or NTP servers. Changing IPv6 settings on a non-PPPoE WAN does not restart the WAN interface (keeping active IPv4 connections up, including on rollback).
+
 ## Move an interface to another port
 
 Each line of **Assigned interfaces** has a **Network port** selector. Choose another port and click **Save
@@ -118,6 +134,8 @@ from a physical port to a VLAN.
 > port. The change is reverted automatically if you cannot click **Keep changes** within 120 seconds - so either
 > move the cable quickly, or make the change from another interface or from the console (menu option
 > **1) Assign interfaces**).
+
+On virtual network cards (KVM, XenServer, cloud images) where moving a DHCP WAN to another port does not drop link carrier, Stratum FW automatically ensures the DHCP client is started on the new port.
 
 ## Remove an interface
 

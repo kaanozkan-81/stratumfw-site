@@ -189,7 +189,7 @@ Reboot now? [Y/n]:
 
 It takes a few minutes. Remove the stick (or eject the ISO), then press <kbd>Enter</kbd> to reboot.
 
-If a step fails, the installer shows **Installation FAILED at:** with the step and the last lines of its log,
+Only one installation can run at a time (if both screen and serial consoles are open, the second console waits until the first installation finishes). If any step fails — such as partitioning a disk or creating the ZFS pool — installation stops immediately at that step, shows **Installation FAILED at:** with the reason and the last lines of its log,
 and returns to the menu. **2) Shell** lets you read the full log (`/tmp/stratum-install.log`) before you try
 again. The most common causes are a failing disk and a disk that is still in use by another system's RAID or
 ZFS pool.
@@ -377,6 +377,16 @@ Changes made from the console menu are checked, applied and confirmed in the sam
 > **Warning:** The console logs in as `root` automatically and opens this menu, so that a firewall can always
 > be repaired on site. Anyone with physical access to the console has full control of the firewall: keep the
 > machine in a locked room or rack, and treat its serial console cable like a key.
+
+## Stratum FW Cloud Edition
+
+For cloud providers (such as [**PlusClouds**](/plusclouds/)), **Stratum FW Cloud Edition** is distributed as its own dedicated installer image (`stratum-fw-cloud-<version>-amd64.iso`) with its own signed update channel (the standard edition never receives Cloud Edition packages, while both channels carry the same release cycle):
+
+- **Zero-touch installation:** Booting the Cloud ISO installs Stratum FW automatically onto the first disk after a 10-second countdown (pressing <kbd>Enter</kbd> opens the installer menu instead) and restarts straight into the installed system. A disk that already holds Stratum FW is never overwritten, and the interactive setup wizard never runs.
+- **Self-configuration at every start (`cidata`):** At boot, the firewall reads the cloud platform's config drive (`cidata`, `pc-meta-data.json`) and matches network cards by MAC address — configuring the public interface as **WAN (DHCP)** and private networks as **LAN / OPT** (with the platform's address, prefix, MTU, and an automatic DHCP server), alongside the host name and `admin` password. Only settings changed by the platform are updated; your own firewall rules, NAT, VPNs and DHCP customizations are never overwritten, and startup finishes immediately without holding up DHCP or DNS services.
+- **First-start WAN panel access:** After the first start, the web panel (never SSH) is reachable from the WAN so you can review or adjust settings right away; as soon as you restrict or close WAN panel access, your choice stays in place.
+- **Platform agent & 22 JSON operations (`plusclouds-agent`):** Cloud platforms manage the appliance without signing in to the web panel through 22 structured `stratum.*` JSON operations (state, sync, firewall rules, port forwards, DHCP and static mappings, OpenVPN users with certificates and `.ovpn` profiles, WAN panel access, and password rotation). Invalid requests change nothing, and secrets or keys are never written to logs. The `plusclouds-agent` service (`github.com/kaanozkan-81/stratum.agent`) starts at boot, restarts automatically after 30 seconds if interrupted, and rotates its logs daily.
+- **Sealing golden cloud templates:** Run `stratum-cloud seal --yes --poweroff` before turning a VM into a cloud template to erase every per-machine secret (web panel certificate, SSH host keys, VPN certificate authority, cached config-drive state, logs, and panel users other than `admin`) so every cloned instance generates fresh cryptographic identities.
 
 ## Next steps
 

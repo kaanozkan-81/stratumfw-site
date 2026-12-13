@@ -1,7 +1,7 @@
 ---
 title: "İndir"
-seo_title: "Stratum Firewall İndir — Ücretsiz FreeBSD 15.1 amd64 VGA ISO ve Seri IMG (v0.40.1)"
-description: "Stratum Firewall kurulum imajlarını (VGA ekranlar ve sanal makineler için .iso, başsız seri konsollar için .img) SHA-256 doğrulamasıyla ücretsiz indirin; tek tıkla v0.40.1 sürümüne yükseltin."
+seo_title: "Stratum Firewall İndir — Ücretsiz FreeBSD 15.1 amd64 VGA ISO ve Seri IMG (v0.43.1)"
+description: "Stratum Firewall kurulum imajlarını (VGA ekranlar ve sanal makineler için .iso, başsız seri konsollar için .img) SHA-256 doğrulamasıyla ücretsiz indirin; tek tıkla v0.43.1 sürümüne yükseltin."
 lead: "Standart sunucu ve sanal makineler için VGA (.iso), başsız donanımlar için Seri Konsol (.img) kurulum imajlarını SHA-256 doğrulamasıyla indirin — yıllık 0 $ maliyet, sıfır kullanıcı ve tünel sınırı."
 url: "/tr/download/"
 translationKey: "download"
@@ -668,16 +668,17 @@ body .dl-layout a.dl-link-btn-light:hover {
   border-color: #B45309 !important;
   color: #78350F !important;
 }
+body .dl-layout .dl-changelog-body ul.dl-cl-list li.dl-cl-subitem { margin-left: 20px !important; list-style-type: circle !important; }
 </style>
 
 <div class="dl-layout">
-<div id="v0401-online-upgrade-note" class="dl-upgrade-banner">
+<div id="v0431-online-upgrade-note" class="dl-upgrade-banner">
   <div class="dl-upgrade-top">
-    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>GÜNCEL İMZALI SÜRÜM: v0.40.1 • 26 KASIM 2026</span>
-    <a href="#changelog" class="dl-upgrade-link">v0.40.1 Sürüm Notlarını İncele &rarr;</a>
+    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>GÜNCEL İMZALI SÜRÜM: v0.43.1 • 12 ARALIK 2026</span>
+    <a href="#changelog" class="dl-upgrade-link">v0.43.1 Sürüm Notlarını İncele &rarr;</a>
   </div>
-  <h2>Doğrulanmış v0.39.5 Medyasıyla Kurun, Tek Tıkla v0.40.1 Sürümüne Yükseltin</h2>
-  <p>Aşağıdaki doğrulanmış <code>v0.39.5</code> kurulum imajıyla sistemi kurduktan sonra <strong>System &gt; Update</strong> (<code>stratum-update run</code>) üzerinden <strong>OpenZFS Önyükleme Ortamı</strong> geri dönüş güvencesiyle tek tıkla imzalı <strong>v0.40.1</strong> sürümüne yükseltebilirsiniz — <strong>HTTP/HTTPS İndirme Kontrolü ve Gizlenmiş Program Tespiti</strong> (<code>Inspection CA</code>), <strong>Kapalı Başlayan Sıfır-Güven Arayüzler</strong> (<code>Allow internet access</code>), <strong>Web Filtresi Anahtar Kelimeler</strong>, <strong>Capsicum Uygulama Kontrolü</strong> ve <strong>16 Araçlı Yapay Zeka Asistanı</strong> dahil tüm yenilikler otomatik kurulur.</p>
+  <h2>Doğrulanmış v0.39.5 Medyasıyla Kurun, Tek Tıkla v0.43.1 Sürümüne Yükseltin</h2>
+  <p>Aşağıdaki doğrulanmış <code>v0.39.5</code> kurulum imajıyla sistemi kurduktan sonra <strong>System &gt; Update</strong> (<code>stratum-update run</code>) üzerinden <strong>OpenZFS Önyükleme Ortamı</strong> geri dönüş güvencesiyle tek tıkla imzalı <strong>v0.43.1</strong> sürümüne yükseltebilirsiniz (standart sürüm ve <strong>Stratum FW Cloud Edition</strong> kendi imzalı kanallarından aynı sürümü alır) — <strong>Stratum Hotspot Uyumlu Captive Portal</strong> (MAC girişi ve UDP <code>5514</code> 5651 bağlantı günlüğü), <strong>WAN IPv6 ve PPPoE IPv6CP</strong> (<code>DHCPv6</code> / <code>SLAAC</code> / <code>Static</code>), <strong>HTTP/HTTPS İndirme Kontrolü</strong> (<code>Inspection CA</code>), <strong>Kapalı Başlayan Arayüzler</strong> ve <strong>Capsicum Uygulama Kontrolü</strong> dahil tüm yenilikler otomatik kurulur.</p>
 </div>
 
 <div class="dl-meta-bar">
@@ -687,7 +688,7 @@ body .dl-layout a.dl-link-btn-light:hover {
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">GÜNCEL İMZALI SÜRÜM</span>
-    <span class="dl-meta-val">v0.40.1 · 2026-11-26</span>
+    <span class="dl-meta-val">v0.43.1 · 2026-12-12</span>
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">İMAJ BOYUTLARI (.iso / .img)</span>
@@ -806,16 +807,23 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 
 <div class="dl-sec-head">
   <span class="dl-eyebrow">Sürüm Öne Çıkanları</span>
-  <h2>v0.40.0 Sürümüne Kadar Öne Çıkan Yenilikler</h2>
+  <h2>v0.43.1 Sürümüne Kadar Öne Çıkan Yenilikler</h2>
   <p>İmzalı çevrimiçi (<code>System &gt; Update</code>) veya çevrimdışı (<code>.sfu</code>) güncellemeyle kurulumunuza gelen başlıca kurumsal güvenlik ve ağ yetenekleri:</p>
 </div>
 
 <div class="dl-news-grid">
   <div class="dl-news-item">
-    <span class="dl-news-ver">v0.39.6 – v0.40.1 • YENİ</span>
+    <span class="dl-news-ver">v0.41.1 – v0.43.1 • YENİ</span>
+    <h3>Stratum Hotspot Uyumlu Captive Portal, WAN IPv6 (PPPoE) ve Cloud Edition</h3>
+    <p><strong>Stratum Hotspot</strong> önünde sunucu değişikliği gerektirmeden MikroTik yerine geçin (MAC adresiyle giriş ve UDP <code>5514</code> üzerinden <strong>5651 bağlantı kaydı</strong>); köprü kipindeki fiber <strong>PPPoE</strong> (<code>IPv6CP</code>) dahil varsayılan kapalı <strong>WAN IPv6</strong> (<code>DHCPv6</code>, <code>SLAAC</code>, <code>Static</code>) desteğini açın; bulutta <strong>Stratum FW Cloud Edition</strong> (<code>cidata</code> + 22 <code>stratum.*</code> JSON ajan işlemi) ile sıfır dokunuşla kurulum yapın. <a href="/tr/manual/services-captive-portal/">Bölüm 07.6 &rarr;</a></p>
+  </div>
+
+  <div class="dl-news-item">
+    <span class="dl-news-ver">v0.39.6 – v0.40.1</span>
     <h3>İndirme Kontrolü, Gizlenmiş Program Tespiti ve Kapalı Arayüzler</h3>
     <p>HTTP/HTTPS indirmelerini (<code>gzip</code>/<code>deflate</code> sıkıştırmalı aktarımlar dahil) ilk baytlarından inceleyerek <code>.pdf</code>/<code>.jpg</code> kılıflı gizlenmiş <code>.exe</code> programlarını yakalar; içeriği düz metin olan verileri (Google <code>response.bin</code> JSON yanıtları gibi) engellemez ve kapalı başlayan arayüzleri <code>Allow internet access</code> ile internete açar. <a href="/tr/manual/firewall-download-control/">Bölüm 06.9 &rarr;</a></p>
   </div>
+
   <div class="dl-news-item">
     <span class="dl-news-ver">v0.38.0 – v0.39.5</span>
     <h3>Capsicum Uygulama Kontrolü, HTTPS Engelleme Sayfası ve Kelime Tespiti</h3>
@@ -839,12 +847,6 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
     <h3>Kurumsal S2S VPN, VLAN Matrisi ve Şifreli Yedekleme</h3>
     <p>FortiGate, Cisco ve MikroTik uyumlu çekirdek ESP (<code>enc0</code>) IPsec (<code>IKEv2/IKEv1</code>), OpenSSL anahtar üretimli adanmış <code>wg1+</code> WireGuard S2S, 30 günlük Ağlar Arası VLAN matrisi ve zamanlanmış şifreli SFTP/SMB yedekleme (<code>AES-256-GCM</code>). <a href="/tr/manual/vpn-ipsec/">Bölüm 08.4 &rarr;</a></p>
   </div>
-
-  <div class="dl-news-item">
-    <span class="dl-news-ver">v0.27.1 – v0.31.6</span>
-    <h3>120 sn Safe-Apply, TOTP 2FA ve OPNsense Geçişi</h3>
-    <p>Kilitlenme önleyici 120 saniyelik Safe-Apply otomatik geri alma (CLI üzerinde 180 sn), tarayıcı içi yerel QR kodlu TOTP 2FA, sıfır <code>igb/netmap</code> WAN hat düşmeli güncellemeler ve tek adımda OPNsense <code>config.xml</code> + OpenVPN PKI geçiş sihirbazı. <a href="/tr/manual/migrating-from-opnsense/">Bölüm 12.1 &rarr;</a></p>
-  </div>
 </div>
 
 <!-- STRATUM-DL-CHANGELOG-START -->
@@ -852,6 +854,87 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
   <summary class="dl-changelog-summary">Tüm Sürüm Notları ve Değişiklik Geçmişini Göster (Tam Arşiv)</summary>
   <div class="dl-changelog-body">
 <p class="dl-cl-p">Stratum FW üzerindeki tüm önemli değişiklikler en yeniden eskiye doğru burada listelenir. Stratum FW kendisini imzalı güncelleme sunucusundan (<strong>System &gt; Update</strong>) veya çevrimdışı güncelleme dosyasından (<code>.sfu</code>) günceller; her güncelleme yeni bir ZFS önyükleme ortamı (Boot Environment) oluşturur, böylece önceki sürüme istenildiği zaman geri dönülebilir.</p>
+<p class="dl-cl-p">En yeni sürüm en üsttedir. Standart sürüm standart kanaldan, Cloud Edition ise kendi imzalı kanalından güncellenir; 0.43.0 sürümünden itibaren her iki kanal aynı sürümü taşır.</p>
+<h3 class="dl-cl-ver">0.43.1 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Düzeltildi</h4>
+<ul class="dl-cl-list">
+<li><strong>Cloud Edition: ilk açılış.</strong> Platform ayarları saniyeler içinde uygulanıyor, ancak başlangıç süreci bu ayarların başlattığı servisleri (DHCP/DNS, DHCP istemcisi, saat, günlük toplayıcılar) 3 dakika boyunca bekliyor ve süre dolduğunda bunları durduruyordu: ilk açılış dakikalar sürüyor ve bir sonraki yeniden başlatmaya kadar DHCP/DNS kapalı kalıyordu. Başlangıç süreci artık yalnızca ayarların uygulanmasını bekler; başlatılan servisler kesintisiz çalışmaya devam eder.</li>
+</ul>
+<h4 class="dl-cl-sub">Notlar</h4>
+<ul class="dl-cl-list">
+<li>Her iki güncelleme kanalında da yayınlandı. Yalnızca Cloud Edition etkilenir; standart sürümde herhangi bir değişiklik yoktur.</li>
+</ul>
+<h3 class="dl-cl-ver">0.43.0 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Eklendi</h4>
+<ul class="dl-cl-list">
+<li><strong>Captive portal: Stratum Hotspot ile doğrudan çalışır</strong> - güvenlik duvarı, bir Stratum Hotspot (veya MikroTik için kurulmuş herhangi bir RADIUS hotspot servisi) önünde doğrudan MikroTik yönlendirici yerine geçebilir; sunucu tarafında hiçbir değişiklik gerekmez.</li>
+<li class="dl-cl-subitem"><strong>MAC adresiyle oturum açma.</strong> <em>"Sign in devices by their MAC address"</em> seçeneği açıkken, RADIUS sunucusunun MAC adresiyle kabul ettiği cihazlar (Stratum Hotspot: izinli MAC listesi) karşılama sayfası açılmadan bağlanır; tarayıcı açmayan yazıcılar, televizyonlar ve diğer uç cihazlar da bu sayede doğrudan ağa katılır. MikroTik üzerinde olduğu gibi kullanıcı adı ve parola olarak cihazın MAC adresi (<code>AA:BB:CC:DD:EE:FF</code>) gönderilir. Reddedilen bir adres 5 dakika sonra, yanıt alınamayan bir adres 1 dakika sonra yeniden sorulur.</li>
+<li class="dl-cl-subitem"><strong>5651 bağlantı kaydı.</strong> Oturum açmış bir cihazın başlattığı her bağlantı, MikroTik güvenlik duvarı günlük satırı biçiminde (zaman, cihaz, arayüz, protokol, iç IP ve port, MAC adresi, hedef IP ve port) bir syslog sunucusuna (Stratum Hotspot: hotspot sunucusu, UDP <code>5514</code>) gönderilebilir. Aynı bağlantının tekrarlayan ilk paketleri yalnızca bir kez gönderilir; saniyede en fazla <code>3000</code> kayıt iletilir.</li>
+<li class="dl-cl-subitem"><strong>Hotspot adı.</strong> RADIUS sunucusuna gönderilen <code>Called-Station-Id</code> değeri bölge (zone) bazında ayarlanabilir (varsayılan: bölgenin kendi adı).</li>
+<li><strong>Services &gt; Captive Portal</strong>, bir bölgeye bağlı arayüzde hiçbir geçiş (pass) kuralı yoksa uyarı verir; her arayüz kapalı başladığından cihazlar oturum açsa bile kural olmadan hiçbir yere ulaşamazdı.</li>
+</ul>
+<h4 class="dl-cl-sub">Notlar</h4>
+<ul class="dl-cl-list">
+<li>Yeni seçeneklerin tümü varsayılan olarak kapalıdır; mevcut bölgeler eskisi gibi çalışmaya devam eder.</li>
+<li>RADIUS sunucusundan gelen hız sınırları her iki biçimde de otomatik uygulanır: <code>WISPr-Bandwidth-Max-Up/Down</code> ve <code>Mikrotik-Rate-Limit</code>.</li>
+</ul>
+<h3 class="dl-cl-ver">0.42.1 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Eklendi</h4>
+<ul class="dl-cl-list">
+<li><strong>PPPoE üzerinde IPv6.</strong> Bir PPPoE WAN bağlantısı artık köprü (bridge) kipindeki çoğu fiber hatta olduğu gibi IPv6 kullanabilir (<code>Interfaces &gt; WAN &gt; IPv6</code>: <code>DHCPv6</code> veya <code>SLAAC</code>). IPv6 doğrudan PPPoE oturumu üzerinde müzakere edilir (<code>IPv6CP</code>); adres, varsayılan rota ve devredilen önek (delegated prefix) oturum üzerinden alınır ve <code>Interfaces &gt; Assignments</code> ile kontrol panelinde gösterilir. Hat yeniden bağlandığında IPv6 kendiliğinden tekrar kurulur.</li>
+<li>PPP bağlantılarında güvenlik duvarı donanım adresinden türetilen bir adres yerine kararlı özel IPv6 adresi (<code>RFC 7217</code>) kullanır.</li>
+</ul>
+<h4 class="dl-cl-sub">Değiştirildi</h4>
+<ul class="dl-cl-list">
+<li>PPPoE üzerinde statik IPv6 adresi sunulmaz (<code>DHCPv6</code> veya <code>SLAAC</code> kullanılır).</li>
+<li>Bir PPPoE WAN üzerinde IPv6'yı açmak veya kapatmak PPPoE oturumunu bir kez yeniden bağlar. IPv6 kapalıyken PPPoE yapılandırması eskisiyle birebir aynıdır; bu güncellemeyi kurmak PPPoE bağlantısını kesmez.</li>
+</ul>
+<h4 class="dl-cl-sub">Düzeltildi</h4>
+<ul class="dl-cl-list">
+<li><strong>Portlar arasında taşındıktan sonra adres alamayan DHCP WAN.</strong> Sanal ağ kartlarında (KVM, XenServer, bulut imajları) bir portu yeniden başlatmak hat durumunu (link) düşürmediği için FreeBSD DHCP istemcisini yeniden başlatmıyordu: başka bir porta taşınıp geri alınan bir WAN adresi olmadan kalıyordu. DHCP istemcisi artık çalışmıyorsa otomatik başlatılır.</li>
+<li><code>Interfaces &gt; WAN</code>: bilgilendirme notu artık altındaki alanın etiketine temas etmiyor.</li>
+</ul>
+<h3 class="dl-cl-ver">0.42.0 - 2026-12-12</h3>
+<h4 class="dl-cl-sub">Eklendi</h4>
+<ul class="dl-cl-list">
+<li><strong>WAN üzerinde IPv6 (IPv6 desteğinin ilk adımı).</strong> <code>Interfaces &gt; WAN</code> sayfasına yeni <strong>IPv6 configuration</strong> bölümü eklendi:</li>
+<li class="dl-cl-subitem"><strong>DHCPv6</strong> - servis sağlayıcıdan bir IPv6 adresi ve devredilen önek (<em>delegated prefix</em>) alır (çoğu fiber ve kablo internet hattı). İstenen önek boyutu (<code>/48</code> ile <code>/64</code> arası, genellikle <code>/56</code> veya <code>/60</code>) ve ayrıca tekil adres istenip istenmeyeceği seçilebilir.</li>
+<li class="dl-cl-subitem"><strong>SLAAC</strong> - yalnızca sağlayıcının yönlendirici duyurularından (<em>router advertisements</em>) adres alır.</li>
+<li class="dl-cl-subitem"><strong>Static</strong> - ağ geçidiyle birlikte sabit bir IPv6 adresi (küresel bir adres veya yönlendiricinin <code>fe80::</code> bağlantı-yerel adresi).</li>
+<li class="dl-cl-subitem"><strong>None</strong> - varsayılan: IPv6 eskisi gibi tamamen kapalı kalır.</li>
+<li>IPv6 bu aşamada güvenlik duvarının kendisi içindir: güvenlik duvarı bir IPv6 adresi ve varsayılan rota alır; devredilen önek kaydedilir ve ekranda gösterilir. İç ağlar IPv4 kalır ve IPv6 üzerinden hiçbir iç trafik yönlendirilmez.</li>
+<li>WAN arayüzünün IPv6 adresi ve devredilen öneki <code>Interfaces &gt; Assignments</code> sayfasında ve kontrol panelindeki WAN kartında gösterilir.</li>
+</ul>
+<h4 class="dl-cl-sub">Güvenlik</h4>
+<ul class="dl-cl-list">
+<li>IPv6 varsayılan olarak kapalı kalır. WAN üzerinde IPv6 etkinleştirildiğinde dahi güvenlik duvarı bağlantının çalışması için zorunlu olanlar dışındaki tüm gelen IPv6 paketlerini düşürür: komşuluk keşfi ve yönlendirici duyuruları (yalnızca <em>link-local</em>), DHCPv6 istemcisi, gelen ICMPv6 hata iletileri (<em>path MTU discovery</em>), WAN ping izni açıkken ping ve güvenlik duvarının kendisinin başlattığı bağlantılar. Web paneli, SSH ve diğer hiçbir servis IPv6 üzerinden erişilebilir değildir. IPv6 paket yönlendirme (<em>forwarding</em>) kapalı kalır.</li>
+<li>IPv6 istemcisi (<code>dhcpcd</code>) yalnızca WAN üzerinde ve yalnızca IPv6 için çalışır: IPv4 ayarlarına, DNS sunucularına (<code>resolv.conf</code>), sistem adına (<em>hostname</em>) veya saat sunucularına asla dokunmaz.</li>
+</ul>
+<h4 class="dl-cl-sub">Değiştirildi</h4>
+<ul class="dl-cl-list">
+<li>WAN'ın IPv6 ayarlarını değiştirmek WAN arayüzünü yeniden başlatmaz: IPv6 uygulanırken mevcut IPv4 bağlantıları ayakta kalır ve onaylanmayan bir değişiklik de aynı şekilde kesintisiz geri alınır.</li>
+<li>Yeni bağımlılık: <code>dhcpcd</code> (güncellemeyle birlikte otomatik kurulur ve kurulum imajında hazır gelir).</li>
+</ul>
+<h4 class="dl-cl-sub">Notlar</h4>
+<ul class="dl-cl-list">
+<li>PPPoE üzerinde IPv6 desteği <code>0.42.1</code> sürümüyle tamamlandı.</li>
+</ul>
+<h3 class="dl-cl-ver">0.41.1 - 2026-12-06</h3>
+<h4 class="dl-cl-sub">Eklendi</h4>
+<ul class="dl-cl-list">
+<li><strong>Stratum FW Cloud Edition.</strong> Bulut sağlayıcıları için kendi kurulum imajına (<code>stratum-fw-cloud-&lt;version&gt;-amd64.iso</code>) ve kendi imzalı güncelleme kanalına sahip ayrı bir sürüm. Standart sürüm değişmeden kalır ve Cloud Edition paketlerini hiçbir zaman almaz.</li>
+<li class="dl-cl-subitem"><strong>Her açılışta kendini yapılandırır.</strong> Güvenlik duvarı bulut platformunun yapılandırma diskini (<code>cidata</code>, <code>pc-meta-data.json</code>) okur: ağ kartları MAC adresiyle eşleştirilir, genel ağ WAN (DHCP) olur, özel ağlar ise platformun verdiği adres, önek ve MTU değerleriyle LAN / OPT olarak atanır; sistem adı (<em>hostname</em>) ve yönetici parolası platformu takip eder. Yalnızca platform tarafında değişen ayarlar uygulanır; müşterinin kendi güvenlik duvarı kuralları, NAT, VPN ve DHCP ayarları hiçbir zaman ezilmez. İç ağlara otomatik olarak DHCP sunucusu tanımlanır.</li>
+<li class="dl-cl-subitem"><strong>Sorularsız kur ve çalıştır.</strong> Cloud ISO, 10 saniyelik geri sayımın ardından (<code>Enter</code> tuşu bunun yerine kurulum menüsünü açar) kendisini ilk diske kurar ve kurulu sisteme yeniden başlar. Cloud Edition'da ilk açılış sihirbazı hiçbir zaman çalışmaz; ayarlar doğrudan yapılandırma diskinden gelir. Üzerinde zaten Stratum FW kurulu olan bir disk hiçbir zaman ezilmez.</li>
+<li class="dl-cl-subitem"><strong>Platformun ajanı tarafından yönetilir.</strong> Panele giriş yapmadan JSON girdi/çıktılı 22 <code>stratum.*</code> işlemi: durum sorgulama, senkronizasyon, güvenlik duvarı kuralları, port yönlendirmeleri, DHCP ve statik eşleştirmeler, sertifikalı ve <code>.ovpn</code> profilli OpenVPN kullanıcıları, WAN üzerinden panel erişimi ve parolalar. Geçersiz istekler hiçbir şeyi değiştirmez; parolalar ve özel anahtarlar hiçbir zaman günlüğe yazılmaz.</li>
+<li class="dl-cl-subitem"><strong>PlusClouds ajan paketi</strong> (<code>plusclouds-agent</code>), <code>github.com/kaanozkan-81/stratum.agent</code> kaynağından derlenmiştir: açılışta başlar, durursa 30 saniye sonra kendisini yeniden başlatır ve günlüğü her gün döndürülür (<em>log rotation</em>).</li>
+<li class="dl-cl-subitem"><strong>Şablon imajları.</strong> <code>stratum-cloud seal --yes --poweroff</code> komutu makineye özgü tüm gizli verileri (panel sertifikası, SSH sunucu anahtarları, VPN sertifika otoritesi, ajanın yapılandırma diski kopyası, günlükler, <code>admin</code> dışındaki kullanıcılar) temizler; böylece şablondan üretilen her sanal makine kendi benzersiz anahtarlarını üretir.</li>
+<li class="dl-cl-subitem"><strong>İlk açılışta internetten web paneli.</strong> Müşterinin ilk ayarlarını yapabilmesi için ilk açılış sonrasında web paneli (SSH değil) WAN üzerinden erişilebilirdir; müşteri erişimi kısıtladığında veya kapattığında bu tercih kalıcı olarak korunur.</li>
+</ul>
+<h4 class="dl-cl-sub">Düzeltildi</h4>
+<ul class="dl-cl-list">
+<li><strong>Kurulum aracı: aynı anda yalnızca tek kurulum.</strong> Kurulum aracının hem ekranda hem de seri konsolda çalıştığı imajlarda aynı anda iki kurulum başlayıp diski bozabiliyordu; artık ikinci konsol birincinin tamamlanmasını bekler.</li>
+<li><strong>Kurulum aracı: başarısız adımlar kurulumu durdurur.</strong> Bölümlendirilemeyen bir disk veya oluşturulamayan bir ZFS havuzu <code>"ok"</code> olarak raporlanıp kafa karıştırıcı hatalarla devam edebiliyordu; artık kurulum tam o adımda nedenini göstererek durur.</li>
+</ul>
 <h3 class="dl-cl-ver">0.40.1 - 2026-11-26</h3>
 <h4 class="dl-cl-sub">Düzeltildi</h4>
 <ul class="dl-cl-list">
@@ -1097,7 +1180,7 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 <h4 class="dl-cl-sub">Eklendi</h4>
 <ul class="dl-cl-list">
 <li>NAT &gt; Port Yönlendirme: <strong>Tümü / Varsayılan / Özel</strong> görünümleri eklendi. Varsayılan kayıtlar Stratum'un kendi oluşturduğu yönlendirmeleri (istisnalarıyla birlikte Zorunlu DNS), özel kayıtlar ise tanımladığınız port yönlendirmelerini gösterir.</li>
-<li>NAT &gt; Port Yönlendirme ve NAT &gt; Giden (manuel kurallar): Güvenlik Duvarı &gt; Kurallar sayfasındaki gibi **ayırıcı başlıklar (separators)<strong> ve </strong>yukarı / aşağı taşıma** okları eklendi.</li>
+<li>NAT &gt; Port Yönlendirme ve NAT &gt; Giden (manuel kurallar): Güvenlik Duvarı &gt; Kurallar sayfasındaki gibi <strong>ayırıcı başlıklar (separators)</strong> ve <strong>yukarı / aşağı taşıma</strong> okları eklendi.</li>
 </ul>
 <h4 class="dl-cl-sub">Değiştirildi</h4>
 <ul class="dl-cl-list">

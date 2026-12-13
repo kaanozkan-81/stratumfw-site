@@ -15,8 +15,7 @@ translationKey: "manual-09-08-system-update-power"
 ![System > Update](/images/manual/update.png)
 
 Stratum FW is updated from its own **signed repository** at stratumfw.com. Every update is signed, and the
-firewall refuses any package whose signature or checksum does not match - an update cannot be tampered with on
-the way.
+firewall refuses any package whose signature or checksum does not match - an update cannot be tampered with on the way. The standard edition updates from the standard signed channel, while **Stratum FW Cloud Edition** updates from its own dedicated signed channel (both channels carry the same releases, and neither edition ever receives the other's packages).
 
 ### Checking
 

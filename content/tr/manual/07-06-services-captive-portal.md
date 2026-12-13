@@ -95,6 +95,18 @@ client stratum-fw {
 
 Her RADIUS isteği `Message-Authenticator` içerir ve gelen her yanıt kabul edilmeden önce paylaşımlı gizli anahtarla doğrulanır - yanlış anahtarla imzalanmış bir yanıt hiç yanıt gelmemiş gibi reddedilir.
 
+### Stratum Hotspot (ve MikroTik RADIUS servisleri) ile doğrudan çalışma
+
+Stratum FW, [**Stratum Hotspot**](/tr/hotspot/) (veya MikroTik için tasarlanmış herhangi bir RADIUS hotspot servisi) önünde **sunucu tarafında hiçbir değişiklik gerektirmeden** doğrudan bir MikroTik yönlendirici yerine geçebilir. Aşağıdaki tüm seçenekler varsayılan olarak kapalıdır; mevcut bölgeler eskisi gibi çalışmaya devam eder:
+
+| Seçenek | İşlevi |
+| :--- | :--- |
+| **Sign in devices by their MAC address (MAC adresiyle giriş)** | RADIUS sunucusunun MAC adresiyle onayladığı cihazlar (Stratum Hotspot üzerinde: izinli MAC listesi) karşılama sayfası açılmadan otomatik bağlanır — tarayıcı açmayan ağ yazıcıları, televizyonlar ve IoT cihazları dahil. Tıpkı MikroTik'te olduğu gibi kullanıcı adı ve parola olarak MAC adresi (`AA:BB:CC:DD:EE:FF`) gönderilir. Reddedilen adresler **5 dakika**, yanıt alınamayanlar **1 dakika** sonra yeniden sorulur. |
+| **5651 connection log (5651 bağlantı günlüğü)** | Oturum açmış bir cihazın başlattığı her bağlantıyı, toplayıcının okuduğu MikroTik güvenlik duvarı günlük satırı biçiminde (zaman, cihaz, arayüz, protokol, iç IP ve port, MAC adresi, hedef IP ve port) syslog sunucusuna (Stratum Hotspot üzerinde UDP `5514`) gönderir. Aynı bağlantının tekrarlayan ilk paketleri yalnızca bir kez iletilir; saniyede en fazla **3.000 kayıt** gönderilir. |
+| **Hotspot name (`Called-Station-Id`)** | RADIUS sunucusuna gönderilen `Called-Station-Id` kimliğini bölge bazında belirler (boş bırakılırsa bölgenin kendi adı gönderilir). |
+
+RADIUS sunucusundan dönen hız sınırları hem **`WISPr-Bandwidth-Max-Up/Down`** hem de **`Mikrotik-Rate-Limit`** biçiminde otomatik uygulanır. Ayrıca her yeni arayüz kapalı başladığı için, bölgeye bağlı bir arayüzde henüz geçiş (*pass*) kuralı bulunmuyorsa **Services > Captive Portal** ekranda açık bir uyarı gösterir.
+
 ### Karşılama sayfası (The page)
 
 | Alan | Anlamı |
