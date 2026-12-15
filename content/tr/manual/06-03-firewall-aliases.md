@@ -18,6 +18,8 @@ Bir takma ad (alias), bir adres veya port grubuna anlamlı bir isim verir. Güve
 
 ![Firewall > Aliases](/images/manual/fw-aliases.png)
 
+> **Yerleşik adres nesneleri ve servis grupları:** Her arayüz için alt ağ değiştiğinde kendiliğinden güncellenen FortiGate tarzı bir adres nesnesi (örneğin **`"LAN address"`**) ile yerleşik servisler (**`HTTP`**, **`HTTPS`**, **`DNS`**, **`SSH`**, **`RDP`**, **`SMB`**, …) ve servis grupları (**`Web Access`**, **`Email Access`**, **`Windows AD`**, **`Remote Access`**) hazır gelir; bunları [**Firewall > Rules**](/tr/manual/firewall-rules/) altında ayrıca takma ad oluşturmadan doğrudan seçebilirsiniz.
+
 ## Takma ad (Alias) türleri
 
 | Tür | İçerik | Örnek | Kullanıldığı yerler |

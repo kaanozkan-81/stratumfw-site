@@ -20,6 +20,10 @@ translationKey: "manual-09-03-system-settings-logging-notifications"
 
 Günlükler [**Diagnostics > System Logs**](/tr/manual/diagnostics-system-logs/) ve [**Diagnostics > Firewall Log**](/tr/manual/diagnostics-firewall-log/) sayfalarından okunur.
 
+### Trafik Günlüğü (Traffic Log) etkinleştirme ve saklama süresi
+
+[**Log & Monitor > Traffic Log**](/tr/manual/log-monitor-traffic-log/) özelliğini buradaki **System > Settings > Logging** bölümünden açabilirsiniz (etkinleştirilene kadar varsayılan olarak kapalıdır). Ayrıntılı bağlantı kayıtları belirlenen disk sınırı dahilinde varsayılan olarak **30 gün** boyunca (süre ayarlanabilir) tutulur; **saatlik ve günlük toplamlar** ise kalıcı olarak saklanır.
+
 ### Günlükleri uzak bir syslog sunucusuna gönderme
 
 Günlükleri uzun süreli saklayan bir NAS veya merkezi günlük sunucusu için - örneğin otel ve halka açık misafir ağlarında **yasal mevzuat gereği saklanması zorunlu kayıtlar** için - en fazla iki uzak syslog sunucusu tanımlanabilir.

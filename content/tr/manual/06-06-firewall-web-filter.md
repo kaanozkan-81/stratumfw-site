@@ -43,6 +43,8 @@ Yeni seçilen kategoriler Apply işlemi sırasında indirilir. Çok geniş kateg
 
 ![Bir Web Filtresi politikası](/images/manual/wf-policy.png)
 
+Politikalar yalnızca bir ağ arayüzünü değil, [**Firewall > Network Users**](/tr/manual/firewall-network-users/) altında IP veya MAC adresine göre tanımlanan belirli bir **kullanıcıyı** veya **cihaz grubunu** da doğrudan hedefleyebilir; böylece aynı ağdaki farklı kişi ve ekiplere ayrı Web Filtresi kuralları uygulanabilir.
+
 ### Kategoriler
 
 | Grup | Kategoriler |

@@ -66,7 +66,7 @@
     <section style="margin-bottom: 40px;">
       <div class="manual-sec-head">
         <h2>{{ if $isTR }}Bölümler{{ else }}Chapters{{ end }}</h2>
-        <span>{{ if $isTR }}Kurulumdan güvenlik duvarı kurallarına, Uygulama Kontrolü, Web Filtresi Anahtar Kelimeleri, VPN, Captive Portal, Yapay Zeka Asistanı ve OPNsense geçişine kadar 47 bölümlük tam başvuru kılavuzu.{{ else }}Complete 47-chapter reference guide covering installation, firewall rules, Application Control, Web Filter Keywords, VPN, Captive Portal, AI Assistant, and OPNsense migration.{{ end }}</span>
+        <span>{{ if $isTR }}Kurulumdan güvenlik duvarı kurallarına, Uygulama Kontrolü, Web Filtresi Anahtar Kelimeleri, VPN, Captive Portal, Yapay Zeka Asistanı ve OPNsense geçişine kadar {{ len $pages }} bölümlük tam başvuru kılavuzu.{{ else }}Complete {{ len $pages }}-chapter reference guide covering installation, firewall rules, Application Control, Web Filter Keywords, VPN, Captive Portal, AI Assistant, and OPNsense migration.{{ end }}</span>
       </div>
 
       <div class="manual-ch-grid">

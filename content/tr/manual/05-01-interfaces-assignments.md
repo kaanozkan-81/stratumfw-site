@@ -16,6 +16,13 @@ Bir *arayüz* (interface), güvenlik duvarının parçası olduğu bir ağdır. 
 
 ![Interfaces > Assignments](/images/manual/if-assignments.png)
 
+## Birleşik Arayüz ve VLAN ekranı, Port0 adlandırması ve gerçek hat durumu
+
+Arayüzler ve VLAN'lar artık Sophos tarzında **tek bir birleşik ekranda** bir arada yönetilir:
+
+- **Sade port adları (`Port0`, `Port1`, `"Port1 VLAN 10"`):** Fiziksel ağ portları **`Port0`**, **`Port1`**, **`Port2`**, … olarak, VLAN'lar ise **`"Port1 VLAN 10"`** biçiminde gösterilir; panelde artık `igb0` veya `OPT1` gibi teknik sürücü ve yuva kodları yer almaz.
+- **Gerçek fiziksel ve VLAN hat durumu:** Kablosu takılı olmayan bir port **`Down`** görünür; **2 dakika** boyunca hiçbir trafik taşımayan bir VLAN da **`Down`** olarak işaretlenerek switch veya trunk etiket uyumsuzluklarını hemen ortaya çıkarır.
+
 ## Arayüz listesi
 
 **Assigned interfaces** tablosu her arayüz için bir satır gösterir:

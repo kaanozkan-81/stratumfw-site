@@ -2,6 +2,47 @@ Stratum FW üzerindeki tüm önemli değişiklikler en yeniden eskiye doğru bur
 
 En yeni sürüm en üsttedir. Standart sürüm standart kanaldan, Cloud Edition ise kendi imzalı kanalından güncellenir; 0.43.0 sürümünden itibaren her iki kanal aynı sürümü taşır.
 
+## 0.45.0 — 15 Aralık 2026
+
+Müşterilerden ve iş ortaklarından gelen saha talepleri: daha sade bir ağaç menü ve birleşik arayüz ekranı, FortiGate tarzı güvenlik duvarı nesneleri, kullanıcı bazlı web filtreleme, DNS sağlık denetimi ve yepyeni Trafik Günlüğü (*Traffic Log*).
+
+### Yeni: Trafik Günlüğü (Log & Monitor > Traffic Log)
+Etkinleştirildiği günden itibaren güvenlik duvarından geçen izin verilmiş ve engellenmiş her bağlantı kaydedilir.
+
+- **Genel Bakış (Overview)** — bağlantılar, veri hacmi, engellenen girişimler, saldırganlar ve aktif cihazlar (eğilim göstergeleriyle); zamana göre bağlantı grafiği; en çok trafik üreten cihazlar (Ağ Kullanıcısı, Active Directory veya DHCP adıyla), en çok kullanılan uygulamalar, en çok ziyaret edilen siteler, ülkeler (trafik ve saldırılar), nelerin hangi kuralla engellendiği ve arayüz dağılımı. Zaman aralığı 1 saatten *"başlangıçtan beri"* (*since start*) seçeneğine kadar uzanır.
+- **Canlı Oturumlar (Live sessions)** — bağlantılar sonlandıkça ekrana akar; **"Open now"** görünümü güvenlik duvarı üzerindeki açık bağlantıları (uzun süren indirmeler dahil) canlı gösterir. İşleme veya metne göre süzülebilir; ayrıntı panelinde kim, nereye, hangi uygulama, süre, veri miktarı, ülke ve engelleyen kural bilgileri yer alır.
+- **Dünya Haritası (World map)** — gerçek ülke sınırlarıyla trafiğinizin gittiği ülkelere ve saldırıların geldiği ülkelerden güvenlik duvarına uzanan ışıklı yaylar.
+- **Arayüz Akışları (Interface flows)** — her ağın trafiğinin nereye yöneldiğini gösteren Sankey diyagramı: uygulama grupları, iç ağlar, güvenlik duvarı arkasındaki sunucular ve engellenen trafik.
+- Siteler ve uygulamalar güvenlik duvarının cihazlara verdiği DNS yanıtlarından, ülkeler ise bölgesel internet kayıt kuruluşlarının (RIR) listelerinden belirlenir.
+- `pf`, her bağlantıyı sonlandığında (`pflow`) raporlar; trafiğin içeriğinden hiçbir veri kopyalanmaz.
+- **System > Settings > Logging** altından açılır. Bağlantılar belirlenen disk sınırı dahilinde 30 gün boyunca ayrıntılı tutulur (süre ayarlanabilir); saatlik ve günlük toplamlar ise kalıcı olarak saklanır.
+- Kayıtlar kimin nereye bağlandığını gösterdiği için yalnızca yöneticiler (*administrators*) açabilir ve her görüntüleme işlemi denetim günlüğüne kaydedilir.
+
+### Arayüzler (Interfaces)
+- Arayüzler ve VLAN'lar Sophos tarzında tek bir ekranda birleştirildi.
+- Fiziksel portlar `Port0`, `Port1`, … olarak adlandırılır; bir VLAN `"Port1 VLAN 10"` biçiminde görünür. Panelde artık `igb0` veya `OPT1` yer almaz.
+- Gerçek hat durumu: kablo takılı olmayan port `Down` görünür; 2 dakika boyunca hiçbir trafik taşımayan VLAN da `Down` olarak gösterilir.
+
+### Güvenlik Duvarı (Firewall)
+- FortiGate tarzı adres nesneleri: her arayüz alt ağı için bir nesne (`"LAN address"`) bulunur ve arayüzün alt ağı değiştiğinde yeni ağı kendiliğinden takip eder.
+- Yerleşik servisler (`HTTP`, `HTTPS`, `DNS`, `SSH`, `RDP`, `SMB`, …) ve servis grupları (`Web Access`, `Email Access`, `Windows AD`, `Remote Access`) doğrudan kurallarda kullanılabilir.
+- Kural özet kartı: canlı eşleşme sayısını (*hits*), paketleri, veri miktarını ve açık bağlantıları görmek için `Pass` / `Block` rozetinin üzerine gelmeniz yeterlidir.
+- Arayüz bazında yayın / çoklu yayın (*broadcast / multicast*) kuralı: `Block` (varsayılan), `Pass` veya kapalı.
+
+### Ağ Kullanıcıları ve Web Filtresi (Network Users & Web Filter)
+- **Firewall > Network Users**: IP veya MAC adresine göre tanımlanan kullanıcılar ve cihaz grupları.
+- Web Filtresi politikaları artık doğrudan bir kullanıcıyı veya grubu hedefleyebilir.
+- **Önizleme: Active Directory oturumları.** Güvenlik duvarı, etki alanı denetleyicisine (*domain controller*) hiçbir yazılım kurmadan şifreli WinRM üzerinden hangi bilgisayarda kimin oturum açtığını okur; adım adım **Test connection** sınama aracını içerir. AD kullanıcıları ve grupları için Web Filtresi politikaları bir sonraki sürümde gelecektir.
+
+### DNS
+- **DNS Çözümleyici sağlık denetimi:** Alan adları çözülemediğinde DNS sayfası ve panel bildirimleri sorunun nedenini (üst sunucuda DNSSEC doğrulama hatası, üst ağ tarafından araya girilen veya engellenen DNS, yanıt vermeyen üst DNS sunucuları, internet bağlantısı olmaması) ve ne yapılması gerektiğini açıkça söyler.
+
+### Panel
+- Sol menü ağaç yapısına kavuşturuldu; Stratum FW logosuna tıklamak doğrudan Kontrol Panelini (*Dashboard*) açar.
+
+### Notlar
+- Trafik Günlüğü (*Traffic Log*) ve Active Directory entegrasyonu yönetici tarafından açılana kadar kapalıdır; mevcut güvenlik duvarlarında hiçbir davranış değişikliği olmaz.
+
 ## 0.43.1 - 2026-12-12
 
 ### Düzeltildi

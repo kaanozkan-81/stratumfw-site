@@ -14,6 +14,10 @@ Kontrol paneli (**Overview > Dashboard**, oturum açtıktan sonra karşılaştı
 
 ![Kontrol paneli](/images/manual/dashboard.png)
 
+## Ağaç menü ve logodan Kontrol Paneline dönüş
+
+Sol kenar çubuğu yönetim ekranlarını açılır-kapanır bir **ağaç menü** düzeninde (**Interfaces**, **Firewall**, **Services**, **VPN**, **System** ve **Log & Monitor**) toplar; sol üstteki **Stratum FW logosuna** tıklamak ise hangi sayfada olursanız olun doğrudan **Kontrol Panelini (Dashboard)** açar.
+
 ## Paneller
 
 Sayfa açık kaldığı sürece paneller kendiliğinden yenilenir; yenilenme sıklığı anlık durum panellerinde 5 saniye ile rapor panellerinde 30 saniye arasında değişir. Çoğu panel doğrudan ilgili özelliğin yönetildiği sayfaya bağlanır: bir satıra veya panel başlık çubuğundaki bağlantılara tıklayarak yönetim sayfasını açabilirsiniz.

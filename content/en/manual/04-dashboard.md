@@ -16,6 +16,10 @@ the layout is kept for their account on every browser.
 
 ![The dashboard](/images/manual/dashboard.png)
 
+## Tree menu and quick Dashboard navigation
+
+The left sidebar organizes the panel as a collapsible **tree menu** (grouping **Interfaces**, **Firewall**, **Services**, **VPN**, **System**, and **Log & Monitor**), and clicking the **Stratum FW logo** at the top always returns straight to the **Dashboard**.
+
 ## The panels
 
 Panels are refreshed on their own while the page is open, from every 5 seconds (state) to every 30 seconds

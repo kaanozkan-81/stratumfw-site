@@ -20,6 +20,8 @@ addresses, so:
 
 ![Firewall > Aliases](/images/manual/fw-aliases.png)
 
+> **Built-in objects & service groups:** Every interface already provides a FortiGate-style subnet object (such as **`"LAN address"`**) that updates automatically when the interface subnet changes, alongside built-in services (**`HTTP`**, **`HTTPS`**, **`DNS`**, **`SSH`**, **`RDP`**, **`SMB`**, …) and service groups (**`Web Access`**, **`Email Access`**, **`Windows AD`**, **`Remote Access`**) directly selectable in [**Firewall > Rules**](/manual/firewall-rules/).
+
 ## Alias types
 
 | Type | Entries | Example | Used in |

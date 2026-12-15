@@ -21,6 +21,10 @@ more history on the firewall itself; the disk usage is shown on the [dashboard](
 
 The logs are read on [**Diagnostics > System Logs**](/manual/diagnostics-system-logs/) and [**Diagnostics > Firewall Log**](/manual/diagnostics-firewall-log/).
 
+### Traffic Log retention and activation
+
+Switch on [**Log & Monitor > Traffic Log**](/manual/log-monitor-traffic-log/) here under **System > Settings > Logging** (it stays off by default until enabled). Detailed connection records are kept for **30 days** by default (adjustable) within a configured disk space limit, while **hourly and daily totals** are kept permanently.
+
 ### Send logs to a syslog server
 
 For a NAS or a log server that keeps logs for a long time - for example **records that must be kept for legal

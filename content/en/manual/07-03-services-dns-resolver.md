@@ -114,6 +114,15 @@ Typical uses:
 
 Changes to overrides become active after **Apply changes**. Devices may cache old answers for a few minutes.
 
+## DNS Resolver health check
+
+Whenever names cannot be resolved, **Services > DNS Resolver** and the panel's notification alerts run an automatic **DNS Resolver health check** that explains **why** resolution is failing and **what to do**:
+
+- **DNSSEC failing upstream:** Upstream servers are stripping or breaking DNSSEC signatures when DNSSEC validation is enabled.
+- **DNS intercepted or blocked by the upstream network:** An ISP or upstream router is hijacking or blocking port `53` traffic.
+- **Upstream servers not answering:** Configured upstream DNS servers are unreachable or timing out.
+- **No internet:** The WAN link itself has no internet connectivity.
+
 ## Checking DNS
 
 - **Diagnostics > Ping / Traceroute / DNS** looks a name up through the firewall's resolver.
