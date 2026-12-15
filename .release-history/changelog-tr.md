@@ -2,6 +2,53 @@ Stratum FW üzerindeki tüm önemli değişiklikler en yeniden eskiye doğru bur
 
 En yeni sürüm en üsttedir. Standart sürüm standart kanaldan, Cloud Edition ise kendi imzalı kanalından güncellenir; 0.43.0 sürümünden itibaren her iki kanal aynı sürümü taşır.
 
+## 0.46.0 — 15 Aralık 2026
+
+Güvenlik tek çatı altında: DNS Güvenliği (*DNS Security*) ve Antivirüs (*Anti Virus*) katmanlarını bir araya getiren yeni **Security** menüsü, yalnızca erişimi kesebilecek değişikliklerde sorulan **Keep** onay adımı ve saha düzeltmeleri.
+
+### Yeni: Security menüsü
+- **DNS Security**, **Web Filter**, **Application Control**, **Anti Virus**, **Download Control**, **Intrusion Detection** ve **Blocklists** artık **Security** menüsü altında bir aradadır. Sayfaları ve adresleri değişmemiştir.
+
+### Yeni: DNS Güvenliği (Security > DNS Security)
+Korunan ağlardaki cihazların sorguladığı her alan adı, bağlantı kurulmadan önce tehdit istihbaratına karşı denetlenir. Arka planda çalışır; cihazlara hiçbir yazılım veya ajan kurulmaz.
+
+- **Tehdit kategorileri** (her biri ayrı ayrı açılıp kapatılabilir): Zararlı yazılım, oltalama ve botnet'ler (*Malware, phishing & botnets*) · Dolandırıcılık ve sahte mağazalar (*Scams & fake shops*) · Kripto madenciliği (*Cryptomining*) · Kötüye kullanılan barındırma ve dinamik DNS (*Abused hosting & dynamic DNS*) · Reklamlar ve izleyiciler (*Ads & trackers*, isteğe bağlı).
+- **Kaynaklar**: Ticari bir üründe kullanıma izin veren açık lisanslı kaynaklar (**HaGeZi**, `GPL-3.0`; **NoCoin**, `MIT`) seçilmiştir; güvenlik duvarı tarafından her **6 saatte bir** otomatik indirilir. Tehdit listesinin boyutu sistem belleğine uyum sağlar: **6 GB** ve üzeri bellekte **tam liste** (yaklaşık **850.000** alan adı), altında ise **standart liste** (yaklaşık **290.000** alan adı) yüklenir.
+- **Çevrimiçi denetim (*Online check*, varsayılan kapalı)**: Yerel listelerin hiçbirinde yer almayan alan adları, 20'den fazla iş ortağından tehdit istihbaratı toplayan kâr amacı gütmeyen **Quad9** DNS servisine sorulur. Yalnızca alan adı gönderilir; hangi cihazın sorduğu asla paylaşılmaz.
+- **Filtre aşmayı durdurma (*Stop filter bypass*)**: Korunan ağlardaki cihazlar hangi DNS sunucusunu sorgularsa sorgulasın yanıt güvenlik duvarı tarafından verilir; **DNS over HTTPS (DoH)** sunucuları ve **DNS over TLS (port `853`)** engellenir.
+- **Enfekte cihaz tespiti (*Infected devices*)**: Rastgele üretilmiş alan adları (**DGA**) sorgulayan veya DNS üzerinden veri tünellemeye çalışan bir cihaz **Overview** ekranında işaretlenir ve bildirimler üzerinden raporlanır. Antivirüs ve itibar sorguları dışarıda bırakılır; cihazın bağlantısı kesilmez.
+- **Uyarı sayfası (*Warning page*)**: **Block Page CA** yüklüyse engellenen sitede neden engellendiği ve tehdit türü gösterilir; aksi durumda alan adı çözümlenmez.
+- **Genel Bakış (*Overview*)**: Yanıtlanan sorgular, engellenen tehditler, tehdit sorgulayan cihazlar, durdurulan filtre aşma girişimleri, zamana ve türe göre tehditler, en sık engellenen tehditler ve ilgilenilmesi gereken cihazlar. Ayrıca **Threat log**, **Threat sources** (*Update now* düğmesiyle) ve **Exceptions** (asla engelleme / her zaman engelle ve herhangi bir alan adını sınama aracı).
+- **Overview** ve **Threat log** hangi cihazın hangi alan adını sorguladığını gösterdiği için **yalnızca yöneticiler (*administrators*) açabilir ve her görüntüleme işlemi denetim günlüğüne kaydedilir**.
+
+### Yeni: Antivirüs (Security > Anti Virus)
+Web vekil sunucusu (**Download Control**) üzerinden indirilen dosyalar cihazlara ulaşmadan önce **ClamAV** tarafından taranır.
+
+- Virüs tespit edildiğinde: cihaza dosya yerine yakalanan virüsün adını gösteren bir sayfa sunulur (**Block**) veya dosya iletilip tespit yalnızca kayda alınır (**Only record it**).
+- Programlar, betikler, arşivler ve belgeler varsayılan olarak (türler seçilebilir) **25 MB** boyutuna kadar (**100 MB** değerine kadar artırılabilir) taranır; daha büyük dosyalar büyük indirmeleri bekletmemek için taranmadan geçer. Tarayıcı yanıt veremediğinde dosya kesintisiz iletilir: vekil sunucu indirmeleri hiçbir zaman bozmaz.
+- **İmzalar**: ClamAV'ın kendi imza veritabanı (**Cisco Talos**), günde **12 kez** güncellenir. Tarayıcı imzaları bellekte tutar (yaklaşık **1,3 GB**).
+- Sayfada tarayıcı ve imza durumu, engellenen virüs sayısı, en çok yakalanan virüs ve her tespitin kaydı (cihaz, site, dosya, virüs) yer alır.
+- Cihazların üzerindeki antivirüs yazılımının yerine geçmez; onun yanında ikinci bir ağ koruma katmanıdır.
+
+### Yapılandırma Uygulama (Apply)
+- **Keep** onay adımı (120 sn içinde onaylanmazsa otomatik geri alma) artık **yalnızca** güvenlik duvarına erişimi kesebilecek veya sistemi değiştiren işlemlerde sorulur: arayüzler, VLAN'lar, sanal IP'ler, ağ geçitleri, rotalar, yönetici erişimi, sistem ayarları, ince ayarlar (*tuning*), *anti-lockout* kuralı ve güncellemeler. Uygulama çubuğu bunu açıkça belirtir. Diğer tüm değişiklikler anında uygulanır; herhangi bir adım başarısız olursa değişiklik otomatik olarak geri alınır.
+
+### Arayüzler (Interfaces)
+- Bir arayüz tarafından kullanılan port veya VLAN artık diğer arayüzlerin port seçim listelerinde gösterilmez.
+
+### SSH
+- WAN üzerinde SSH açıkken aynı anda **10'dan fazla** veya dakikada **8'den fazla** SSH bağlantısı açan bir adres WAN üzerinde **bir saat boyunca (tüm portlarda)** engellenir. Diğer adresler etkilenmez.
+- **Cloud Edition** *(0.45.1 sürümünden itibaren)*: ilk açılışta WAN üzerinde port `22`, platformun parolasıyla `root` kullanıcısı için açıktır ve platformun SSH anahtarları otomatik eklenir.
+
+### Düzeltmeler (Fixes)
+- **Download Control**: Squid günlük veya `pid` dizini kendi sahipliğinde olmadığında anında durabiliyor, buna rağmen Apply başarılı görünüyordu. Her başlatmadan önce her iki dizin düzeltilir ve Squid başlamazsa Apply artık hatayı açıkça bildirir.
+- Bir güncellemeden sonra **Traffic Log** toplayıcısı, engelleme sayfası sunucusu ve indirme denetleyicisi de yeni kodla otomatik yeniden başlatılır.
+
+### Notlar
+- **DNS Security** ve **Anti Virus** yönetici tarafından açılana kadar kapalıdır; mevcut güvenlik duvarlarında hiçbir değişiklik olmaz.
+- **Anti Virus**, **Download Control** vekil sunucusuna ihtiyaç duyar. **DNS Security** tam listesi ve **Anti Virus** birlikte açıkken **8 GB bellek** planlayın.
+- **ClamAV** güncellemeyle birlikte kurulur (yaklaşık **100 MB**; **Anti Virus** açıldığında yaklaşık **300 MB** imza veritabanı indirilir).
+
 ## 0.45.0 — 15 Aralık 2026
 
 Müşterilerden ve iş ortaklarından gelen saha talepleri: daha sade bir ağaç menü ve birleşik arayüz ekranı, FortiGate tarzı güvenlik duvarı nesneleri, kullanıcı bazlı web filtreleme, DNS sağlık denetimi ve yepyeni Trafik Günlüğü (*Traffic Log*).

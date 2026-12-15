@@ -1,7 +1,7 @@
 ---
 title: "Download"
-seo_title: "Download Stratum Firewall — Free FreeBSD 15.1 amd64 VGA ISO & Serial IMG (v0.45.0)"
-description: "Download verified Stratum Firewall FreeBSD 15.1 amd64 installer images (.iso for VGA displays/VMs and .img for headless serial consoles) with SHA-256 checksums and 1-click upgrades to v0.45.0."
+seo_title: "Download Stratum Firewall — Free FreeBSD 15.1 amd64 VGA ISO & Serial IMG (v0.46.0)"
+description: "Download verified Stratum Firewall FreeBSD 15.1 amd64 installer images (.iso for VGA displays/VMs and .img for headless serial consoles) with SHA-256 checksums and 1-click upgrades to v0.46.0."
 lead: "Download verified FreeBSD 15.1 amd64 installers (.iso for VGA displays & VMs, .img for headless serial consoles) with SHA-256 verification — $0/year, zero user or tunnel limits."
 url: "/download/"
 translationKey: "download"
@@ -672,13 +672,13 @@ body .dl-layout .dl-changelog-body ul.dl-cl-list li.dl-cl-subitem { margin-left:
 </style>
 
 <div class="dl-layout">
-<div id="v0450-online-upgrade-note" class="dl-upgrade-banner">
+<div id="v0460-online-upgrade-note" class="dl-upgrade-banner">
   <div class="dl-upgrade-top">
-    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>LATEST SIGNED RELEASE: v0.45.0 • DECEMBER 15, 2026</span>
-    <a href="#changelog" class="dl-upgrade-link">Read v0.45.0 Release Notes &rarr;</a>
+    <span class="dl-upgrade-pill"><span class="dl-upgrade-dot"></span>LATEST SIGNED RELEASE: v0.46.0 • DECEMBER 15, 2026</span>
+    <a href="#changelog" class="dl-upgrade-link">Read v0.46.0 Release Notes &rarr;</a>
   </div>
-  <h2>Install Verified v0.39.5 Media, Upgrade in One Click to v0.45.0</h2>
-  <p>Deploy using the verified <code>v0.39.5</code> installer below, then upgrade in one click via <strong>System &gt; Update</strong> (<code>stratum-update run</code>) with <strong>OpenZFS Boot Environment</strong> rollback safety directly to signed <strong>v0.45.0</strong> (both the standard channel and the dedicated <strong>Stratum FW Cloud Edition</strong> channel carry <code>v0.45.0</code>) — unlocking <strong>Log &amp; Monitor &gt; Traffic Log</strong> (World Map, Sankey Interface Flows &amp; <code>Open now</code> live sessions), <strong>Unified Port0/VLAN Interfaces</strong>, <strong>FortiGate-Style Objects &amp; Service Groups</strong>, <strong>Per-User Web Filtering</strong> (with agentless <code>WinRM</code> Active Directory preview), <strong>DNS Resolver Health Check</strong>, <strong>Stratum Hotspot Captive Portal</strong>, and <strong>WAN IPv6 / PPPoE</strong>.</p>
+  <h2>Install Verified v0.39.5 Media, Upgrade in One Click to v0.46.0</h2>
+  <p>Deploy using the verified <code>v0.39.5</code> installer below, then upgrade in one click via <strong>System &gt; Update</strong> (<code>stratum-update run</code>) with <strong>OpenZFS Boot Environment</strong> rollback safety directly to signed <strong>v0.46.0</strong> (both the standard channel and the dedicated <strong>Stratum FW Cloud Edition</strong> channel carry <code>v0.46.0</code>) — unlocking the unified <strong>Security Menu</strong> with <strong>DNS Security</strong> (850k threat domains, <code>Quad9</code> &amp; DGA detection) and in-stream <strong>ClamAV Anti Virus</strong> (<strong>Cisco Talos</strong> 12x/day), <strong>Smart Apply</strong>, <strong>Log &amp; Monitor &gt; Traffic Log</strong> (World Map &amp; Sankey Flows), <strong>Unified Port0/VLAN Interfaces</strong>, <strong>FortiGate-Style Objects</strong>, and <strong>Per-User Web Filtering</strong>.</p>
 </div>
 
 <div class="dl-meta-bar">
@@ -688,7 +688,7 @@ body .dl-layout .dl-changelog-body ul.dl-cl-list li.dl-cl-subitem { margin-left:
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">LATEST SIGNED RELEASE</span>
-    <span class="dl-meta-val">v0.45.0 · 2026-12-15</span>
+    <span class="dl-meta-val">v0.46.0 · 2026-12-15</span>
   </div>
   <div class="dl-meta-cell">
     <span class="dl-meta-label">IMAGE SIZES (.iso / .img)</span>
@@ -813,9 +813,15 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 
 <div class="dl-news-grid">
   <div class="dl-news-item">
-    <span class="dl-news-ver">v0.45.0 • NEW</span>
+    <span class="dl-news-ver">v0.46.0 • NEW</span>
+    <h3>Security Menu, DNS Security (850k Threat List &amp; DGA Detection), ClamAV Anti Virus &amp; Smart Apply</h3>
+    <p>All 7 protection engines now live under <strong>Security</strong>: inspect every lookup before connection in <strong>DNS Security</strong> (HaGeZi &amp; NoCoin up to <code>850k</code> domains, opt-in <code>Quad9</code>, <code>DoH</code>/<code>DoT:853</code> bypass block &amp; <strong>DGA / DNS-tunneling</strong> detection); scan HTTP/HTTPS downloads in stream via <strong>ClamAV</strong> (<strong>Cisco Talos</strong> 12x/day); apply rules at once with <strong>Smart Apply</strong> (120s Keep only when access could be cut); and block WAN SSH floods automatically. <a href="/manual/security-dns-security/">Chapter 06.11 &rarr;</a></p>
+  </div>
+
+  <div class="dl-news-item">
+    <span class="dl-news-ver">v0.45.0</span>
     <h3>Traffic Log (World Map &amp; Sankey), Unified Ports, FortiGate Objects &amp; Per-User Web Filter</h3>
-    <p>Record every allowed and blocked connection via <code>pflow</code> in <strong>Log &amp; Monitor &gt; Traffic Log</strong> (Overview, Live sessions + <code>Open now</code>, World map arcs &amp; Interface flows Sankey); manage ports and VLANs on one screen (<code>Port0</code>, <code>Port1 VLAN 10</code>); use <strong>FortiGate-style objects</strong> (<code>LAN address</code>) and built-in service groups; target <strong>Web Filter</strong> policies per user/group with agentless <code>WinRM</code> AD preview; and pinpoint DNS issues with the <strong>DNS Resolver health check</strong>. <a href="/manual/log-monitor-traffic-log/">Chapter 10.8 &rarr;</a></p>
+    <p>Record every allowed and blocked connection via <code>pflow</code> in <strong>Log &amp; Monitor &gt; Traffic Log</strong> (Overview, Live sessions + <code>Open now</code>, World map arcs &amp; Interface flows Sankey); manage ports and VLANs on one screen (<code>Port0</code>, <code>Port1 VLAN 10</code>); use <strong>FortiGate-style objects</strong> (<code>LAN address</code>) and built-in service groups; and target <strong>Web Filter</strong> policies per user/group with agentless <code>WinRM</code> AD preview. <a href="/manual/log-monitor-traffic-log/">Chapter 10.8 &rarr;</a></p>
   </div>
 
   <div class="dl-news-item">
@@ -841,12 +847,6 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
     <h3>Privilege-Separated Captive Portal &amp; RADIUS</h3>
     <p>Bilingual guest Wi-Fi and visitor VLAN onboarding running as an unprivileged user with FreeRADIUS accounting (<code>Start</code>/<code>Interim</code>/<code>Stop</code>), drop-in <code>Mikrotik-Rate-Limit</code> queues via <code>dummynet</code>, and hitless <code>pf</code> reload persistence. <a href="/manual/services-captive-portal/">Chapter 07.6 &rarr;</a></p>
   </div>
-
-  <div class="dl-news-item">
-    <span class="dl-news-ver">v0.35.0 – v0.38.0</span>
-    <h3>Read-Only AI Assistant &amp; 16 MCP Tools</h3>
-    <p>On-box natural-language troubleshooting powered by 16 strictly read-only MCP tools (including <em>Application usage</em>), air-gapped LAN <strong>Ollama</strong> support, and automatic <code>PUB-1</code> public IPv4 masking for cloud LLMs. <a href="/manual/diagnostics-ai-assistant/">Chapter 10.7 &rarr;</a></p>
-  </div>
 </div>
 
 <!-- STRATUM-DL-CHANGELOG-START -->
@@ -857,6 +857,57 @@ shasum -a 256 -c <span class="hl">SHA256SUMS-0.39.5</span>      <span class="cm"
 <p class="dl-cl-p">update server (System &gt; Update) or from an offline update file (<code>.sfu</code>); every update creates a ZFS boot</p>
 <p class="dl-cl-p">environment, so the previous version can be booted again at any time.</p>
 <p class="dl-cl-p">Newest first. The standard edition updates from the standard channel; the Cloud Edition from its own channel. Both channels carry the same version from 0.43.0 on.</p>
+<h3 class="dl-cl-ver">0.46.0 — 15 December 2026</h3>
+<p class="dl-cl-p">Security in one place: a new Security menu with DNS Security and Anti Virus, the Keep step only where a change can cut access, and fixes found along the way.</p>
+<h4 class="dl-cl-sub">New: Security menu</h4>
+<ul class="dl-cl-list">
+<li>DNS Security, Web Filter, Application Control, Anti Virus, Download Control, Intrusion Detection and Blocklists are together under Security. Their pages and addresses are unchanged.</li>
+</ul>
+<h4 class="dl-cl-sub">New: DNS Security (Security &gt; DNS Security)</h4>
+<p class="dl-cl-p">Every name the devices of the protected networks look up is checked against threat intelligence before they connect. Works in the background; nothing to install on the devices.</p>
+<ul class="dl-cl-list">
+<li><strong>Threat categories</strong>, each switched on or off: Malware, phishing &amp; botnets · Scams &amp; fake shops · Cryptomining · Abused hosting &amp; dynamic DNS · Ads &amp; trackers (optional).</li>
+<li><strong>Sources</strong> chosen for licences that allow use in a commercial product (HaGeZi, GPL-3.0; NoCoin, MIT), downloaded by the firewall itself every 6 hours. The threat list size follows the firewall's memory: the full list (about 850,000 names) from 6 GB, the standard list (about 290,000) below.</li>
+<li><strong>Online check</strong> (off by default): names in none of the lists are checked by Quad9, a non-profit DNS service with threat intelligence from more than 20 partners. Only the name is sent, never which device asked.</li>
+<li><strong>Stop filter bypass</strong>: DNS of the protected networks is answered by the firewall whatever server a device asks; DNS over HTTPS servers and DNS over TLS (port 853) are blocked.</li>
+<li><strong>Infected devices</strong>: a device that looks up made-up names (DGA) or tunnels data through DNS is flagged on the Overview and reported through the notifications. Antivirus and reputation lookups are left out. Nothing is cut off.</li>
+<li><strong>Warning page</strong>: with the Block Page CA, a blocked site shows why it was blocked and the kind of threat; otherwise it simply does not resolve.</li>
+<li><strong>Overview</strong>: queries answered, threats blocked, devices that asked for threats, bypass attempts stopped, threats over time and by type, the most blocked threats, the devices that need attention. <strong>Threat log</strong>, <strong>Threat sources</strong> (with Update now) and <strong>Exceptions</strong> (never / always block, and a check for any domain).</li>
+<li>The Overview and the Threat log show which device asked for which name: only administrators can open them, and every look is logged.</li>
+</ul>
+<h4 class="dl-cl-sub">New: Anti Virus (Security &gt; Anti Virus)</h4>
+<p class="dl-cl-p">Files downloaded through the web proxy (Download Control) are scanned by ClamAV before the devices get them.</p>
+<ul class="dl-cl-list">
+<li>A virus found: the device gets a page naming the virus in place of the file (Block), or the file goes through and the virus is recorded (Only record it).</li>
+<li>Programs, scripts, archives and documents are scanned by default (choice of kinds), up to 25 MB (adjustable to 100 MB); larger files pass unscanned so big downloads are not held up. When the scanner cannot answer, the file is handed on: the proxy never breaks downloads.</li>
+<li>Signatures: ClamAV's own (Cisco Talos), updated 12 times a day. The scanner keeps them in memory (about 1.3 GB).</li>
+<li>The page shows the scanner and its signatures, viruses blocked, the most found virus and every detection (device, site, file, virus).</li>
+<li>A second layer next to the antivirus on the devices, not a replacement for it.</li>
+</ul>
+<h4 class="dl-cl-sub">Apply</h4>
+<ul class="dl-cl-list">
+<li>The Keep step (automatic revert unless kept within 120 s) is asked only for changes that can cut the way to the firewall or change the system: interfaces, VLANs, virtual IPs, gateways, routes, admin access, system settings, tuning, the anti-lockout rule, updates. The apply bar says which. Everything else is applied at once; if a step fails, the change is reverted automatically.</li>
+</ul>
+<h4 class="dl-cl-sub">Interfaces</h4>
+<ul class="dl-cl-list">
+<li>A port or VLAN used by one interface is no longer offered to another in the port lists.</li>
+</ul>
+<h4 class="dl-cl-sub">SSH</h4>
+<ul class="dl-cl-list">
+<li>When SSH is open on WAN, an address that opens more than 10 SSH connections at once, or more than 8 a minute, is blocked on WAN for an hour (all ports). Other addresses are not affected.</li>
+<li>Cloud Edition (already in 0.45.1): at the first start SSH is open on WAN on port 22 for root with the platform's password; the platform's SSH keys are added.</li>
+</ul>
+<h4 class="dl-cl-sub">Fixes</h4>
+<ul class="dl-cl-list">
+<li>Download Control: Squid could stop at once when its log or pid directory was not its own, while Apply reported success. Both are put right before every start, and Apply now reports a Squid that does not start.</li>
+<li>After an update the Traffic Log collector, the block page server and the download checker are restarted with the new code too.</li>
+</ul>
+<h4 class="dl-cl-sub">Notes</h4>
+<ul class="dl-cl-list">
+<li>DNS Security and Anti Virus are off until switched on; nothing changes on existing firewalls.</li>
+<li>Anti Virus needs Download Control's proxy. With DNS Security's full list and Anti Virus on, plan for 8 GB of memory.</li>
+<li>ClamAV is installed with the update (about 100 MB, plus about 300 MB of signatures when Anti Virus is switched on).</li>
+</ul>
 <h3 class="dl-cl-ver">0.45.0 — 15 December 2026</h3>
 <p class="dl-cl-p">Field requests from customers and dealers: a cleaner menu and interface screen, FortiGate-style firewall objects, per-user web filtering, a DNS health check and a brand-new Traffic Log.</p>
 <h4 class="dl-cl-sub">New: Traffic Log (Log &amp; Monitor &gt; Traffic Log)</h4>

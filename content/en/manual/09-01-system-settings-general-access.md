@@ -88,4 +88,7 @@ Users can also protect their own account with two-factor authentication ([**Syst
 To use a key: on your computer run `ssh-keygen -t ed25519`, paste the contents of `~/.ssh/id_ed25519.pub` here,
 save and apply, check that `ssh root@<firewall>` works with the key, and only then switch to **Key only**.
 
+
+- **WAN SSH flood protection:** Whenever SSH is open on WAN, an external address that opens **more than 10 SSH connections at once**, or **more than 8 per minute**, is blocked on WAN for **an hour across all ports** (other addresses are unaffected).
+
 **Save** saves every section on the page.

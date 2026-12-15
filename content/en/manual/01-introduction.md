@@ -117,6 +117,8 @@ When you apply from the console with `stratum-config apply`, the timer is 180 se
 `stratum-config confirm` or go back with `stratum-config rollback` (see the chapter on the console and command
 line).
 
+> **Smart Keep step:** The 120-second **Keep changes** confirmation is asked **only** for changes that can cut your way to the firewall or change the system — **interfaces, VLANs, virtual IPs, gateways, routes, admin access, system settings, tuning, the anti-lockout rule, and updates** (the apply bar tells you which). Everything else is applied **at once**, and if any step fails, the change is reverted automatically.
+
 ### Changes that take effect at once
 
 Some settings only concern the panel itself or run on a schedule, and they work as soon as they are saved,
@@ -142,6 +144,7 @@ later under **System > Certificates**.
 | **Overview** | The **Dashboard**: the state of the firewall in panels you arrange yourself. |
 | **Interfaces** | Network ports and their roles, VLANs, interface groups, gateways and multi-WAN, virtual IPs, static routes. |
 | **Firewall** | Rules, NAT, aliases, schedules, IP and DNS blocklists, Web Filter, bandwidth limits (Shaper), Application Control, Download Control. |
+| **Security** | [**DNS Security**](/manual/security-dns-security/), [**Web Filter**](/manual/firewall-web-filter/), [**Application Control**](/manual/firewall-application-control/), [**Anti Virus**](/manual/security-anti-virus/) (ClamAV), [**Download Control**](/manual/firewall-download-control/), [**Intrusion Detection**](/manual/services-intrusion-detection/), and [**Blocklists**](/manual/firewall-blocklists/). |
 | **Services** | Service status, DHCP server, DNS resolver, NTP, intrusion detection, captive portal. |
 | **VPN** | OpenVPN, WireGuard, WireGuard site-to-site, IPsec. |
 | **System** | Settings, panel users, certificates, backup, update, power. |
