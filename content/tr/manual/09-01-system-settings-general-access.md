@@ -76,4 +76,7 @@ Kullanıcılar ayrıca kendi hesaplarını iki aşamalı doğrulama (2FA) ile ko
 
 SSH anahtarı kullanmak için: kendi bilgisayarınızda `ssh-keygen -t ed25519` çalıştırın, `~/.ssh/id_ed25519.pub` içeriğini buraya yapıştırıp kaydedin ve Apply ile etkinleştirin; `ssh root@<firewall>` bağlantısının anahtarla çalıştığını doğruladıktan sonra **Key only** moduna geçin.
 
+
+- **WAN SSH taşma koruması:** WAN üzerinde SSH açıkken aynı anda **10'dan fazla** veya dakikada **8'den fazla** SSH bağlantısı açan bir dış IP adresi, diğer adresler etkilenmeksizin WAN üzerinde **bir saat boyunca (tüm portlarda)** engellenir.
+
 **Save** düğmesi sayfadaki tüm bölümleri birlikte kaydeder.

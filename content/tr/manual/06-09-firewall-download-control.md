@@ -58,3 +58,5 @@ translationKey: "manual-06-09-firewall-download-control"
 - **Arama ve filtreleme:** Sonuca, dosya türüne, ağa veya döneme göre filtreleyebilir; dosya adı, site veya cihaz IP'sine göre arama yapabilirsiniz.
 - **Saklama süresi:** Kayıtlar güvenlik duvarı üzerinde **1 ila 365 gün** boyunca tutulur (varsayılan **30 gün**).
 - **Yalnızca yöneticilere özel ve denetim kayıtlı:** Bu sayfayı yalnızca **Yöneticiler (Administrators)** açabilir ve indirme kayıtlarına yapılan her bakış [**Diagnostics > System Logs**](/tr/manual/diagnostics-system-logs/) altına kaydedilir.
+
+> **İndirme akışında virüs taraması (`ClamAV`):** Download Control vekil sunucusu üzerinden geçen dosyaları cihazlara ulaşmadan önce günde 12 kez güncellenen Cisco Talos imzalarıyla taramak için [**Security > Anti Virus**](/tr/manual/security-anti-virus/) katmanını açabilirsiniz. Ayrıca her başlatma öncesinde Squid günlük ve `pid` dizinlerinin sahipliği otomatik doğrulanır ve Squid başlamazsa **Apply** çubuğunda açıkça bildirilir.

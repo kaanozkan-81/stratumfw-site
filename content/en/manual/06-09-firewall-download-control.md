@@ -58,3 +58,5 @@ The **Downloads** tab lists recorded HTTP and HTTPS downloads newest first:
 - **Search and filters:** Filter by result, file type, network or period, or search by file name, domain or device address.
 - **Retention:** Records are kept on the firewall for **1 to 365 days** (**30 days** by default).
 - **Administrator-only & audited:** Only **Administrators** can open **Firewall > Download Control**, and every view of the download records is written to [**Diagnostics > System Logs**](/manual/diagnostics-system-logs/).
+
+> **In-stream virus scanning (`ClamAV`):** Enable [**Security > Anti Virus**](/manual/security-anti-virus/) to scan files flowing through Download Control's web proxy with Cisco Talos signatures (updated 12 times a day) before devices receive them. Download Control also verifies Squid's log and `pid` directory ownership before every start and reports any Squid start failure directly on **Apply**.

@@ -25,6 +25,7 @@ Interfaces and VLANs are managed together on **one Sophos-style screen**:
 
 - **Clean port names (`Port0`, `Port1`, `"Port1 VLAN 10"`):** Physical network ports are shown as **`Port0`**, **`Port1`**, **`Port2`**, … and VLANs appear directly as **`"Port1 VLAN 10"`** — raw FreeBSD driver names (`igb0`, `em0`) and internal slot identifiers (`OPT1`, `OPT2`) no longer clutter the panel.
 - **Real physical and VLAN link state:** A physical port without a cable shows **`Down`**, and a VLAN that has carried no traffic for **2 minutes** also shows **`Down`** so unplugged cables or misconfigured switch trunks stand out right away.
+- **Exclusive port lists:** A physical port or VLAN already used by one interface is never offered to another interface in the port lists.
 
 ## The list
 

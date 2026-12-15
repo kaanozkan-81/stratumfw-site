@@ -94,6 +94,8 @@ Yeni bir yapılandırma erişiminizi kesebilir - hatalı bir kural, değiştiril
 
 Konsoldan `stratum-config apply` komutuyla uygulama yaptığınızda süre 180 saniyedir; `stratum-config confirm` ile onaylayabilir veya `stratum-config rollback` ile geri alabilirsiniz (konsol ve komut satırı bölümüne bakınız).
 
+> **Akıllı Keep onay adımı:** 120 saniyelik **Keep changes** onayı artık **yalnızca** güvenlik duvarına erişiminizi kesebilecek veya sistemi değiştiren işlemlerde sorulur: **arayüzler, VLAN'lar, sanal IP'ler, ağ geçitleri, rotalar, yönetici erişimi, sistem ayarları, ince ayarlar (*tuning*), *anti-lockout* kuralı ve güncellemeler** (üst çubuk bunu açıkça belirtir). Diğer tüm değişiklikler **anında** uygulanır; herhangi bir adım başarısız olursa değişiklik otomatik olarak geri alınır.
+
 ### Anında etkili olan değişiklikler
 
 Bazı ayarlar yalnızca panelin kendisini ilgilendirir veya zamanlanmış görev olarak çalışır; bunlar Apply gerektirmeden kaydedildiği anda devreye girer: oturum zaman aşımı ve giriş bildirimi, bildirim kanalları, otomatik yedeklemeler, MCP erişimi, engelleme listeleri ile Web Filtresi ve saldırı tespit sisteminin güncelleme zamanlamaları, ayrıca saldırı tespit kategorileri ve devre dışı bırakılan kurallar. **Discard** bu ayarlara dokunmaz.
@@ -114,6 +116,7 @@ Soldaki **menü** yedi bölümden oluşur:
 | **Overview** | **Dashboard**: kendi düzenlediğiniz panellerle güvenlik duvarının genel durumu. |
 | **Interfaces** | Ağ portları ve rolleri, VLAN'lar, arayüz grupları, ağ geçitleri ve çoklu WAN, sanal IP'ler, statik rotalar. |
 | **Firewall** | Kurallar, NAT, takma adlar (aliases), zamanlamalar, IP ve DNS engelleme listeleri, Web Filtresi, bant genişliği sınırları (Shaper), Uygulama Kontrolü (Application Control), İndirme Kontrolü (Download Control). |
+| **Security** | [**DNS Güvenliği**](/tr/manual/security-dns-security/), [**Web Filtresi**](/tr/manual/firewall-web-filter/), [**Uygulama Kontrolü**](/tr/manual/firewall-application-control/), [**Antivirüs**](/tr/manual/security-anti-virus/) (ClamAV), [**İndirme Kontrolü**](/tr/manual/firewall-download-control/), [**Saldırı Tespit Sistemi**](/tr/manual/services-intrusion-detection/) ve [**Engelleme Listeleri**](/tr/manual/firewall-blocklists/). |
 | **Services** | Servis durumları, DHCP sunucusu, DNS çözümleyici, NTP, saldırı tespit sistemi, captive portal. |
 | **VPN** | OpenVPN, WireGuard, noktadan noktaya WireGuard, IPsec. |
 | **System** | Ayarlar, panel kullanıcıları, sertifikalar, yedekleme, güncelleme, güç yönetimi. |

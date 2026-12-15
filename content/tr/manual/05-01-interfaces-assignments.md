@@ -22,6 +22,7 @@ Arayüzler ve VLAN'lar artık Sophos tarzında **tek bir birleşik ekranda** bir
 
 - **Sade port adları (`Port0`, `Port1`, `"Port1 VLAN 10"`):** Fiziksel ağ portları **`Port0`**, **`Port1`**, **`Port2`**, … olarak, VLAN'lar ise **`"Port1 VLAN 10"`** biçiminde gösterilir; panelde artık `igb0` veya `OPT1` gibi teknik sürücü ve yuva kodları yer almaz.
 - **Gerçek fiziksel ve VLAN hat durumu:** Kablosu takılı olmayan bir port **`Down`** görünür; **2 dakika** boyunca hiçbir trafik taşımayan bir VLAN da **`Down`** olarak işaretlenerek switch veya trunk etiket uyumsuzluklarını hemen ortaya çıkarır.
+- **Atanmış portların gizlenmesi:** Bir arayüz tarafından kullanılan fiziksel port veya VLAN artık diğer arayüzlerin port seçim listelerinde sunulmaz.
 
 ## Arayüz listesi
 
