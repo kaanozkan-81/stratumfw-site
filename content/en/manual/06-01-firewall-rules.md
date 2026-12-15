@@ -109,6 +109,13 @@ When you open the tab of an interface that has no custom rules yet, Stratum FW s
 1. **This firewall** — allows DNS, NTP and ping to the firewall itself.
 2. **Internet (not private networks)** — allows traffic to the public internet while keeping `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16` and `100.64.0.0/10` (all other internal VLANs) unreachable.
 
+## Address objects, built-in services, rule hover cards and broadcast control
+
+- **FortiGate-style interface address objects:** Every interface automatically provides a subnet address object — such as **`"LAN address"`** — that follows the interface automatically whenever its subnet changes.
+- **Built-in services and service groups:** Common protocols (**`HTTP`**, **`HTTPS`**, **`DNS`**, **`SSH`**, **`RDP`**, **`SMB`**, …) and curated service groups (**`Web Access`**, **`Email Access`**, **`Windows AD`**, **`Remote Access`**) are built right in and usable directly in rules without creating manual port aliases first.
+- **Live rule summary card on hover:** Hover the **`Pass`** or **`Block`** badge on any rule to inspect its live **hits**, **packets**, **data volume**, and **currently open connections**.
+- **Per-interface broadcast / multicast rule:** Each interface has a dedicated broadcast / multicast setting: **`Block`** *(default)*, **`Pass`**, or **off**.
+
 ## Separators
 
 **Add separator** inserts a coloured, named line into the list - for example *Servers*, *Printers*, *Temporary*.

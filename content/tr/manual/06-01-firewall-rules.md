@@ -99,6 +99,13 @@ Henüz özel kuralı bulunmayan bir arayüz sekmesini açtığınızda bilgi not
 1. **This firewall** — güvenlik duvarının kendisine DNS, NTP ve ping erişimine izin verir.
 2. **Internet (not private networks)** — `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16` ve `100.64.0.0/10` özel ağlarını (diğer tüm iç VLAN'ları) kapalı tutarak yalnızca internete çıkış izni verir.
 
+## Adres nesneleri, yerleşik servisler, canlı kural kartı ve yayın (broadcast) denetimi
+
+- **FortiGate tarzı arayüz adres nesneleri:** Her arayüz alt ağı için otomatik bir adres nesnesi (örneğin **`"LAN address"`**) sunulur ve arayüzün alt ağı değiştiğinde bu nesne yeni ağı kendiliğinden takip eder.
+- **Yerleşik servisler ve servis grupları:** Sık kullanılan protokoller (**`HTTP`**, **`HTTPS`**, **`DNS`**, **`SSH`**, **`RDP`**, **`SMB`**, …) ile hazır servis grupları (**`Web Access`**, **`Email Access`**, **`Windows AD`**, **`Remote Access`**) ayrıca port takma adı tanımlamaya gerek kalmadan kurallarda doğrudan seçilebilir.
+- **Üzerine gelindiğinde canlı kural özet kartı:** Herhangi bir kural satırındaki **`Pass`** veya **`Block`** rozetinin üzerine gelerek canlı **eşleşme sayısını (*hits*)**, **paket**, **veri hacmi** ve **açık bağlantı** değerlerini anında görebilirsiniz.
+- **Arayüz bazında yayın / çoklu yayın (*broadcast / multicast*) kuralı:** Her arayüz için yayın ve çoklu yayın trafiği **`Block`** *(varsayılan)*, **`Pass`** veya **kapalı** olarak yapılandırılabilir.
+
 ## Ayırıcılar (Separators)
 
 **Add separator** düğmesi listeye renkli ve başlıklı bir ayırıcı satır ekler - örneğin *Sunucular*, *Yazıcılar*, *Geçici Kurallar*. Ayırıcılar tıpkı kurallar gibi oklarla veya sürüklenerek taşınabilir, yeniden adlandırılabilir, rengi değiştirilebilir veya silinebilir. Yalnızca listeyi görsel olarak gruplarlar; kuralların işleyişini etkilemezler.

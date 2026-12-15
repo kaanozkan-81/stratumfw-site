@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="Stratum Firewall Traffic Log, FortiGate-Style Objects, Unified Interfaces, Network Users and DNS Health Architecture">
+  <defs>
+    <linearGradient id="bgTl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b16"/>
+      <stop offset="55%" stop-color="#0b182e"/>
+      <stop offset="100%" stop-color="#071020"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" rx="18" fill="url(#bgTl)"/>
+  <rect x="12" y="12" width="1176" height="536" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <text x="48" y="50" fill="#f59e0b" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.6">STRATUM FIREWALL ARCHITECTURE • TRAFFIC LOG, UNIFIED INTERFACES, OBJECTS &amp; IDENTITY</text>
+  <text x="48" y="82" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="22.5" font-weight="700">pflow Traffic Log &amp; Sankey Flows, Sophos-Style Ports, FortiGate Objects &amp; Per-User Filtering</text>
+  <line x1="48" y1="102" x2="1152" y2="102" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Pillar 1: Log & Monitor > Traffic Log -->
+  <rect x="48" y="126" width="346" height="394" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="68" y="146" width="252" height="24" rx="12" fill="#2b1d07"/>
+  <text x="194" y="162" text-anchor="middle" fill="#fbbf24" font-family="system-ui, sans-serif" font-size="11" font-weight="700">1 • LOG &amp; MONITOR &gt; TRAFFIC LOG</text>
+  <text x="68" y="196" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Full Connection Visibility</text>
+  <text x="68" y="222" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Overview (1h to "since start") with top</text>
+  <text x="78" y="241" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">devices, apps, sites, rules &amp; countries</text>
+  <text x="68" y="267" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Live sessions stream + "Open now" live</text>
+  <text x="78" y="286" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">states including active long downloads</text>
+  <text x="68" y="312" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Glowing World Map arcs &amp; Interface</text>
+  <text x="78" y="331" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">Flows Sankey diagram across networks</text>
+  <rect x="68" y="356" width="306" height="142" rx="10" fill="#08101f" stroke="#1e293b"/>
+  <text x="84" y="380" fill="#fbbf24" font-family="monospace" font-size="12.2" font-weight="700">Native pf pflow • Zero Payload Copy</text>
+  <text x="84" y="402" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Sites &amp; apps come from DNS answers; RIR</text>
+  <text x="84" y="420" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">lists map countries. 30-day detail (disk-</text>
+  <text x="84" y="438" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">capped) + permanent hourly/daily totals.</text>
+  <text x="84" y="462" fill="#34d399" font-family="system-ui, sans-serif" font-size="11.8" font-weight="700">Admin-only access • Every view is logged</text>
+  <text x="84" y="482" fill="#94a3b8" font-family="monospace" font-size="11">Opt-in under System &gt; Settings &gt; Logging</text>
+
+  <!-- Pillar 2: Unified Interfaces & FortiGate-Style Objects -->
+  <rect x="427" y="126" width="346" height="394" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="447" y="146" width="266" height="24" rx="12" fill="#0c2a42"/>
+  <text x="580" y="162" text-anchor="middle" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="11" font-weight="700">2 • PORTS &amp; FORTIGATE-STYLE OBJECTS</text>
+  <text x="447" y="196" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Clean Ports &amp; Smart Rules</text>
+  <text x="447" y="222" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Interfaces &amp; VLANs unified on one screen:</text>
+  <text x="457" y="241" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">Port0, Port1, "Port1 VLAN 10" (no igb0/OPT1)</text>
+  <text x="447" y="267" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Real link state: unplugged port = Down;</text>
+  <text x="457" y="286" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">VLAN idle for 2 minutes = Down</text>
+  <text x="447" y="312" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Auto-tracking "LAN address" objects plus</text>
+  <text x="457" y="331" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">built-in Services &amp; Service Groups</text>
+  <rect x="447" y="356" width="306" height="142" rx="10" fill="#08101f" stroke="#1e293b"/>
+  <text x="463" y="380" fill="#7dd3fc" font-family="monospace" font-size="12.2" font-weight="700">Live Rule Telemetry &amp; Broadcast Guard</text>
+  <text x="463" y="402" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Hover any Pass / Block badge for live hits,</text>
+  <text x="463" y="420" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">packets, bytes, and open connections.</text>
+  <text x="463" y="438" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Per-interface broadcast / multicast rule:</text>
+  <text x="463" y="462" fill="#34d399" font-family="system-ui, sans-serif" font-size="11.8" font-weight="700">Block (default), Pass, or off</text>
+  <text x="463" y="482" fill="#94a3b8" font-family="monospace" font-size="11">Tree menu • Logo opens Dashboard</text>
+
+  <!-- Pillar 3: Network Users, AD WinRM & DNS Health -->
+  <rect x="806" y="126" width="346" height="394" rx="14" fill="#0f172a" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="826" y="146" width="268" height="24" rx="12" fill="#082c24"/>
+  <text x="960" y="162" text-anchor="middle" fill="#34d399" font-family="system-ui, sans-serif" font-size="11" font-weight="700">3 • NETWORK USERS, AD &amp; DNS HEALTH</text>
+  <text x="826" y="196" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Identity &amp; Root-Cause Alerts</text>
+  <text x="826" y="222" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Firewall &gt; Network Users groups devices</text>
+  <text x="836" y="241" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">into named users &amp; groups by IP or MAC</text>
+  <text x="826" y="267" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Web Filter policies can target individual</text>
+  <text x="836" y="286" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">users or device groups directly</text>
+  <text x="826" y="312" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">• Preview: agentless Active Directory sign-in</text>
+  <text x="836" y="331" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">tracking over encrypted WinRM + Test tool</text>
+  <rect x="826" y="356" width="306" height="142" rx="10" fill="#08101f" stroke="#1e293b"/>
+  <text x="842" y="380" fill="#34d399" font-family="monospace" font-size="12.2" font-weight="700">DNS Resolver Health Diagnostics</text>
+  <text x="842" y="402" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">Pinpoints why lookups fail and what to fix:</text>
+  <text x="842" y="420" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">upstream DNSSEC errors, intercepted DNS,</text>
+  <text x="842" y="438" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="12">unresponsive servers, or offline WAN link.</text>
+  <text x="842" y="462" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11.8" font-weight="700">Shown on DNS page &amp; panel notifications</text>
+  <text x="842" y="482" fill="#94a3b8" font-family="monospace" font-size="11">AD &amp; Traffic Log stay off until enabled</text>
+</svg>

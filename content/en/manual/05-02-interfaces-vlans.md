@@ -21,6 +21,8 @@ Typical uses:
 - Two provider connections arriving on the same cable with different tags.
 - An internet provider that requires a VLAN tag on the WAN (common with fibre: the provider tells you the tag).
 
+> **Unified screen & naming:** Interfaces and VLANs now live on **one unified screen** ([**Interfaces**](/manual/interfaces-assignments/)). Physical ports are named **`Port0`**, **`Port1`**, … and VLANs display as **`"Port1 VLAN 10"`** (without raw `igb0` or `OPT1` names). A physical port without a cable shows **`Down`**, and a VLAN that has carried no traffic for **2 minutes** also shows **`Down`**.
+
 ## How it fits together
 
 ```

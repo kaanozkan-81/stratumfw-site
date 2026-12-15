@@ -18,6 +18,8 @@ Tipik kullanım alanları:
 - Aynı fiziksel kablodan farklı etiketlerle gelen iki ayrı servis sağlayıcı hattını sonlandırmak.
 - WAN tarafında belirli bir VLAN etiketi zorunlu tutan internet servis sağlayıcılarına bağlanmak (fiber bağlantılarda yaygındır; etiket numarasını servis sağlayıcı verir).
 
+> **Birleşik ekran ve yeni adlandırma:** Arayüzler ve VLAN'lar artık **tek bir ekranda** ([**Interfaces**](/tr/manual/interfaces-assignments/)) bir arada yönetilir. Fiziksel portlar **`Port0`**, **`Port1`**, … olarak, VLAN'lar ise **`"Port1 VLAN 10"`** biçiminde gösterilir (`igb0` veya `OPT1` yer almaz). Kablosuz fiziksel port **`Down`** görünür; **2 dakika** boyunca trafik taşımayan VLAN da **`Down`** olarak işaretlenir.
+
 ## Yapının genel işleyişi
 
 ```

@@ -48,6 +48,8 @@ New categories are downloaded when you apply. Large categories need memory: the 
 
 ![A Web Filter policy](/images/manual/wf-policy.png)
 
+Policies can also target an individual **user** or **device group** defined under [**Firewall > Network Users**](/manual/firewall-network-users/) (by IP or MAC address), giving specific people or teams their own Web Filter rules on a shared network.
+
 ### The categories
 
 | Group | Categories |

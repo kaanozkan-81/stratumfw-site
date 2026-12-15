@@ -99,6 +99,15 @@ Tipik kullanım senaryoları:
 
 Geçersiz kılma kayıtlarındaki değişiklikler **Apply changes** sonrasında etkinleşir. Cihazlar eski yanıtları birkaç dakika önbellekte tutabilir.
 
+## DNS Çözümleyici sağlık denetimi (Health check)
+
+Alan adları çözülemediğinde hem **Services > DNS Resolver** sayfası hem de panelin bildirim uyarıları otomatik **DNS Çözümleyici sağlık denetimi** sonucunu göstererek sorunun **neden** kaynaklandığını ve **ne yapılması gerektiğini** açıkça belirtir:
+
+- **Üst sunucuda DNSSEC doğrulama hatası (*DNSSEC failing upstream*):** DNSSEC doğrulaması açıkken üst DNS sunucusu imzaları bozuyor veya iletmiyordur.
+- **Üst ağ tarafından araya girilen veya engellenen DNS (*DNS intercepted or blocked*):** Servis sağlayıcı veya üst yönlendirici DNS (`53`) trafiğine müdahale ediyor ya da engelliyordur.
+- **Yanıt vermeyen üst DNS sunucuları (*Upstream servers not answering*):** Tanımlı üst DNS sunucularına ulaşılamıyor veya zaman aşımı oluşuyordur.
+- **İnternet bağlantısı yok (*No internet*):** WAN hattında dış internet erişimi kesilmiştir.
+
 ## DNS çözümlemeyi sınama
 
 - **Diagnostics > Ping / Traceroute / DNS** aracı bir alan adını doğrudan güvenlik duvarının çözümleyicisi üzerinden sorgular.
