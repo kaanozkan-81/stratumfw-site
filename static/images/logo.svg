@@ -1,5 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <path d="M50 10 L10 35 L50 60 L90 35 Z" fill="#F59E0B"/>
-  <path d="M10 50 L50 75 L90 50" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M10 65 L50 90 L90 65" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linejoin="round" opacity="0.7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Stratum FW">
+  <defs>
+    <linearGradient id="sfwTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="sfwMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="sfwBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+  </defs>
+  <!-- Bottom Stratum -->
+  <polygon points="32,33 56,45 32,57 8,45" fill="url(#sfwBot)"/>
+  <polygon points="8,45 32,57 32,61 8,49" fill="#78350F"/>
+  <polygon points="56,45 32,57 32,61 56,49" fill="#451A03"/>
+  <!-- Middle Stratum -->
+  <polygon points="32,20 56,32 32,44 8,32" fill="url(#sfwMid)"/>
+  <polygon points="8,32 32,44 32,48 8,36" fill="#92400E"/>
+  <polygon points="56,32 32,44 32,48 56,36" fill="#78350F"/>
+  <!-- Top Stratum -->
+  <polygon points="32,7 56,19 32,31 8,19" fill="url(#sfwTop)"/>
+  <polygon points="8,19 32,31 32,35 8,23" fill="#B45309"/>
+  <polygon points="56,19 32,31 32,35 56,23" fill="#92400E"/>
 </svg>

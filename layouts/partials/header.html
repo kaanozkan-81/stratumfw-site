@@ -1,88 +1,99 @@
-<header class="site-header">
-  <!-- BEGIN STRATUM_PLUSCLOUDS_RIBBON -->
-  <div class="pc-top-ribbon">
-    <div class="pc-top-ribbon-inner">
-      <div class="pc-ribbon-left">
-        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-ribbon-pill">
-          <span class="pc-ribbon-dot"></span>
-          <svg class="pc-ribbon-cloud-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
-          <span>Powered by <strong>PlusClouds</strong></span>
-        </a>
-        <span class="pc-ribbon-tagline">
-          {{ if eq .Site.Language.Lang "tr" }}<b>stratumfw.com</b>, <b>hotspot.stratumfw.com</b> ve <b>Stratum Backup</b> sunucuları PlusClouds bulut omurgasında barındırılmaktadır.{{ else }}<b>stratumfw.com</b>, <b>hotspot.stratumfw.com</b> &amp; <b>Stratum Backup</b> servers run on PlusClouds cloud infrastructure.{{ end }}
-        </span>
-      </div>
-      <div class="pc-ribbon-right">
-        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-ribbon-link">
-          {{ if eq .Site.Language.Lang "tr" }}Altyapıyı İncele &rarr;{{ else }}Infrastructure Story &rarr;{{ end }}
-        </a>
-        <a href="https://plusclouds.com" target="_blank" rel="noopener" class="pc-ribbon-ext">plusclouds.com ↗</a>
-      </div>
-    </div>
-  </div>
-  <!-- END STRATUM_PLUSCLOUDS_RIBBON -->
-  <div class="wrap">
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="{{ .Site.Home.RelPermalink }}" class="brand">
-        <img src="/images/logo.svg" alt="Stratum Firewall">
-        <span>Stratum Firewall</span>
-      </a>
+{{- $isTR := eq .Site.Language.Lang "tr" -}}
+{{- $p := cond $isTR "/tr" "" -}}
+{{- $homeURL := cond $isTR "/tr/" "/" -}}
+{{- $altURL := cond $isTR "/" "/tr/" -}}
+{{- range .Translations -}}
+  {{- $altURL = .RelPermalink -}}
+{{- end -}}
+<header class="sfw-header">
+  <div class="sfw-header-inner">
+    <a href="{{ $homeURL }}" class="sfw-brand">
+      <img src="/images/logo.svg" alt="Stratum FW" width="30" height="30">
+      <span>Stratum FW</span>
+    </a>
 
-      <ul class="nav-menu">
-        {{ range .Site.Menus.main }}
-          {{ if .HasChildren }}
-            <li class="has-children">
-              <a href="{{ .URL }}">{{ .Name }}</a>
-              <ul class="submenu">
-                {{ range .Children }}
-                  <li><a href="{{ .URL }}">{{ .Name }}</a></li>
-                {{ end }}
-              </ul>
-            </li>
-          {{ else }}
-            <li><a href="{{ .URL }}">{{ .Name }}</a></li>
-          {{ end }}
-        {{ end }}
+    <nav class="sfw-nav-wrap" aria-label="{{ if $isTR }}Ana menü{{ else }}Main navigation{{ end }}">
+      <ul class="sfw-nav">
+        <li class="sfw-nav-item">
+          <a href="{{ $p }}/product/" class="sfw-nav-link">
+            <span>{{ if $isTR }}Ürün{{ else }}Product{{ end }}</span>
+            <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </a>
+          <ul class="sfw-dropdown">
+            <li><a href="{{ $p }}/product/features/">{{ if $isTR }}Özellikler{{ else }}Features{{ end }}</a></li>
+            <li><a href="{{ $p }}/product/security-guard/">Security Guard</a></li>
+            <li><a href="{{ $p }}/product/ai-assistant/">{{ if $isTR }}Yapay zeka asistanı{{ else }}AI Assistant{{ end }}</a></li>
+            <li><a href="{{ $p }}/product/architecture/">{{ if $isTR }}Mimari{{ else }}Architecture{{ end }}</a></li>
+            <li><a href="{{ $p }}/product/security/">{{ if $isTR }}Güvenlik{{ else }}Security{{ end }}</a></li>
+            <li><a href="{{ $p }}/product/hardware/">{{ if $isTR }}Donanım{{ else }}Hardware{{ end }}</a></li>
+            <li><a href="{{ $p }}/compare/">{{ if $isTR }}Karşılaştırma{{ else }}Comparison{{ end }}</a></li>
+          </ul>
+        </li>
+
+        <li class="sfw-nav-item">
+          <a href="{{ $p }}/solutions/" class="sfw-nav-link">
+            <span>{{ if $isTR }}Çözümler{{ else }}Solutions{{ end }}</span>
+            <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </a>
+          <ul class="sfw-dropdown">
+            <li><a href="{{ $p }}/solutions/smb/">{{ if $isTR }}Küçük işletme{{ else }}Small Business{{ end }}</a></li>
+            <li><a href="{{ $p }}/solutions/enterprise/">{{ if $isTR }}Kurumsal{{ else }}Enterprise{{ end }}</a></li>
+            <li><a href="{{ $p }}/solutions/education/">{{ if $isTR }}Eğitim{{ else }}Education{{ end }}</a></li>
+          </ul>
+        </li>
+
+        <li class="sfw-nav-item">
+          <a href="{{ $p }}/hotspot/" class="sfw-nav-link">
+            <span>Hotspot</span>
+            <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </a>
+          <ul class="sfw-dropdown">
+            <li><a href="{{ $p }}/hotspot/">{{ if $isTR }}Genel bakış{{ else }}Overview{{ end }}</a></li>
+            <li><a href="{{ $p }}/hotspot/user-manual/">{{ if $isTR }}Panel kılavuzu{{ else }}Panel Manual{{ end }}</a></li>
+            <li><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener">{{ if $isTR }}Panele giriş{{ else }}Sign in to Panel{{ end }}</a></li>
+          </ul>
+        </li>
+
+        <li class="sfw-nav-item">
+          <a href="{{ $p }}/resources/" class="sfw-nav-link">
+            <span>{{ if $isTR }}Kaynaklar{{ else }}Resources{{ end }}</span>
+            <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </a>
+          <ul class="sfw-dropdown">
+            <li><a href="{{ $p }}/manual/">{{ if $isTR }}Kullanım kılavuzu{{ else }}User Manual{{ end }}</a></li>
+            <li><a href="{{ $p }}/resources/documentation/">{{ if $isTR }}Dokümantasyon{{ else }}Documentation{{ end }}</a></li>
+            <li><a href="{{ $p }}/download/#changelog">{{ if $isTR }}Sürüm notları{{ else }}Release Notes{{ end }}</a></li>
+            <li><a href="{{ $p }}/resources/faq/">{{ if $isTR }}Sık sorulanlar{{ else }}FAQ{{ end }}</a></li>
+            <li><a href="{{ $p }}/blog/">Blog</a></li>
+            <li><a href="https://github.com/kaanozkan-81/stratum-panel" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </li>
+
+        <li class="sfw-nav-item">
+          <a href="{{ $p }}/company/" class="sfw-nav-link">
+            <span>{{ if $isTR }}Şirket{{ else }}Company{{ end }}</span>
+            <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
+          </a>
+          <ul class="sfw-dropdown">
+            <li><a href="{{ $p }}/company/about/">{{ if $isTR }}Hakkımızda{{ else }}About{{ end }}</a></li>
+            <li><a href="{{ $p }}/company/contact/">{{ if $isTR }}İletişim{{ else }}Contact{{ end }}</a></li>
+            <li><a href="{{ $p }}/plusclouds/">PlusClouds</a></li>
+          </ul>
+        </li>
       </ul>
 
-      <div class="nav-actions">
-      <div class="lang-switcher">
-        {{ range .Site.Languages }}
-          {{ if eq .Lang $.Site.Language.Lang }}
-            <span class="active">{{ upper .Lang }}</span>
-          {{ else }}
-            {{ $translation := where $.Translations "Lang" .Lang }}
-            {{ if $translation }}
-              <a href="{{ (index $translation 0).RelPermalink }}">{{ upper .Lang }}</a>
-            {{ else }}
-              <a href="/{{ if ne .Lang "en" }}{{ .Lang }}/{{ end }}">{{ upper .Lang }}</a>
-            {{ end }}
-          {{ end }}
-        {{ end }}
-      </div>
-
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="nav-link" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:7px 13px;font-weight:500;color:#D97706;"><span style="width:7px;height:7px;border-radius:50%;background:#10B981;box-shadow:0 0 6px #10B981;display:inline-block;flex-shrink:0;"></span>{{ if eq .Site.Language.Lang "tr" }}Canlı Demo{{ else }}Live Demo{{ end }}</a>
-        <a href="https://github.com/kaanozkan-81/stratum-panel" target="_blank" rel="noopener" class="nav-link" aria-label="GitHub" style="display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:7px 13px;font-weight:500;"><img src="/images/github-mark.svg" width="15" height="15" alt="" style="display:block;flex-shrink:0;">GitHub</a>
-        <a href="{{ .Site.Params.docsURL }}" class="nav-link" style="display:inline-flex;align-items:center;white-space:nowrap;padding:7px 13px;font-weight:500;">Docs</a>
-
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+      <div class="sfw-actions-mobile">
+        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-demo">{{ if $isTR }}Canlı demo{{ else }}Live demo{{ end }}</a>
       </div>
     </nav>
+
+    <div class="sfw-actions sfw-actions-desktop">
+      <a href="{{ $altURL }}" class="sfw-lang-btn" title="{{ if $isTR }}Switch to English{{ else }}Türkçe sayfaya geç{{ end }}">{{ if $isTR }}EN{{ else }}TR{{ end }}</a>
+      <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-demo">{{ if $isTR }}Canlı demo{{ else }}Live demo{{ end }}</a>
+      <a href="{{ $p }}/download/" class="sfw-btn-dl">{{ if $isTR }}İndir{{ else }}Download{{ end }}</a>
+      <button type="button" class="sfw-burger" aria-label="{{ if $isTR }}Menüyü aç{{ else }}Toggle menu{{ end }}" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const navToggle = document.querySelector('.nav-toggle');
-    const navMenu = document.querySelector('.nav-menu');
-    if (navToggle && navMenu) {
-        navToggle.addEventListener('click', function() {
-            navMenu.classList.toggle('active');
-            const expanded = navToggle.getAttribute('aria-expanded') === 'true' || false;
-            navToggle.setAttribute('aria-expanded', !expanded);
-        });
-    }
-});
-</script>

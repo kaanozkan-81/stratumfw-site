@@ -1,81 +1,70 @@
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer-cols">
-      <div>
-        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ else }}/{{ end }}" class="footer-brand">
-          <img src="/images/logo.svg" alt="Stratum Firewall">
-          <span>Stratum Firewall</span>
+{{- $isTR := eq .Site.Language.Lang "tr" -}}
+{{- $p := cond $isTR "/tr" "" -}}
+{{- $homeURL := cond $isTR "/tr/" "/" -}}
+<footer class="sfw-footer">
+  <div class="sfw-footer-inner">
+    <div class="sfw-footer-top">
+      <div class="sfw-footer-brand">
+        <a href="{{ $homeURL }}" class="sfw-brand">
+          <img src="/images/logo.svg" alt="Stratum FW" width="28" height="28">
+          <span>Stratum FW</span>
         </a>
-        <p class="footer-blurb">
-          {{ if eq .Site.Language.Lang "tr" }}
-          Açık kaynak FreeBSD 15.1 ve pf temelleri üzerine inşa edilen, modern FastAPI arayüzüyle yönetilen güvenlik duvarı işletim sistemi. Ücretsiz, aboneliksiz ve kurumsal kullanıma hazır.
-          {{ else }}
-          The modern firewall OS built on open-source FreeBSD 15.1 and pf, managed via an async FastAPI control plane. Free to deploy, subscription-free, and enterprise-ready.
-          {{ end }}
-        </p>
+        {{ if $isTR }}
+        <p>FreeBSD 15.1 üzerinde çalışan güvenlik duvarı. Sunucularımız <a href="/tr/plusclouds/">PlusClouds</a> altyapısında çalışır.</p>
+        {{ else }}
+        <p>Firewall running on FreeBSD 15.1. Our servers run on <a href="/plusclouds/">PlusClouds</a> infrastructure.</p>
+        {{ end }}
       </div>
-      <div class="footer-col">
-        <h4>{{ if eq .Site.Language.Lang "tr" }}Ürün{{ else }}Product{{ end }}</h4>
+
+      <div class="sfw-footer-col">
+        <h4>{{ if $isTR }}Ürün{{ else }}Product{{ end }}</h4>
         <ul>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}product/">{{ if eq .Site.Language.Lang "tr" }}Genel Bakış{{ else }}Overview{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}product/features/">{{ if eq .Site.Language.Lang "tr" }}Özellikler{{ else }}Features{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}product/architecture/">{{ if eq .Site.Language.Lang "tr" }}Mimari{{ else }}Architecture{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}download/">{{ if eq .Site.Language.Lang "tr" }}İndir{{ else }}Download{{ end }}</a></li>
-          <li><a href="https://demo.stratumfw.com" target="_blank" rel="noopener">{{ if eq .Site.Language.Lang "tr" }}Canlı Demo{{ else }}Live Demo{{ end }}</a></li>
+          <li><a href="{{ $p }}/product/features/">{{ if $isTR }}Özellikler{{ else }}Features{{ end }}</a></li>
+          <li><a href="{{ $p }}/product/architecture/">{{ if $isTR }}Mimari{{ else }}Architecture{{ end }}</a></li>
+          <li><a href="{{ $p }}/product/hardware/">{{ if $isTR }}Donanım{{ else }}Hardware{{ end }}</a></li>
+          <li><a href="{{ $p }}/compare/">{{ if $isTR }}Karşılaştırma{{ else }}Comparison{{ end }}</a></li>
+          <li><a href="{{ $p }}/download/">{{ if $isTR }}İndir{{ else }}Download{{ end }}</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>{{ if eq .Site.Language.Lang "tr" }}Çözümler{{ else }}Solutions{{ end }}</h4>
+
+      <div class="sfw-footer-col">
+        <h4>{{ if $isTR }}Çözümler{{ else }}Solutions{{ end }}</h4>
         <ul>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}solutions/smb/">{{ if eq .Site.Language.Lang "tr" }}Küçük İşletme{{ else }}Small Business{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}solutions/enterprise/">{{ if eq .Site.Language.Lang "tr" }}Kurumsal{{ else }}Enterprise{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}solutions/education/">{{ if eq .Site.Language.Lang "tr" }}Eğitim{{ else }}Education{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/hotspot/{{ else }}/hotspot/{{ end }}">Stratum Hotspot</a></li>
+          <li><a href="{{ $p }}/solutions/smb/">{{ if $isTR }}Küçük işletme{{ else }}Small Business{{ end }}</a></li>
+          <li><a href="{{ $p }}/solutions/enterprise/">{{ if $isTR }}Kurumsal{{ else }}Enterprise{{ end }}</a></li>
+          <li><a href="{{ $p }}/solutions/education/">{{ if $isTR }}Eğitim{{ else }}Education{{ end }}</a></li>
+          <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>{{ if eq .Site.Language.Lang "tr" }}Kaynaklar{{ else }}Resources{{ end }}</h4>
+
+      <div class="sfw-footer-col">
+        <h4>{{ if $isTR }}Kaynaklar{{ else }}Resources{{ end }}</h4>
         <ul>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}resources/documentation/">{{ if eq .Site.Language.Lang "tr" }}Dokümantasyon{{ else }}Documentation{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}resources/changelog/">{{ if eq .Site.Language.Lang "tr" }}Sürüm Notları{{ else }}Changelog{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}resources/faq/">{{ if eq .Site.Language.Lang "tr" }}SSS{{ else }}FAQ{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/compare/{{ else }}/compare/{{ end }}">{{ if eq .Site.Language.Lang "tr" }}Güvenlik Duvarı Karşılaştırması{{ else }}Firewall Comparison{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}blog/">{{ if eq .Site.Language.Lang "tr" }}Blog{{ else }}Blog{{ end }}</a></li>
+          <li><a href="{{ $p }}/manual/">{{ if $isTR }}Kullanım kılavuzu{{ else }}User Manual{{ end }}</a></li>
+          <li><a href="{{ $p }}/resources/documentation/">{{ if $isTR }}Dokümantasyon{{ else }}Documentation{{ end }}</a></li>
+          <li><a href="{{ $p }}/download/#changelog">{{ if $isTR }}Sürüm notları{{ else }}Release Notes{{ end }}</a></li>
+          <li><a href="{{ $p }}/resources/faq/">{{ if $isTR }}Sık sorulanlar{{ else }}FAQ{{ end }}</a></li>
+          <li><a href="{{ $p }}/blog/">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="sfw-footer-col">
+        <h4>{{ if $isTR }}Şirket{{ else }}Company{{ end }}</h4>
+        <ul>
+          <li><a href="{{ $p }}/company/about/">{{ if $isTR }}Hakkımızda{{ else }}About{{ end }}</a></li>
+          <li><a href="{{ $p }}/company/contact/">{{ if $isTR }}İletişim{{ else }}Contact{{ end }}</a></li>
           <li><a href="https://github.com/kaanozkan-81/stratum-panel" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
-      <div class="footer-col">
-        <h4>{{ if eq .Site.Language.Lang "tr" }}Şirket{{ else }}Company{{ end }}</h4>
-        <ul>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}company/about/">{{ if eq .Site.Language.Lang "tr" }}Hakkımızda{{ else }}About{{ end }}</a></li>
-          <li><a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}company/contact/">{{ if eq .Site.Language.Lang "tr" }}İletişim{{ else }}Contact{{ end }}</a></li>
-        </ul>
+    </div>
+
+    <div class="sfw-footer-bottom">
+      <span>&copy; 2026 Stratum Security</span>
+      <div class="sfw-footer-legal">
+        <a href="{{ $p }}/legal/privacy/">{{ if $isTR }}Gizlilik ve çerezler{{ else }}Privacy &amp; cookies{{ end }}</a>
+        <a href="{{ $p }}/legal/terms/">{{ if $isTR }}Kullanım şartları{{ else }}Terms of use{{ end }}</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; {{ .Site.Params.year }} {{ .Site.Params.companyName }}. {{ if eq .Site.Language.Lang "tr" }}Tüm hakları saklıdır.{{ else }}All rights reserved.{{ end }}</span>
-      <div class="legal-links">
-        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}legal/privacy/">{{ if eq .Site.Language.Lang "tr" }}Gizlilik Politikası{{ else }}Privacy{{ end }}</a>
-        <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ end }}legal/terms/">{{ if eq .Site.Language.Lang "tr" }}Kullanım Şartları{{ else }}Terms{{ end }}</a>
-      </div>
-    </div>
-    <p class="footer-cookie-note">
-      {{ if eq .Site.Language.Lang "tr" }}Bu site çerez kullanmaz. Detaylar için <a href="/tr/legal/privacy/">Gizlilik Politikamıza</a> göz atın.{{ else }}This site does not use cookies. See our <a href="/legal/privacy/">Privacy Policy</a> for details.{{ end }}
-    </p>
-    <!-- BEGIN STRATUM_PLUSCLOUDS_FOOTER -->
-    <div class="pc-footer-bar">
-      <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/plusclouds/{{ else }}/plusclouds/{{ end }}" class="pc-footer-badge">
-        <span class="pc-ribbon-dot"></span>
-        <span>Powered by <strong>PlusClouds</strong></span>
-      </a>
-      <span>
-        {{ if eq .Site.Language.Lang "tr" }}
-          stratumfw.com, hotspot.stratumfw.com ve Stratum Backup sunucuları <a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#38BDF8;text-decoration:none;font-weight:700;">plusclouds.com</a> bulut altyapısında çalışır · <a href="/tr/plusclouds/" style="color:#FBBF24;text-decoration:none;font-weight:700;">Detaylar &rarr;</a>
-        {{ else }}
-          stratumfw.com, hotspot.stratumfw.com &amp; Stratum Backup servers run on <a href="https://plusclouds.com" target="_blank" rel="noopener" style="color:#38BDF8;text-decoration:none;font-weight:700;">plusclouds.com</a> · <a href="/plusclouds/" style="color:#FBBF24;text-decoration:none;font-weight:700;">Learn more &rarr;</a>
-        {{ end }}
-      </span>
-    </div>
-    <!-- END STRATUM_PLUSCLOUDS_FOOTER -->
   </div>
 </footer>
+<script src="/js/stratum-home.js?v={{ now.Unix }}" defer></script>
