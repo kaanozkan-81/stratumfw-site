@@ -1,941 +1,509 @@
 {{ define "main" }}
+<div class="sfw-home" data-lang="en">
 
-<!-- STRATUM-HERO-BG-START -->
-<style>
-section.hero {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-}
-section.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: url("/images/stratum-logo-3d.jpg?v=20261111") !important;
-  background-size: cover !important;
-  background-position: center center !important;
-  opacity: 0.82 !important;
-  filter: saturate(1.18) contrast(1.06);
-  z-index: -2 !important;
-}
-section.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(249,250,251,0.62) 0%, rgba(249,250,251,0.52) 55%, rgba(249,250,251,0.88) 92%, #F9FAFB 100%) !important;
-  z-index: -1 !important;
-}
-section.hero > .wrap {
-  position: relative;
-  z-index: 2;
-}
-section.hero h1, section.hero p {
-  text-shadow: 0 1px 16px rgba(255,255,255,0.85);
-}
-</style>
-<!-- STRATUM-HERO-BG-END -->
-<section class="hero">
-  <div class="wrap">
-<style>
-  section:has(.stratum-hero-v2) {
-    position: relative !important;
-    padding: 0.95rem 0 1.65rem 0 !important;
-    min-height: 405px !important;
-    display: flex !important;
-    align-items: stretch !important;
-    background-color: #050a1c !important;
-    background-image:
-      linear-gradient(180deg, rgba(5,10,28,0.0) 0%, rgba(5,10,28,0.0) 68%, rgba(8,16,31,0.92) 88%, #08101f 100%),
-      url('/images/hero-stratum-chip-v2.svg?v=2') !important;
-    background-repeat: no-repeat, no-repeat !important;
-    background-position: center top, center 6px !important;
-    background-size: 100% 100%, auto 455px !important;
-    border-bottom: 1px solid #1e293b !important;
-    overflow: hidden !important;
-  }
-  section:has(.stratum-hero-v2)::before,
-  section:has(.stratum-hero-v2)::after,
-  section:has(.stratum-hero-v2) .hero-overlay,
-  section:has(.stratum-hero-v2) .hero-backdrop,
-  section:has(.stratum-hero-v2) .hero-bg {
-    display: none !important;
-    content: none !important;
-  }
-  section:has(.stratum-hero-v2) > .container,
-  section:has(.stratum-hero-v2) .hero-container,
-  section:has(.stratum-hero-v2) .hero-content {
-    width: 100% !important;
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    display: flex !important;
-    flex-direction: column !important;
-    flex: 1 1 auto !important;
-    background: transparent !important;
-  }
-  .stratum-hero-v2 {
-    width: 100% !important;
-    min-height: 365px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: flex-start !important;
-    align-items: center !important;
-    text-align: center !important;
-    position: relative !important;
-    z-index: 3 !important;
-  }
-  .stratum-hero-slimbar {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 0.45rem !important;
-    padding: 0.32rem 0.46rem !important;
-    border-radius: 999px !important;
-    background: rgba(8, 16, 31, 0.82) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
-    border: 1px solid rgba(56, 189, 248, 0.25) !important;
-    box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.65) !important;
-  }
-  .stratum-slim-btn {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.38rem !important;
-    padding: 0.32rem 0.78rem !important;
-    border-radius: 999px !important;
-    font-size: 0.75rem !important;
-    font-weight: 600 !important;
-    line-height: 1.2 !important;
-    color: #e2e8f0 !important;
-    background: rgba(15, 23, 42, 0.82) !important;
-    border: 1px solid rgba(148, 163, 184, 0.22) !important;
-    text-decoration: none !important;
-    transition: all 0.16s ease !important;
-    white-space: nowrap !important;
-  }
-  .stratum-slim-btn:hover {
-    background: rgba(30, 41, 59, 0.96) !important;
-    border-color: rgba(56, 189, 248, 0.55) !important;
-    color: #ffffff !important;
-    transform: translateY(-1px) !important;
-  }
-  .stratum-slim-btn.primary {
-    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
-    color: #0f172a !important;
-    font-weight: 700 !important;
-    border-color: #fbbf24 !important;
-  }
-  .stratum-slim-btn svg {
-    width: 13px !important;
-    height: 13px !important;
-    flex: 0 0 13px !important;
-    stroke-width: 1.65 !important;
-  }
-  .stratum-slim-dot {
-    width: 6px !important;
-    height: 6px !important;
-    border-radius: 999px !important;
-    background: #38bdf8 !important;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22) !important;
-  }
-  .stratum-hero-window {
-    height: 252px !important;
-    min-height: 252px !important;
-    max-height: 252px !important;
-    flex: 0 0 252px !important;
-    width: 100% !important;
-    pointer-events: none !important;
-  }
-  .stratum-hero-lower {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 0.48rem !important;
-    margin-top: 0 !important;
-  }
-  .stratum-hero-lower h1 {
-    font-size: clamp(1.75rem, 2.8vw, 2.32rem) !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.025em !important;
-    line-height: 1.15 !important;
-    color: #ffffff !important;
-    margin: 0 !important;
-    text-shadow: 0 3px 18px rgba(5, 10, 28, 0.95) !important;
-  }
-  .stratum-hero-accent-line {
-    width: 48px !important;
-    height: 3px !important;
-    border-radius: 999px !important;
-    background: linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%) !important;
-    margin: 0 !important;
-  }
-  .stratum-hero-subpill {
-    display: inline-block !important;
-    padding: 0.32rem 0.98rem !important;
-    border-radius: 10px !important;
-    background: rgba(15, 23, 42, 0.82) !important;
-    border: 1px solid rgba(148, 163, 184, 0.2) !important;
-    font-size: clamp(0.92rem, 1.25vw, 1.04rem) !important;
-    font-weight: 600 !important;
-    color: #e2e8f0 !important;
-    margin: 0 !important;
-  }
-  .stratum-hero-subpill span {
-    color: #fbbf24 !important;
-    font-weight: 700 !important;
-  }
-  .stratum-hero-ai-pill {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.55rem !important;
-    margin-top: 0.18rem !important;
-    padding: 0.42rem 1.02rem 0.42rem 0.52rem !important;
-    border-radius: 999px !important;
-    background: #0f172a !important;
-    border: 1.5px solid rgba(245, 158, 11, 0.78) !important;
-    color: #f8fafc !important;
-    font-size: 0.79rem !important;
-    font-weight: 600 !important;
-    text-decoration: none !important;
-    box-shadow: 0 10px 26px -6px rgba(0, 0, 0, 0.7) !important;
-    transition: transform 0.16s ease, border-color 0.16s ease !important;
-  }
-  .stratum-hero-ai-pill:hover {
-    transform: translateY(-1px) !important;
-    border-color: #fbbf24 !important;
-  }
-  .stratum-hero-ai-badge {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.28rem !important;
-    padding: 0.16rem 0.5rem !important;
-    border-radius: 999px !important;
-    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
-    color: #0f172a !important;
-    font-size: 0.67rem !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.04em !important;
-  }
-  .stratum-hero-ai-badge svg {
-    width: 12px !important;
-    height: 12px !important;
-    fill: #0f172a !important;
-  }
-  @media (max-width: 768px) {
-    section:has(.stratum-hero-v2) {
-      min-height: 440px !important;
-      background-position: center top, center 58px !important;
-      background-size: 100% 100%, auto 330px !important;
-    }
-    .stratum-hero-window { height: 205px !important; min-height: 205px !important; max-height: 205px !important; flex: 0 0 205px !important; }
-    .stratum-hero-slimbar { border-radius: 14px !important; padding: 0.4rem !important; }
-    .stratum-hero-ai-pill { font-size: 0.73rem !important; flex-wrap: wrap !important; justify-content: center !important; border-radius: 14px !important; }
-  }
-</style>
-    <div class="stratum-hero-v2">
-      <nav class="stratum-hero-slimbar" aria-label="Quick Actions">
-        <a href="/product/ai-assistant/" class="stratum-slim-btn primary"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l2.1 6.1L20.2 10l-6.1 2.1L12 18.2l-2.1-6.1L3.8 10l6.1-1.9L12 2zm6.5 13l1.1 3.1 3.1 1.1-3.1 1.1-1.1 3.1-1.1-3.1-3.1-1.1 3.1-1.1 1.1-3.1zM5.5 15l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9.9-2.4z"/></svg><span>Explore AI Assistant →</span></a>
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-slim-btn"><span class="stratum-slim-dot"></span><span>Try Live Demo</span></a>
-        <a href="/product/architecture/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg><span>Explore Architecture</span></a>
-        <a href="/product/security/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Explore Security</span></a>
-        <a href="/compare/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M8 21H3v-5M21 3l-7 7M3 21l7-7"/></svg><span>Compare Firewalls</span></a>
-      </nav>
-      <div class="stratum-hero-window" aria-hidden="true"></div>
-      <div class="stratum-hero-lower">
-        <h1>Next-Generation Firewall OS</h1>
-        <div class="stratum-hero-accent-line"></div>
+  <!-- 1. HERO & EIGHT PROTECTION LAYERS -->
+  <section class="sfw-stratum sfw-stratum--hero">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Stratum &middot; FreeBSD 15.1 &middot; ZFS</span>
+      <h1>Eight protection layers above your network</h1>
+      <p class="sfw-lead">Stratum FW is a firewall you install on your own hardware or virtual machine. Threat protection, VPN, and traffic logs in a single panel. No annual license.</p>
+
+      <div class="sfw-cta-row">
+        <a href="/download/" class="sfw-btn-primary">Download</a>
+        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-secondary">Open live demo</a>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- STRATUM-HOME-COMPARE-END -->
-
-<!-- STRATUM-V0303-GALLERY-START -->
-<!-- STRATUM-AI-BAND-START -->
-<section class="stratum-ai-band" id="ai-assistant">
-<style>
-  section.stratum-ai-band {
-    padding: 3rem 0 3.75rem 0 !important;
-    background: #08101f !important;
-    border-top: 1px solid #1e293b !important;
-    border-bottom: 1px solid #1e293b !important;
-  }
-  section.stratum-ai-band .stratum-ai-inner {
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    padding: 0 2rem !important;
-  }
-  section.stratum-ai-band .stratum-ai-header {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    margin: 0 auto 2.25rem auto !important;
-    max-width: 860px !important;
-  }
-  section.stratum-ai-band .stratum-ai-eyebrow {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 0.45rem !important;
-    font-size: 0.73rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.09em !important;
-    text-transform: uppercase !important;
-    color: #fbbf24 !important;
-    background: rgba(245, 158, 11, 0.12) !important;
-    border: 1px solid rgba(245, 158, 11, 0.38) !important;
-    padding: 0.32rem 0.85rem !important;
-    border-radius: 999px !important;
-    margin: 0 0 0.8rem 0 !important;
-  }
-  section.stratum-ai-band h2.stratum-ai-title {
-    font-size: clamp(1.55rem, 2.35vw, 2.05rem) !important;
-    line-height: 1.22 !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.02em !important;
-    color: #f8fafc !important;
-    margin: 0 !important;
-    text-align: center !important;
-  }
-  section.stratum-ai-band .stratum-ai-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.24fr) !important;
-    gap: 2.75rem !important;
-    align-items: center !important;
-  }
-  section.stratum-ai-band p.stratum-ai-lead {
-    font-size: 0.9rem !important;
-    line-height: 1.62 !important;
-    color: #cbd5e1 !important;
-    margin: 0 0 1.05rem 0 !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points {
-    list-style: none !important;
-    padding: 0 !important;
-    margin: 0 0 1.25rem 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 0.55rem !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li {
-    font-size: 0.84rem !important;
-    line-height: 1.5 !important;
-    color: #cbd5e1 !important;
-    padding-left: 1.15rem !important;
-    position: relative !important;
-    margin: 0 !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li::before {
-    content: "✦" !important;
-    position: absolute !important;
-    left: 0 !important;
-    top: 0 !important;
-    color: #fbbf24 !important;
-    font-size: 0.78rem !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li strong {
-    color: #f8fafc !important;
-    font-weight: 700 !important;
-  }
-  section.stratum-ai-band .stratum-ai-providers {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 0.42rem !important;
-    margin: 0 0 1.25rem 0 !important;
-  }
-  section.stratum-ai-band .stratum-ai-chip {
-    font-size: 0.73rem !important;
-    font-weight: 600 !important;
-    padding: 0.24rem 0.62rem !important;
-    border-radius: 6px !important;
-    background: #0f172a !important;
-    border: 1px solid #1e293b !important;
-    color: #94a3b8 !important;
-  }
-  section.stratum-ai-band .stratum-ai-chip.ollama {
-    border-color: rgba(245, 158, 11, 0.5) !important;
-    color: #fbbf24 !important;
-  }
-  section.stratum-ai-band .stratum-ai-actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 0.65rem !important;
-  }
-  section.stratum-ai-band .stratum-ai-btn1 {
-    display: inline-flex !important;
-    align-items: center !important;
-    padding: 0.6rem 1.18rem !important;
-    font-size: 0.83rem !important;
-    font-weight: 700 !important;
-    border-radius: 8px !important;
-    background: #f59e0b !important;
-    color: #0f172a !important;
-    text-decoration: none !important;
-  }
-  section.stratum-ai-band .stratum-ai-btn2 {
-    display: inline-flex !important;
-    align-items: center !important;
-    padding: 0.6rem 1.08rem !important;
-    font-size: 0.83rem !important;
-    font-weight: 600 !important;
-    border-radius: 8px !important;
-    background: #0f172a !important;
-    color: #f8fafc !important;
-    border: 1px solid #334155 !important;
-    text-decoration: none !important;
-  }
-  section.stratum-ai-band .stratum-ai-visual img {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    border-radius: 16px !important;
-    border: 1px solid #1e293b !important;
-    box-shadow: 0 24px 52px -12px rgba(0, 0, 0, 0.55) !important;
-  }
-  @media (max-width: 991px) {
-    section.stratum-ai-band .stratum-ai-grid { grid-template-columns: 1fr !important; }
-  }
-</style>
-  <div class="stratum-ai-inner">
-    <div class="stratum-ai-header">
-      <div class="stratum-ai-eyebrow"><svg viewBox="0 0 24 24" style="width:13px;height:13px;fill:#fbbf24;flex:0 0 13px;"><path d="M12 2l2.1 6.1L20.2 10l-6.1 2.1L12 18.2l-2.1-6.1L3.8 10l6.1-1.9L12 2zm6.5 13l1.1 3.1 3.1 1.1-3.1 1.1-1.1 3.1-1.1-3.1-3.1-1.1 3.1-1.1 1.1-3.1zM5.5 15l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9.9-2.4z"/></svg><span>NEW • BUILT-IN READ-ONLY AI ASSISTANT</span></div>
-      <h2 class="stratum-ai-title">Ask your firewall in plain language — with zero write risk</h2>
-    </div>
-    <div class="stratum-ai-grid">
-      <div>
-        <p class="stratum-ai-lead">Ask what was blocked in the last hour, whether WAN2 is healthy, or if any internal device looks suspicious. Powered by 15 read-only MCP tools, the assistant inspects live state without ever modifying your configuration.</p>
-        <ul class="stratum-ai-points">
-          <li><strong>Public IP Masking (<code>PUB-1</code>):</strong> Replaces real public IPs with aliases before cloud queries and restores them locally in your answer.</li>
-          <li><strong>Zero Secret Exposure:</strong> Never accesses passwords, <code>0600</code> keys, or VPN configs; chats stay in RAM for 1 hour and are never logged to disk.</li>
-          <li><strong>Transparent Tool Badges:</strong> Shows exact MCP tools executed and points you to the right panel page when you want to make a change.</li>
-        </ul>
-        <div class="stratum-ai-providers">
-          <span class="stratum-ai-chip">Claude</span>
-          <span class="stratum-ai-chip">OpenAI</span>
-          <span class="stratum-ai-chip">DeepSeek</span>
-          <span class="stratum-ai-chip">Gemini</span>
-          <span class="stratum-ai-chip ollama">Local Ollama (Zero Data Leaves LAN)</span>
-        </div>
-        <div class="stratum-ai-actions">
-          <a href="/product/ai-assistant/" class="stratum-ai-btn1">Explore AI Assistant →</a>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-ai-btn2">Try Live Demo</a>
+      <div class="sfw-threat-picker">
+        <span class="sfw-picker-label">Drop a threat:</span>
+        <div class="sfw-threat-chips" role="tablist" aria-label="Drop a threat">
+          <button type="button" class="sfw-threat-chip is-active" data-stop="6" data-label=".exe disguised as PDF" data-packet="invoice_dec.pdf · magic bytes: 4D 5A (MZ executable)"><code>.exe</code> disguised as PDF</button>
+          <button type="button" class="sfw-threat-chip" data-stop="1" data-label="Known malicious IP address" data-packet="185.220.101.42 -> WAN :443 · matched in kernel pf table">Malicious IP</button>
+          <button type="button" class="sfw-threat-chip" data-stop="2" data-label="Malware command domain" data-packet="DNS A? dga-91f0c2.top · HaGeZi threat feed">Threat domain</button>
+          <button type="button" class="sfw-threat-chip" data-stop="3" data-label="Blocked site on a new domain number" data-packet="TLS SNI · caught on first query by keyword">Rotated domain</button>
+          <button type="button" class="sfw-threat-chip" data-stop="4" data-label="Unauthorized remote desktop / tunnel app" data-packet="SNI server-name match · without decrypting traffic">Unauthorized app</button>
+          <button type="button" class="sfw-threat-chip" data-stop="5" data-label="Network exploit packet" data-packet="Suricata 8 IPS · per-interface inline drop">Exploit packet</button>
+          <button type="button" class="sfw-threat-chip" data-stop="7" data-label="Known malware inside archive" data-packet="quote.zip -> ClamAV in-stream scan">Infected archive</button>
+          <button type="button" class="sfw-threat-chip" data-stop="8" data-label="Unknown file with no signature yet" data-packet="patch_loader.bin · static analysis without execution">Zero-day file</button>
+          <button type="button" class="sfw-threat-chip" data-stop="9" data-label="Permitted everyday HTTPS traffic" data-packet="LAN -> 443 · allowed by explicit policy">Normal HTTPS traffic</button>
         </div>
       </div>
-      <div class="stratum-ai-visual">
-        <img src="/images/ai-assistant-ui.jpg" alt="Stratum Firewall Built-in Read-Only AI Assistant Diagnostics" loading="eager" width="1376" height="768">
+
+      <div class="sfw-layers-board">
+        <div class="sfw-verdict-bar">
+          <span id="sfw-verdict-text"><strong>.exe disguised as PDF</strong> &rarr; dropped at <strong>Layer 6 (Download Control)</strong> before reaching your network.</span>
+          <span class="sfw-verdict-packet" id="sfw-verdict-packet">invoice_dec.pdf · magic bytes: 4D 5A (MZ executable)</span>
+        </div>
+        <ol class="sfw-layer-list">
+          <li class="sfw-layer-row" data-layer="1">
+            <span class="sfw-layer-num">01</span>
+            <strong class="sfw-layer-name">Blocklists</strong>
+            <span class="sfw-layer-desc">Malicious IP addresses drop at the packet level inside the kernel.</span>
+            <span class="sfw-layer-status">Passed</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="2">
+            <span class="sfw-layer-num">02</span>
+            <strong class="sfw-layer-name">DNS Security</strong>
+            <span class="sfw-layer-desc">Up to 850,000 threat domains. Also flags infected devices on your network.</span>
+            <span class="sfw-layer-status">Passed</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="3">
+            <span class="sfw-layer-num">03</span>
+            <strong class="sfw-layer-name">Web Filter</strong>
+            <span class="sfw-layer-desc">Number rotated? Keyword matching catches it on the very first query.</span>
+            <span class="sfw-layer-status">Passed</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="4">
+            <span class="sfw-layer-num">04</span>
+            <strong class="sfw-layer-name">Application Control</strong>
+            <span class="sfw-layer-desc">Identifies 430+ applications from the server name without decrypting traffic.</span>
+            <span class="sfw-layer-status">Passed</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="5">
+            <span class="sfw-layer-num">05</span>
+            <strong class="sfw-layer-name">Intrusion Detection</strong>
+            <span class="sfw-layer-desc">Suricata 8; monitors or blocks independently on every interface.</span>
+            <span class="sfw-layer-status">Passed</span>
+          </li>
+          <li class="sfw-layer-row is-caught" data-layer="6">
+            <span class="sfw-layer-num">06</span>
+            <strong class="sfw-layer-name">Download Control</strong>
+            <span class="sfw-layer-desc">Inspects the first bytes of a file, not what its filename claims.</span>
+            <span class="sfw-layer-status">Stopped at Layer 6</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="7">
+            <span class="sfw-layer-num">07</span>
+            <strong class="sfw-layer-name">Anti Virus</strong>
+            <span class="sfw-layer-desc">ClamAV scans downloaded files before they reach the device. Signatures refresh 12 times a day.</span>
+            <span class="sfw-layer-status">Shielded</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="8">
+            <span class="sfw-layer-num">08</span>
+            <strong class="sfw-layer-name">Zero-Day Protection</strong>
+            <span class="sfw-layer-desc">Examines files without a known signature yet, without executing them.</span>
+            <span class="sfw-layer-status">Shielded</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="9">
+            <span class="sfw-layer-num">09</span>
+            <strong class="sfw-layer-name">Your Network</strong>
+            <span class="sfw-layer-desc">Every interface starts closed; no traffic crosses between networks until you allow it.</span>
+            <span class="sfw-layer-status">Shielded</span>
+          </li>
+        </ol>
       </div>
     </div>
-  </div>
-</section>
-<!-- STRATUM-AI-BAND-END -->
+  </section>
 
-<section class="section section-canvas" id="gallery">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Live Interface Preview</span>
-      <h2>Inside the FastAPI Control Plane</h2>
-      <p>A fast, clean Python 3.12 &amp; FastAPI control plane with zero legacy PHP/XML clutter. Click any screen to view full size, or test a real FreeBSD 15.1 VM live in your browser.</p>
-    </div>
+  <!-- 2. TRAFFIC LOG -->
+  <section class="sfw-stratum">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Log &amp; Monitor &middot; Traffic Log</span>
+      <h2>See every connection crossing your network</h2>
+      <p class="sfw-lead">From the moment it is enabled, Traffic Log records allowed and blocked connections: who, where, with which application, and how much data.</p>
 
-    <div class="stratum-v0303-gallery-wrap">
-      <div class="stratum-gallery-featured" onclick="openLightbox('/images/gallery/stratum-v0303-showcase.webp')">
-        <div class="stratum-gallery-featured-media">
-          <img src="/images/gallery/stratum-v0303-showcase.jpg?v=evergreen" alt="Stratum Firewall Appliance and FastAPI Dashboard Overview" loading="lazy">
-        </div>
-        <div class="stratum-gallery-featured-bar">
-          <div class="stratum-gallery-featured-meta">
-            <strong>Stratum Firewall &middot; FreeBSD 15.1 &amp; Kernel pf Appliance OS</strong>
-            <span>Declarative JSON engine, atomic ZFS Boot Environments, 120-second Safe-Apply rollback, and zero annual subscriptions.</span>
+      <div class="sfw-tlog-panel">
+        <div class="sfw-tlog-toolbar">
+          <div class="sfw-tab-group" role="tablist">
+            <button type="button" class="sfw-tab-btn is-active" data-map-mode="blocked">Blocked attacks</button>
+            <button type="button" class="sfw-tab-btn" data-map-mode="outbound">Outbound traffic</button>
           </div>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-gallery-demo-cta" onclick="event.stopPropagation()">Launch Live FreeBSD 15.1 Demo &rarr;</a>
+          <span class="sfw-sample-note">Map and flow diagram are drawn with sample data.</span>
         </div>
-      </div>
 
-      <div class="stratum-gallery-grid-v0303">
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-dashboard-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-dashboard-v0303.webp" alt="Stratum FW Live Dashboard and Multi-WAN Telemetry" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>12-Column Live Dashboard</strong>
-              <span class="stratum-panel-shot-tag">Multi-WAN</span>
+        <div class="sfw-tlog-visuals">
+          <div class="sfw-map-box">
+            <div class="sfw-vis-caption">
+              <span>SAMPLE WORLD MAP</span>
+              <span>pflow &middot; GeoIP</span>
             </div>
-            <p>Real-time interface throughput, 1-second Static/PPPoE/DHCP WAN failover probes, ZFS health, and 24h block counters.</p>
+            <svg class="sfw-svg-fluid" viewBox="0 0 540 230" role="img" aria-label="Traffic Log World Map">
+              <rect width="540" height="230" rx="6" fill="#0E0A1B"/>
+              <!-- Subtle graticule -->
+              <g stroke="rgba(250,247,242,0.06)" stroke-width="1">
+                <line x1="0" y1="58" x2="540" y2="58"/>
+                <line x1="0" y1="115" x2="540" y2="115"/>
+                <line x1="0" y1="172" x2="540" y2="172"/>
+                <line x1="135" y1="0" x2="135" y2="230"/>
+                <line x1="270" y1="0" x2="270" y2="230"/>
+                <line x1="405" y1="0" x2="405" y2="230"/>
+              </g>
+              <!-- Simplified continental silhouettes -->
+              <g fill="rgba(250,247,242,0.11)" stroke="rgba(250,247,242,0.18)" stroke-width="0.7">
+                <path d="M52,48 L138,42 L162,76 L132,114 L96,120 L62,92 Z"/>
+                <path d="M132,132 L172,138 L184,186 L154,214 L136,178 Z"/>
+                <path d="M236,46 L312,40 L330,72 L302,96 L252,94 L232,70 Z"/>
+                <path d="M248,104 L308,104 L322,154 L292,198 L258,172 Z"/>
+                <path d="M332,48 L456,44 L478,96 L432,126 L356,114 L334,82 Z"/>
+                <path d="M418,154 L476,152 L486,192 L434,198 Z"/>
+              </g>
+              <!-- Blocked attacks mode -->
+              <g id="sfw-map-blocked">
+                <path d="M98,74 Q198,22 298,86" fill="none" stroke="#FB7185" stroke-width="1.7" stroke-dasharray="4 3"/>
+                <path d="M424,78 Q362,30 298,86" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-dasharray="4 3"/>
+                <path d="M372,58 Q336,42 298,86" fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+                <path d="M162,162 Q226,118 298,86" fill="none" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="98" cy="74" r="3.5" fill="#FB7185"/>
+                <circle cx="424" cy="78" r="4" fill="#FB7185"/>
+                <circle cx="372" cy="58" r="3.5" fill="#F59E0B"/>
+                <circle cx="162" cy="162" r="3.5" fill="#FB7185"/>
+              </g>
+              <!-- Outbound allowed traffic mode -->
+              <g id="sfw-map-outbound" style="display:none;">
+                <path d="M298,86 Q276,58 258,66" fill="none" stroke="#34D399" stroke-width="2"/>
+                <path d="M298,86 Q210,36 122,72" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+                <path d="M298,86 Q370,56 442,88" fill="none" stroke="#34D399" stroke-width="1.6"/>
+                <circle cx="258" cy="66" r="3.5" fill="#34D399"/>
+                <circle cx="122" cy="72" r="3.5" fill="#38BDF8"/>
+                <circle cx="442" cy="88" r="3.5" fill="#34D399"/>
+              </g>
+              <!-- Firewall appliance node -->
+              <circle cx="298" cy="86" r="9" fill="rgba(245,158,11,0.25)"/>
+              <circle cx="298" cy="86" r="4.5" fill="#FBBF24"/>
+              <text x="311" y="90" fill="#FAF7F2" font-family="JetBrains Mono, monospace" font-size="10.5">Your firewall</text>
+            </svg>
           </div>
-        </div>
 
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-opnsense-import-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-opnsense-import-v0303.webp" alt="OPNsense config.xml, OpenVPN PKI and Unbound DNSBL Migration" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>1-Click OPNsense &amp; DNSBL Migration</strong>
-              <span class="stratum-panel-shot-tag">FreeBSD 15.1</span>
+          <div class="sfw-sankey-box">
+            <div class="sfw-vis-caption">
+              <span>INTERFACE FLOWS</span>
+              <span>LAN &middot; VLAN 20 &middot; VLAN 30</span>
             </div>
-            <p>Maps NIC ports and imports VLANs, rules, full-span DHCP pools, Unbound DNSBL feeds, and OpenVPN PKI + user passwords.</p>
+            <svg class="sfw-svg-fluid" viewBox="0 0 380 230" role="img" aria-label="Interface flows diagram">
+              <rect width="380" height="230" rx="6" fill="#0E0A1B"/>
+              <!-- Left source nodes -->
+              <rect x="16" y="26" width="10" height="54" rx="2" fill="#FBBF24"/>
+              <text x="34" y="49" fill="#FAF7F2" font-size="11.5" font-weight="600">Office (LAN)</text>
+              <text x="34" y="65" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">18.4 GB</text>
+
+              <rect x="16" y="98" width="10" height="44" rx="2" fill="#A78BFA"/>
+              <text x="34" y="117" fill="#FAF7F2" font-size="11.5" font-weight="600">Guest Wi-Fi</text>
+              <text x="34" y="133" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">6.1 GB</text>
+
+              <rect x="16" y="160" width="10" height="44" rx="2" fill="#FB7185"/>
+              <text x="34" y="179" fill="#FAF7F2" font-size="11.5" font-weight="600">Cameras</text>
+              <text x="34" y="195" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">0 B WAN</text>
+
+              <!-- Flow ribbons -->
+              <path d="M122,46 C195,46 195,44 258,44" fill="none" stroke="rgba(251,191,36,0.42)" stroke-width="22"/>
+              <path d="M122,66 C195,66 195,115 258,115" fill="none" stroke="rgba(52,211,153,0.34)" stroke-width="10"/>
+              <path d="M122,114 C195,114 195,62 258,62" fill="none" stroke="rgba(167,139,250,0.36)" stroke-width="14"/>
+              <path d="M122,128 C195,128 195,174 258,174" fill="none" stroke="rgba(251,113,133,0.38)" stroke-width="9"/>
+              <path d="M122,182 C195,182 195,188 258,188" fill="none" stroke="rgba(251,113,133,0.52)" stroke-width="14"/>
+
+              <!-- Right destination nodes -->
+              <rect x="258" y="28" width="10" height="52" rx="2" fill="#34D399"/>
+              <text x="276" y="51" fill="#FAF7F2" font-size="11.5" font-weight="600">HTTPS / Work</text>
+              <text x="276" y="67" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">:443 TLS</text>
+
+              <rect x="258" y="98" width="10" height="36" rx="2" fill="#38BDF8"/>
+              <text x="276" y="115" fill="#FAF7F2" font-size="11.5" font-weight="600">DNS / NTP</text>
+              <text x="276" y="129" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">DNSSEC</text>
+
+              <rect x="258" y="156" width="10" height="48" rx="2" fill="#FB7185"/>
+              <text x="276" y="177" fill="#FB7185" font-size="11.5" font-weight="600">Blocked</text>
+              <text x="276" y="193" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">Drop / Rule</text>
+            </svg>
           </div>
         </div>
 
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-threat-forcedns-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-threat-forcedns-v0303.webp" alt="Suricata 8 Dual-Engine IPS, Force DNS and 55-Category Web Filter" loading="lazy">
+        <div class="sfw-tlog-cols">
+          <div class="sfw-tlog-col">
+            <h3>Where each network’s traffic goes</h3>
+            <p>Interface flows tracks office, guest, and camera networks separately — including what was blocked.</p>
           </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>Suricata 8 IPS, Force DNS &amp; Web Filter</strong>
-              <span class="stratum-panel-shot-tag">Zero Logs</span>
+          <div class="sfw-tlog-col">
+            <h3>Connections open right now</h3>
+            <p>The Open now view lists active transfers live, naming the exact rule behind every blocked row.</p>
+          </div>
+          <div class="sfw-tlog-col">
+            <h3>Logs stay on your disk</h3>
+            <p>Detailed records stay on the appliance disk for 30 days by default. Only administrators can open them, and every access is written to the audit log.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 120-SECOND AUTO-REVERT -->
+  <section class="sfw-stratum">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div class="sfw-prose-stack">
+          <span class="sfw-depth-tag">Smart Apply &middot; OpenZFS</span>
+          <h2>You cannot lock yourself out</h2>
+          <p>When you apply a change that could cut your management access, a 120-second timer starts. If you do not confirm, the firewall reverts to its previous working configuration automatically.</p>
+          <p>Ordinary rule edits have no waiting prompt — they take effect right away. System updates also install into a separate ZFS boot environment, keeping the previous release one reboot away.</p>
+        </div>
+
+        <div class="sfw-rollback-card">
+          <div class="sfw-rb-field" id="sfw-rb-field">
+            <span class="sfw-rb-label">LAN address</span>
+            <span><span class="sfw-rb-old">192.168.1.1/24</span> <span class="sfw-rb-new">10.20.0.1/24</span></span>
+          </div>
+          <div class="sfw-rb-timer-row">
+            <span class="sfw-rb-seconds" id="sfw-rb-sec">120 seconds</span>
+            <span class="sfw-rb-state" id="sfw-rb-state">Click Apply, then wait without touching anything.</span>
+          </div>
+          <div class="sfw-rb-bar-track">
+            <div class="sfw-rb-bar-fill" id="sfw-rb-bar"></div>
+          </div>
+          <div class="sfw-rb-actions">
+            <button type="button" class="sfw-rb-btn sfw-rb-btn--apply" id="sfw-rb-apply">Apply</button>
+            <button type="button" class="sfw-rb-btn sfw-rb-btn--keep" id="sfw-rb-keep" disabled>Keep</button>
+          </div>
+          <p class="sfw-rb-hint">This preview counts down ten times faster.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AI ASSISTANT -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div>
+          <span class="sfw-depth-tag">Read-Only Diagnostics &middot; IP Masking</span>
+          <h2>Ask your firewall questions</h2>
+          <p class="sfw-lead">The built-in assistant reads live status and answers in plain language. It cannot change any setting.</p>
+          <ul class="sfw-bullet-list">
+            <li>Your public IP addresses are replaced with aliases before leaving for the cloud.</li>
+            <li>It never sees passwords, private keys, or VPN secrets.</li>
+            <li>Works with Claude, OpenAI, Gemini, DeepSeek, or Ollama on your own network.</li>
+          </ul>
+          <a href="/product/ai-assistant/" class="sfw-text-link">Meet the assistant &rarr;</a>
+        </div>
+
+        <div class="sfw-ai-card">
+          <div class="sfw-ai-head">
+            <div class="sfw-tab-group" role="tablist">
+              <button type="button" class="sfw-tab-btn is-active" data-ai-view="user">What you see</button>
+              <button type="button" class="sfw-tab-btn" data-ai-view="model">What the model sees</button>
             </div>
-            <p>Simultaneous netmap IPS + pcap IDS, Force DNS with DoT 853 blocking &amp; AD exception aliases, and 55-category RPZ filtering.</p>
           </div>
-        </div>
-
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-totp-wireguard-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-totp-wireguard-v0303.webp" alt="Browser-Local QR TOTP 2FA, 120s Safe-Apply and Kernel WireGuard VPN" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>Local-QR TOTP 2FA &amp; Kernel WireGuard</strong>
-              <span class="stratum-panel-shot-tag">FreeBSD 15.1</span>
+          <div class="sfw-ai-body">
+            <div class="sfw-chat-q">What was blocked in the last hour? Is WAN2 healthy?</div>
+            <div class="sfw-chat-a">
+              <p>312 packets were blocked in the last hour. The most persistent address was <span class="sfw-ip-token" id="sfw-ai-ip1">198.51.100.24</span>, probing closed ports 22 and 3389.</p>
+              <p>WAN2 is online: <span class="sfw-ip-token" id="sfw-ai-ip2">203.0.113.10</span>, latency 16 ms, 0% packet loss.</p>
             </div>
-            <p>Two-factor sign-in with browser-drawn QR codes &amp; 10 recovery codes, 120s Safe-Apply protection, and native FreeBSD if_wg VPN.</p>
+          </div>
+          <div class="sfw-ai-foot">
+            <span id="sfw-ai-note">Sample conversation</span>
+            <span>Read-Only &middot; MCP</span>
           </div>
         </div>
       </div>
     </div>
-  </div>
-<!-- STRATUM-HOME-LIGHTBOX-START -->
-<style>
-#gallery img:not(#stratum-lb-img){cursor:zoom-in !important;transition:transform 0.22s ease,filter 0.22s ease;}
-#gallery img:not(#stratum-lb-img):hover{filter:brightness(1.06);}
-.stratum-zoom-hint{display:inline-flex;align-items:center;gap:0.45rem;margin-top:0.65rem;padding:0.32rem 0.9rem;border-radius:999px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);color:#38bdf8 !important;font-size:0.78rem;font-weight:600;}
-.stratum-lb-backdrop{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:1.25rem;background:rgba(3,7,18,0.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
-.stratum-lb-backdrop.is-open{display:flex;}
-.stratum-lb-dialog{position:relative;max-width:min(95vw,1360px);width:100%;display:flex;flex-direction:column;align-items:center;gap:0.85rem;}
-.stratum-lb-img{max-width:100%;max-height:80vh;width:auto;height:auto;border-radius:14px;border:1px solid rgba(148,163,184,0.28);box-shadow:0 28px 80px rgba(0,0,0,0.75);object-fit:contain;background:#070d19;}
-.stratum-lb-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.85rem;width:100%;max-width:1120px;padding:0.65rem 1rem;border-radius:12px;background:rgba(15,23,42,0.9);border:1px solid rgba(148,163,184,0.22);color:#e2e8f0 !important;font-size:0.9rem;}
-.stratum-lb-actions{display:flex;align-items:center;gap:0.5rem;}
-.stratum-lb-btn{cursor:pointer;padding:0.42rem 0.82rem;border-radius:8px;border:1px solid rgba(148,163,184,0.28);background:rgba(30,41,59,0.88);color:#f8fafc !important;font-size:0.84rem;font-weight:600;text-decoration:none !important;}
-.stratum-lb-btn:hover{background:rgba(51,65,85,0.96);}
-.stratum-lb-demo{background:rgba(245,158,11,0.18);border-color:rgba(245,158,11,0.48);color:#fbbf24 !important;}
-</style>
-<div class="stratum-lb-backdrop" id="stratum-lb" role="dialog" aria-modal="true" aria-label="Interface Preview">
-  <div class="stratum-lb-dialog">
-    <img class="stratum-lb-img" id="stratum-lb-img" src="" alt="">
-    <div class="stratum-lb-bar">
-      <span id="stratum-lb-cap"></span>
-      <div class="stratum-lb-actions">
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-prev">←</button>
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-next">→</button>
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-lb-btn stratum-lb-demo">Try in Live Demo →</a>
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-close">✕ Close</button>
-      </div>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var gal=document.getElementById('gallery');
-  var lb=document.getElementById('stratum-lb');
-  if(!gal||!lb)return;
-  var imgs=Array.prototype.slice.call(gal.querySelectorAll('img:not(#stratum-lb-img)'));
-  if(!imgs.length)return;
-  var sub=gal.querySelector('p');
-  if(sub&&!gal.querySelector('.stratum-zoom-hint')){
-    var hint=document.createElement('div');
-    hint.innerHTML='<span class="stratum-zoom-hint">🔍 Click any screen below to inspect in full resolution</span>';
-    sub.parentNode.insertBefore(hint,sub.nextSibling);
-  }
-  var lbImg=document.getElementById('stratum-lb-img');
-  var lbCap=document.getElementById('stratum-lb-cap');
-  var idx=0;
-  function show(i){
-    idx=(i+imgs.length)%imgs.length;
-    var el=imgs[idx];
-    lbImg.src=el.currentSrc||el.src;
-    lbImg.alt=el.alt||'';
-    lbCap.textContent=(idx+1)+' / '+imgs.length+(el.alt?' — '+el.alt:'');
-    lb.classList.add('is-open');
-    document.body.style.overflow='hidden';
-  }
-  function hide(){
-    lb.classList.remove('is-open');
-    document.body.style.overflow='';
-  }
-  imgs.forEach(function(im,i){
-    im.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(i);});
-  });
-  document.getElementById('stratum-lb-prev').addEventListener('click',function(){show(idx-1);});
-  document.getElementById('stratum-lb-next').addEventListener('click',function(){show(idx+1);});
-  document.getElementById('stratum-lb-close').addEventListener('click',hide);
-  lb.addEventListener('click',function(e){if(e.target===lb)hide();});
-  document.addEventListener('keydown',function(e){
-    if(!lb.classList.contains('is-open'))return;
-    if(e.key==='Escape')hide();
-    if(e.key==='ArrowLeft')show(idx-1);
-    if(e.key==='ArrowRight')show(idx+1);
-  });
-})();
-</script>
-<!-- STRATUM-HOME-LIGHTBOX-END -->
-</section>
+  </section>
 
-<!-- STRATUM-HOME-COMPARE-START -->
-<section class="home-compare-sec">
-  <div class="wrap">
-    <div class="home-compare-box">
-      <div class="home-compare-left">
-        <div class="home-compare-badge" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
-        </div>
-        <div class="home-compare-copy">
-          <span class="eyebrow-tag">2026 Architecture Comparison</span>
-          <h3>Stratum FW vs. OPNsense vs. pfSense CE vs. IPFire</h3>
-          <p>See how Stratum's FreeBSD 15.1 + Python/FastAPI control plane compares side-by-side against legacy PHP/XML and Linux firewall distributions across 15 technical dimensions.</p>
-          <div class="home-compare-pills">
-            <span>Zero PHP / XML</span>
-            <span>Free ZFS Boot Environments</span>
-            <span>120s Safe-Apply Rollback</span>
-            <span>1-Click OPNsense Migration</span>
+  <!-- 5. WHAT CHANGED IN DECEMBER -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Release Cadence &middot; December 2026</span>
+      <h2>What changed in December</h2>
+      <p class="sfw-lead">Most recent releases came directly from requests by customers and partners running appliances in the field.</p>
+
+      <ol class="sfw-releases-grid">
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.49.0</span>
+            <span class="sfw-release-date">17 Dec 2026</span>
           </div>
+          <h3>Trusted Devices</h3>
+          <p>Selected devices such as IPTV boxes or smart TVs can be excluded from filters by IP or MAC address.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.48</span>
+            <span class="sfw-release-date">17 Dec 2026</span>
+          </div>
+          <h3>Control Center</h3>
+          <p>Redesigned opening screen with Anti Virus and zero-day events upfront and update check right at the top.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.47.0</span>
+            <span class="sfw-release-date">15 Dec 2026</span>
+          </div>
+          <h3>Zero-Day Protection</h3>
+          <p>Files without a known signature undergo static analysis directly on the firewall without execution.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.46.0</span>
+            <span class="sfw-release-date">15 Dec 2026</span>
+          </div>
+          <h3>DNS Security, Anti Virus</h3>
+          <p>Protection engines unified under a single Security menu. Keep confirmation is now asked only when access could be cut.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.45.0</span>
+            <span class="sfw-release-date">15 Dec 2026</span>
+          </div>
+          <h3>Traffic Log, Network Users</h3>
+          <p>World-map traffic log, address objects, built-in service groups, and per-user web filtering.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.44.0</span>
+            <span class="sfw-release-date">14 Dec 2026</span>
+          </div>
+          <h3>Stratum Central</h3>
+          <p>Firewalls connect to a central management console and are monitored from one place.</p>
+        </li>
+      </ol>
+
+      <a href="/download/#changelog" class="sfw-text-link">All release notes &rarr;</a>
+    </div>
+  </section>
+
+  <!-- 6. EVERYTHING OUT OF THE BOX -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Full Stack Included &middot; Zero Add-On Fees</span>
+      <h2>Everything out of the box</h2>
+
+      <div class="sfw-box-grid">
+        <div class="sfw-box-col">
+          <h3>Network</h3>
+          <ul>
+            <li>Multi-WAN with automatic failover</li>
+            <li>VLANs, Virtual IPs, and static routes</li>
+            <li>DHCP and DNSSEC-validating DNS</li>
+            <li>Per-network or per-device bandwidth limits</li>
+            <li>IPv6 on WAN, including PPPoE</li>
+            <li>Scheduled rules and 1:1 NAT</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>VPN</h3>
+          <ul>
+            <li>OpenVPN</li>
+            <li>WireGuard</li>
+            <li>Site-to-site WireGuard</li>
+            <li>IPsec: FortiGate, MikroTik, Cisco, pfSense, OPNsense</li>
+            <li>Expose only selected networks per user</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>Users &amp; guests</h3>
+          <ul>
+            <li>Per-user and per-group web filtering</li>
+            <li>Guest Wi-Fi captive portal, RADIUS</li>
+            <li>Law 5651 connection log export</li>
+            <li>Per-device site activity visibility</li>
+            <li>Active Directory sessions (preview)</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>Management</h3>
+          <ul>
+            <li>Admin, Operator, and Read-Only roles</li>
+            <li>Two-factor sign-in</li>
+            <li>Encrypted automatic backups to SFTP or SMB</li>
+            <li>Signed updates, ZFS rollback to prior release</li>
+            <li>MCP server for Claude, ChatGPT, and Gemini</li>
+            <li>SNMP</li>
+          </ul>
         </div>
       </div>
-      <div>
-        <a href="/compare/" class="btn btn-primary">Compare Firewalls &rarr;</a>
-      </div>
+
+      <a href="/manual/" class="sfw-text-link">Explore full details in the User Manual &rarr;</a>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="stats">
-  <div class="wrap">
-    <div class="stat"><b>FreeBSD</b><span>Kernel-level Security</span></div>
-    <div class="stat"><b>pf</b><span>Stateful Packet Filter</span></div>
-    <div class="stat"><b>100%</b><span>API-Driven Panel</span></div>
-    <div class="stat"><b>RBAC</b><span>Role-Based Access</span></div>
-  </div>
-</section>
+  <!-- 7. MIGRATE FROM OPNSENSE WITH A SINGLE FILE -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div>
+          <span class="sfw-depth-tag">Migration Wizard &middot; config.xml</span>
+          <h2>Switch from OPNsense with a single file</h2>
+          <ol class="sfw-opn-steps">
+            <li>Upload your OPNsense backup (config.xml) to the panel.</li>
+            <li>Map old interface ports to the ports on the new appliance.</li>
+            <li>Review the report: what moved, what changed, what was skipped, and why.</li>
+            <li>Apply when satisfied. Nothing is written until that moment.</li>
+          </ol>
+          <a href="/compare/" class="sfw-text-link">Compare with OPNsense, pfSense, and others &rarr;</a>
+        </div>
 
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Core Capabilities</span>
-      <h2>Engineered for absolute control</h2>
-      <p data-moved-hero-lead="1">Stratum Firewall combines the battle-tested <strong>pf packet filter</strong> with a lightning-fast FastAPI management panel. Zero proprietary dependencies, absolute control, and a security-first architecture built for modern infrastructure.</p>
-    </div>
-    <div class="card-grid grid-3">
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10c2-3.3 5-5 8-5s6 1.7 8 5c-2 3.3-5 5-8 5s-6-1.7-8-5Z"/><circle cx="10" cy="10" r="2"/></svg></div>
-        <h3>pf Packet Filter</h3>
-        <p>Stateful packet filtering and NAT in the FreeBSD kernel pf engine, with per-network and per-host bandwidth limits applied via dummynet alongside pf.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="14" height="9" rx="1.5"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg></div>
-        <h3>Multi-Vendor S2S & Remote VPN</h3>
-        <p>Site-to-Site IPsec (IKEv2/IKEv1, strongSwan) and FreeBSD kernel WireGuard tunnels to FortiGate, MikroTik RouterOS 7, pfSense/OPNsense, Cisco, and cloud gateways. Keys are generated with OpenSSL (the openssl tool and Python cryptography); Stratum implements no custom cryptography.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M12 16h4v-4M4 16l5-5M16 4l-5 5"/></svg></div>
-        <h3>Declarative Config</h3>
-        <p>A single <code>config.json</code> drives the entire system. Our Python engine dynamically renders your <code>pf.conf</code>, DHCP, and DNS files with absolute precision.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l-8 8 8 8 8-8-8-8z"/><path d="M8 12l4-4"/></svg></div>
-        <h3>FastAPI Backend</h3>
-        <p>A fully asynchronous Python backend. The panel serves as a lightweight, high-performance REST API and UI, keeping memory footprint to an absolute minimum.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"/><path d="M10 6v4l3 3"/></svg></div>
-        <h3>Role-Based Access</h3>
-        <p>Enterprise-grade RBAC out of the box. Differentiate between Administrators, Operators, and Read-Only users across every API and interface.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17.5S4 12.8 4 8a6 6 0 0 1 12 0c0 4.8-6 9.5-6 9.5Z"/></svg></div>
-        <h3>IP &amp; DNS Blocklists</h3>
-        <p>Protect your network at both layers. Ingest public threat feeds to block malicious IPs at the packet level, while simultaneously dropping malicious domains via DNSBL.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="section section-dark">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Why Stratum</span>
-      <h2>Built by engineers, for engineers</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-item">
-        <div class="num">01</div>
-        <h3>Safe-Apply Architecture</h3>
-        <p>Every change is checked before it is applied (pf, nginx, DNS, and SSH configuration tests). If you do not confirm it within the 120-second timeout, it is rolled back automatically so a mistake cannot lock you out.</p>
-      </div>
-      <div class="why-item">
-        <div class="num">02</div>
-        <h3>Zero Vendor Lock-in</h3>
-        <p>Import your existing OPNsense configuration (interfaces, VLANs, rules, NAT, aliases, DHCP, OpenVPN users, DNS blocklists). Runs on your own hardware with zero subscriptions, no cloud account, and no outbound telemetry.</p>
-      </div>
-      <div class="why-item">
-        <div class="num">03</div>
-        <h3>Open by Design &amp; Auditable</h3>
-        <p>Open by design: every setting lives in readable files (<code>config.json</code>, <code>pf.conf</code>, <code>swanctl.conf</code>, <code>wg*.conf</code>) matching what the kernel runs. Source code will be published on GitHub.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stratum-lifecycle-band" id="deployment">
-<style>
-  section.stratum-lifecycle-band {
-    padding: 4.5rem 0 !important;
-    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%) !important;
-    border-top: 1px solid #e2e8f0 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-inner {
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    padding: 0 2rem !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.22fr) !important;
-    gap: 3rem !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-copy {
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    max-width: 520px !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-eyebrow {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.45rem !important;
-    font-size: 0.70rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.09em !important;
-    text-transform: uppercase !important;
-    color: #d97706 !important;
-    margin: 0 0 0.55rem 0 !important;
-  }
-  section.stratum-lifecycle-band h2.stratum-lifecycle-title {
-    font-size: clamp(1.35rem, 1.85vw, 1.62rem) !important;
-    line-height: 1.25 !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.02em !important;
-    color: #0f172a !important;
-    margin: 0 0 0.65rem 0 !important;
-  }
-  section.stratum-lifecycle-band p.stratum-lifecycle-lead {
-    font-size: 0.88rem !important;
-    line-height: 1.56 !important;
-    color: #475569 !important;
-    margin: 0 0 1rem 0 !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list {
-    list-style: none !important;
-    padding: 0 !important;
-    margin: 0 0 1.25rem 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 0.52rem !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list li {
-    display: flex !important;
-    align-items: flex-start !important;
-    gap: 0.6rem !important;
-    font-size: 0.825rem !important;
-    line-height: 1.46 !important;
-    color: #334155 !important;
-    margin: 0 !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list li strong {
-    color: #0f172a !important;
-    font-weight: 700 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-check {
-    flex: 0 0 18px !important;
-    width: 18px !important;
-    height: 18px !important;
-    margin-top: 2px !important;
-    border-radius: 999px !important;
-    background: rgba(245, 158, 11, 0.14) !important;
-    border: 1px solid rgba(217, 119, 6, 0.35) !important;
-    color: #d97706 !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    font-size: 0.68rem !important;
-    font-weight: 800 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: center !important;
-    gap: 0.65rem !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-primary {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0.58rem 1.15rem !important;
-    font-size: 0.82rem !important;
-    font-weight: 700 !important;
-    border-radius: 8px !important;
-    background: #f59e0b !important;
-    color: #0f172a !important;
-    text-decoration: none !important;
-    border: 1px solid #d97706 !important;
-    transition: transform 0.15s ease, background 0.15s ease !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-primary:hover {
-    background: #fbbf24 !important;
-    transform: translateY(-1px) !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-secondary {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0.58rem 1.05rem !important;
-    font-size: 0.82rem !important;
-    font-weight: 600 !important;
-    border-radius: 8px !important;
-    background: #ffffff !important;
-    color: #1e293b !important;
-    text-decoration: none !important;
-    border: 1px solid #cbd5e1 !important;
-    transition: transform 0.15s ease, border-color 0.15s ease !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-secondary:hover {
-    border-color: #94a3b8 !important;
-    transform: translateY(-1px) !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-visual {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    background: transparent !important;
-    border: 0 !important;
-    box-shadow: none !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-visual img {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    margin: 0 auto !important;
-    border-radius: 16px !important;
-    border: 1px solid rgba(15, 23, 42, 0.12) !important;
-    box-shadow: 0 22px 48px -12px rgba(15, 23, 42, 0.24) !important;
-  }
-  @media (max-width: 991px) {
-    section.stratum-lifecycle-band .stratum-lifecycle-grid {
-      grid-template-columns: 1fr !important;
-      gap: 2rem !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-copy {
-      max-width: 640px !important;
-      margin: 0 auto !important;
-      text-align: center !important;
-      align-items: center !important;
-    }
-    section.stratum-lifecycle-band ul.stratum-lifecycle-list {
-      text-align: left !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-actions {
-      justify-content: center !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-visual {
-      max-width: 680px !important;
-      margin: 0 auto !important;
-    }
-  }
-</style>
-  <div class="stratum-lifecycle-inner">
-    <div class="stratum-lifecycle-grid">
-      <div class="stratum-lifecycle-copy">
-        <div class="stratum-lifecycle-eyebrow">PRODUCTION DEPLOYMENT & LIFECYCLE</div>
-        <h2 class="stratum-lifecycle-title">Deploy on bare-metal or hypervisors in minutes</h2>
-        <p class="stratum-lifecycle-lead">Stratum Firewall ships as a self-contained FreeBSD 15.1-RELEASE appliance OS with offline VGA ISO and headless serial (115200 8N1) IMG installers for x86_64 appliances, Proxmox VE, VMware ESXi, and KVM/QEMU.</p>
-        <ul class="stratum-lifecycle-list">
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Offline OpenZFS & Boot Environments:</strong> Guided ZFS root setup with instant <code>bectl</code> rollback snapshots before system updates.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Declarative JSON & 120s Safe-Apply:</strong> Asynchronous Python 3.12 / FastAPI control plane with lockout rollback and <code>0600</code> isolated secrets.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Enterprise Routing, Multi-Vendor VPN & DPI:</strong> Kernel <code>pf</code>, Multi-WAN failover, IKEv2/IKEv1 IPsec, dedicated WireGuard S2S, Unbound RPZ, and Suricata 8 IPS.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>OPNsense Import, Encrypted Backups & MCP:</strong> Direct <code>config.xml</code> + PKI migration, scheduled <code>.stbk</code> SFTP backups, and a 15-tool read-only MCP server.</span></li>
-        </ul>
-        <div class="stratum-lifecycle-actions">
-          <a href="/download/" class="stratum-btn-primary">Download ISO / IMG</a>
-          <a href="/resources/documentation/" class="stratum-btn-secondary">Read the Docs</a>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-btn-secondary">Live Demo</a>
+        <div class="sfw-opn-table-card">
+          <h3>What comes over from your backup</h3>
+          <table class="sfw-table">
+            <tbody>
+              <tr><td>Ports, VLANs, gateways</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
+              <tr><td>Firewall rules, NAT, aliases</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
+              <tr><td>DHCP pools and reservations</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
+              <tr><td>DNS blocklists</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
+              <tr><td>OpenVPN users and certificates</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
+              <tr><td>IPsec, WireGuard, and plugins</td><td><span class="sfw-badge-manual">Set up manually</span></td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-      <div class="stratum-lifecycle-visual">
-        <img src="/images/home-deploy-stack.jpg" alt="Stratum Firewall FreeBSD 15.1 OpenZFS FastAPI Architecture Stack" loading="lazy" width="1200" height="900">
+    </div>
+  </section>
+
+  <!-- 8. FROM OFFICE CORNER TO SERVER ROOM -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Hardware &amp; Virtualization</span>
+      <h2>From office corner to server room</h2>
+
+      <div class="sfw-hw-layout">
+        <div class="sfw-hw-photo">
+          <img src="/images/hardware-stratum-family.jpg" alt="Stratum FW 4-port desktop, 8-port branch, and 12-port 1U rack appliances" loading="lazy">
+        </div>
+
+        <div>
+          <div class="sfw-hw-cards">
+            <div class="sfw-hw-card">
+              <strong>4-port, desktop</strong>
+              <span>Fanless and silent, 4 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>8-port, branch</strong>
+              <span>2 SFP+, 6 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>12-port, 1U rack</strong>
+              <span>4 SFP+, 8 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>Your own hardware</strong>
+              <span>64-bit x86 server or Proxmox, ESXi, KVM, Hyper-V virtual machine</span>
+            </div>
+          </div>
+          <a href="/product/hardware/" class="sfw-text-link">Explore hardware profiles &rarr;</a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-<section id="hardware-lineup" style="padding: 64px 0; background: #F8FAFC; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0;">
-<div class="container" style="max-width: 1240px; margin: 0 auto; padding: 0 24px;">
-<div style="text-align: center; max-width: 820px; margin: 0 auto 30px auto;">
-<div style="color: #D97706; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;">APPLIANCE PROFILES • ZERO HARDWARE LOCK-IN</div>
-<h2 style="font-family: var(--font-display, system-ui, sans-serif); color: #090D16; font-size: clamp(1.75rem, 2.6vw, 2.2rem); margin: 0 0 10px 0; font-weight: 700; letter-spacing: -0.015em;">4-Port Desktop, 8-Port SFP+ Branch &amp; 12-Port 1U Rack</h2>
-<p style="color: #334155; font-size: 16px; line-height: 1.62; margin: 0;">Scale from silent 4x RJ45 fanless desktop boxes to 8-port (2x SFP+ &amp; 6x RJ45) branch hubs and 12-port (4x SFP+ &amp; 8x RJ45) 1U rack appliances — or deploy onto any standard amd64 server or VM at $0/year.</p>
+  </section>
+
+  <!-- 9. INSTALL AND TRY IT TONIGHT -->
+  <section class="sfw-stratum sfw-stratum--violet" style="border-bottom:none;">
+    <div class="sfw-container">
+      <div class="sfw-install-grid">
+        <div class="sfw-install-main">
+          <span class="sfw-depth-tag">Installer Media &middot; FreeBSD 15.1 amd64</span>
+          <h2>Install and try it tonight</h2>
+          <p class="sfw-lead" style="margin-bottom:0;">Start with the 0.39.5 installer image, then update to the latest release from the panel.</p>
+          <div class="sfw-install-btns">
+            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.iso" class="sfw-btn-primary">Download ISO (1.3 GB)</a>
+            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.img" class="sfw-btn-secondary">Serial console IMG (1.5 GB)</a>
+          </div>
+          <a href="/download/" class="sfw-text-link">SHA-256 checksums and installation steps &rarr;</a>
+        </div>
+
+        <div class="sfw-install-help">
+          <h3>Want to set it up together with us?</h3>
+          <p>For installation, migration, and ongoing maintenance, a short email describing your network is enough: <a href="mailto:info@stratumfw.com" class="sfw-mail">info@stratumfw.com</a></p>
+          <a href="/company/contact/" class="sfw-text-link">Contact page &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </div>
-<a href="/product/hardware/" style="display: block; max-width: 1240px; margin: 0 auto 24px auto; border-radius: 18px; overflow: hidden; border: 1px solid #E2E8F0; background: #FFFFFF; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);">
-<img src="/images/hardware-stratum-family.jpg" alt="Stratum FW 4-Port, 8-Port, and 12-Port Hardware Lineup" style="width: 100%; display: block;">
-</a>
-<div style="text-align: center;">
-<a href="/product/hardware/" style="display: inline-block; background: #0F172A; color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.45); font-weight: 700; padding: 11px 24px; border-radius: 999px; text-decoration: none; font-size: 14.5px;">Explore Hardware Profiles →</a>
-</div>
-</div>
-</section>
-
-
-<!-- STRATUM-V0303-GALLERY-END -->
-
-
-<!-- Lightbox Modal -->
-<div id="lightbox" class="lightbox" onclick="closeLightbox()">
-  <span class="close">&times;</span>
-  <img class="lightbox-content" id="lightbox-img">
-</div>
-
-<script>
-function openLightbox(src) {
-    var lightbox = document.getElementById("lightbox");
-    var img = document.getElementById("lightbox-img");
-    img.src = src;
-    lightbox.classList.add("active");
-    document.body.style.overflow = 'hidden'; // Scroll'u engelle
-}
-function closeLightbox() {
-    document.getElementById("lightbox").classList.remove("active");
-    document.body.style.overflow = 'auto'; // Scroll'u geri aç
-}
-document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape') {
-        closeLightbox();
-    }
-});
-</script>
-
 {{ end }}

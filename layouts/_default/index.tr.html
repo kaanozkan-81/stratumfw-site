@@ -1,938 +1,509 @@
 {{ define "main" }}
+<div class="sfw-home" data-lang="tr">
 
-<!-- STRATUM-HERO-BG-START -->
-<style>
-section.hero {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-}
-section.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: url("/images/stratum-logo-3d.jpg?v=20261111") !important;
-  background-size: cover !important;
-  background-position: center center !important;
-  opacity: 0.82 !important;
-  filter: saturate(1.18) contrast(1.06);
-  z-index: -2 !important;
-}
-section.hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(249,250,251,0.62) 0%, rgba(249,250,251,0.52) 55%, rgba(249,250,251,0.88) 92%, #F9FAFB 100%) !important;
-  z-index: -1 !important;
-}
-section.hero > .wrap {
-  position: relative;
-  z-index: 2;
-}
-section.hero h1, section.hero p {
-  text-shadow: 0 1px 16px rgba(255,255,255,0.85);
-}
-</style>
-<!-- STRATUM-HERO-BG-END -->
-<section class="hero">
-  <div class="wrap">
-<style>
-  section:has(.stratum-hero-v2) {
-    position: relative !important;
-    padding: 0.95rem 0 1.65rem 0 !important;
-    min-height: 405px !important;
-    display: flex !important;
-    align-items: stretch !important;
-    background-color: #050a1c !important;
-    background-image:
-      linear-gradient(180deg, rgba(5,10,28,0.0) 0%, rgba(5,10,28,0.0) 68%, rgba(8,16,31,0.92) 88%, #08101f 100%),
-      url('/images/hero-stratum-chip-v2.svg?v=2') !important;
-    background-repeat: no-repeat, no-repeat !important;
-    background-position: center top, center 6px !important;
-    background-size: 100% 100%, auto 455px !important;
-    border-bottom: 1px solid #1e293b !important;
-    overflow: hidden !important;
-  }
-  section:has(.stratum-hero-v2)::before,
-  section:has(.stratum-hero-v2)::after,
-  section:has(.stratum-hero-v2) .hero-overlay,
-  section:has(.stratum-hero-v2) .hero-backdrop,
-  section:has(.stratum-hero-v2) .hero-bg {
-    display: none !important;
-    content: none !important;
-  }
-  section:has(.stratum-hero-v2) > .container,
-  section:has(.stratum-hero-v2) .hero-container,
-  section:has(.stratum-hero-v2) .hero-content {
-    width: 100% !important;
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    display: flex !important;
-    flex-direction: column !important;
-    flex: 1 1 auto !important;
-    background: transparent !important;
-  }
-  .stratum-hero-v2 {
-    width: 100% !important;
-    min-height: 365px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: flex-start !important;
-    align-items: center !important;
-    text-align: center !important;
-    position: relative !important;
-    z-index: 3 !important;
-  }
-  .stratum-hero-slimbar {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: center !important;
-    align-items: center !important;
-    gap: 0.45rem !important;
-    padding: 0.32rem 0.46rem !important;
-    border-radius: 999px !important;
-    background: rgba(8, 16, 31, 0.82) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
-    border: 1px solid rgba(56, 189, 248, 0.25) !important;
-    box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.65) !important;
-  }
-  .stratum-slim-btn {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.38rem !important;
-    padding: 0.32rem 0.78rem !important;
-    border-radius: 999px !important;
-    font-size: 0.75rem !important;
-    font-weight: 600 !important;
-    line-height: 1.2 !important;
-    color: #e2e8f0 !important;
-    background: rgba(15, 23, 42, 0.82) !important;
-    border: 1px solid rgba(148, 163, 184, 0.22) !important;
-    text-decoration: none !important;
-    transition: all 0.16s ease !important;
-    white-space: nowrap !important;
-  }
-  .stratum-slim-btn:hover {
-    background: rgba(30, 41, 59, 0.96) !important;
-    border-color: rgba(56, 189, 248, 0.55) !important;
-    color: #ffffff !important;
-    transform: translateY(-1px) !important;
-  }
-  .stratum-slim-btn.primary {
-    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
-    color: #0f172a !important;
-    font-weight: 700 !important;
-    border-color: #fbbf24 !important;
-  }
-  .stratum-slim-btn svg {
-    width: 13px !important;
-    height: 13px !important;
-    flex: 0 0 13px !important;
-    stroke-width: 1.65 !important;
-  }
-  .stratum-slim-dot {
-    width: 6px !important;
-    height: 6px !important;
-    border-radius: 999px !important;
-    background: #38bdf8 !important;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22) !important;
-  }
-  .stratum-hero-window {
-    height: 252px !important;
-    min-height: 252px !important;
-    max-height: 252px !important;
-    flex: 0 0 252px !important;
-    width: 100% !important;
-    pointer-events: none !important;
-  }
-  .stratum-hero-lower {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    gap: 0.48rem !important;
-    margin-top: 0 !important;
-  }
-  .stratum-hero-lower h1 {
-    font-size: clamp(1.75rem, 2.8vw, 2.32rem) !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.025em !important;
-    line-height: 1.15 !important;
-    color: #ffffff !important;
-    margin: 0 !important;
-    text-shadow: 0 3px 18px rgba(5, 10, 28, 0.95) !important;
-  }
-  .stratum-hero-accent-line {
-    width: 48px !important;
-    height: 3px !important;
-    border-radius: 999px !important;
-    background: linear-gradient(90deg, #38bdf8 0%, #f59e0b 100%) !important;
-    margin: 0 !important;
-  }
-  .stratum-hero-subpill {
-    display: inline-block !important;
-    padding: 0.32rem 0.98rem !important;
-    border-radius: 10px !important;
-    background: rgba(15, 23, 42, 0.82) !important;
-    border: 1px solid rgba(148, 163, 184, 0.2) !important;
-    font-size: clamp(0.92rem, 1.25vw, 1.04rem) !important;
-    font-weight: 600 !important;
-    color: #e2e8f0 !important;
-    margin: 0 !important;
-  }
-  .stratum-hero-subpill span {
-    color: #fbbf24 !important;
-    font-weight: 700 !important;
-  }
-  .stratum-hero-ai-pill {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.55rem !important;
-    margin-top: 0.18rem !important;
-    padding: 0.42rem 1.02rem 0.42rem 0.52rem !important;
-    border-radius: 999px !important;
-    background: #0f172a !important;
-    border: 1.5px solid rgba(245, 158, 11, 0.78) !important;
-    color: #f8fafc !important;
-    font-size: 0.79rem !important;
-    font-weight: 600 !important;
-    text-decoration: none !important;
-    box-shadow: 0 10px 26px -6px rgba(0, 0, 0, 0.7) !important;
-    transition: transform 0.16s ease, border-color 0.16s ease !important;
-  }
-  .stratum-hero-ai-pill:hover {
-    transform: translateY(-1px) !important;
-    border-color: #fbbf24 !important;
-  }
-  .stratum-hero-ai-badge {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.28rem !important;
-    padding: 0.16rem 0.5rem !important;
-    border-radius: 999px !important;
-    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
-    color: #0f172a !important;
-    font-size: 0.67rem !important;
-    font-weight: 800 !important;
-    letter-spacing: 0.04em !important;
-  }
-  .stratum-hero-ai-badge svg {
-    width: 12px !important;
-    height: 12px !important;
-    fill: #0f172a !important;
-  }
-  @media (max-width: 768px) {
-    section:has(.stratum-hero-v2) {
-      min-height: 440px !important;
-      background-position: center top, center 58px !important;
-      background-size: 100% 100%, auto 330px !important;
-    }
-    .stratum-hero-window { height: 205px !important; min-height: 205px !important; max-height: 205px !important; flex: 0 0 205px !important; }
-    .stratum-hero-slimbar { border-radius: 14px !important; padding: 0.4rem !important; }
-    .stratum-hero-ai-pill { font-size: 0.73rem !important; flex-wrap: wrap !important; justify-content: center !important; border-radius: 14px !important; }
-  }
-</style>
-    <div class="stratum-hero-v2">
-      <nav class="stratum-hero-slimbar" aria-label="Hızlı Bağlantılar">
-        <a href="/tr/product/ai-assistant/" class="stratum-slim-btn primary"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l2.1 6.1L20.2 10l-6.1 2.1L12 18.2l-2.1-6.1L3.8 10l6.1-1.9L12 2zm6.5 13l1.1 3.1 3.1 1.1-3.1 1.1-1.1 3.1-1.1-3.1-3.1-1.1 3.1-1.1 1.1-3.1zM5.5 15l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9.9-2.4z"/></svg><span>AI Asistanını İncele →</span></a>
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-slim-btn"><span class="stratum-slim-dot"></span><span>Canlı Demo'yu Dene</span></a>
-        <a href="/tr/product/architecture/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 12 12 17 22 12"/><polyline points="2 17 12 22 22 17"/></svg><span>Mimariyi İncele</span></a>
-        <a href="/tr/product/security/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span>Güvenliği İncele</span></a>
-        <a href="/tr/compare/" class="stratum-slim-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M8 21H3v-5M21 3l-7 7M3 21l7-7"/></svg><span>Karşılaştırma</span></a>
-      </nav>
-      <div class="stratum-hero-window" aria-hidden="true"></div>
-      <div class="stratum-hero-lower">
-        <h1>Yeni Nesil Güvenlik Duvarı İşletim Sistemi</h1>
-        <div class="stratum-hero-accent-line"></div>
+  <!-- 1. HERO & SEKİZ KORUMA KATMANI -->
+  <section class="sfw-stratum sfw-stratum--hero">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Stratum &middot; FreeBSD 15.1 &middot; ZFS</span>
+      <h1>Ağınızın üstünde sekiz koruma katmanı</h1>
+      <p class="sfw-lead">Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz bir güvenlik duvarıdır. Tehdit koruması, VPN ve trafik kayıtları tek panelde. Yıllık lisans yok.</p>
+
+      <div class="sfw-cta-row">
+        <a href="/tr/download/" class="sfw-btn-primary">İndir</a>
+        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-secondary">Canlı demoyu aç</a>
       </div>
-    </div>
-  </div>
-</section>
 
-<!-- STRATUM-HOME-COMPARE-END -->
-
-<!-- STRATUM-V0303-GALLERY-START -->
-<!-- STRATUM-AI-BAND-START -->
-<section class="stratum-ai-band" id="ai-assistant">
-<style>
-  section.stratum-ai-band {
-    padding: 3rem 0 3.75rem 0 !important;
-    background: #08101f !important;
-    border-top: 1px solid #1e293b !important;
-    border-bottom: 1px solid #1e293b !important;
-  }
-  section.stratum-ai-band .stratum-ai-inner {
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    padding: 0 2rem !important;
-  }
-  section.stratum-ai-band .stratum-ai-header {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    margin: 0 auto 2.25rem auto !important;
-    max-width: 860px !important;
-  }
-  section.stratum-ai-band .stratum-ai-eyebrow {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 0.45rem !important;
-    font-size: 0.73rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.09em !important;
-    text-transform: uppercase !important;
-    color: #fbbf24 !important;
-    background: rgba(245, 158, 11, 0.12) !important;
-    border: 1px solid rgba(245, 158, 11, 0.38) !important;
-    padding: 0.32rem 0.85rem !important;
-    border-radius: 999px !important;
-    margin: 0 0 0.8rem 0 !important;
-  }
-  section.stratum-ai-band h2.stratum-ai-title {
-    font-size: clamp(1.55rem, 2.35vw, 2.05rem) !important;
-    line-height: 1.22 !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.02em !important;
-    color: #f8fafc !important;
-    margin: 0 !important;
-    text-align: center !important;
-  }
-  section.stratum-ai-band .stratum-ai-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.24fr) !important;
-    gap: 2.75rem !important;
-    align-items: center !important;
-  }
-  section.stratum-ai-band p.stratum-ai-lead {
-    font-size: 0.9rem !important;
-    line-height: 1.62 !important;
-    color: #cbd5e1 !important;
-    margin: 0 0 1.05rem 0 !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points {
-    list-style: none !important;
-    padding: 0 !important;
-    margin: 0 0 1.25rem 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 0.55rem !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li {
-    font-size: 0.84rem !important;
-    line-height: 1.5 !important;
-    color: #cbd5e1 !important;
-    padding-left: 1.15rem !important;
-    position: relative !important;
-    margin: 0 !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li::before {
-    content: "✦" !important;
-    position: absolute !important;
-    left: 0 !important;
-    top: 0 !important;
-    color: #fbbf24 !important;
-    font-size: 0.78rem !important;
-  }
-  section.stratum-ai-band ul.stratum-ai-points li strong {
-    color: #f8fafc !important;
-    font-weight: 700 !important;
-  }
-  section.stratum-ai-band .stratum-ai-providers {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 0.42rem !important;
-    margin: 0 0 1.25rem 0 !important;
-  }
-  section.stratum-ai-band .stratum-ai-chip {
-    font-size: 0.73rem !important;
-    font-weight: 600 !important;
-    padding: 0.24rem 0.62rem !important;
-    border-radius: 6px !important;
-    background: #0f172a !important;
-    border: 1px solid #1e293b !important;
-    color: #94a3b8 !important;
-  }
-  section.stratum-ai-band .stratum-ai-chip.ollama {
-    border-color: rgba(245, 158, 11, 0.5) !important;
-    color: #fbbf24 !important;
-  }
-  section.stratum-ai-band .stratum-ai-actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 0.65rem !important;
-  }
-  section.stratum-ai-band .stratum-ai-btn1 {
-    display: inline-flex !important;
-    align-items: center !important;
-    padding: 0.6rem 1.18rem !important;
-    font-size: 0.83rem !important;
-    font-weight: 700 !important;
-    border-radius: 8px !important;
-    background: #f59e0b !important;
-    color: #0f172a !important;
-    text-decoration: none !important;
-  }
-  section.stratum-ai-band .stratum-ai-btn2 {
-    display: inline-flex !important;
-    align-items: center !important;
-    padding: 0.6rem 1.08rem !important;
-    font-size: 0.83rem !important;
-    font-weight: 600 !important;
-    border-radius: 8px !important;
-    background: #0f172a !important;
-    color: #f8fafc !important;
-    border: 1px solid #334155 !important;
-    text-decoration: none !important;
-  }
-  section.stratum-ai-band .stratum-ai-visual img {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    border-radius: 16px !important;
-    border: 1px solid #1e293b !important;
-    box-shadow: 0 24px 52px -12px rgba(0, 0, 0, 0.55) !important;
-  }
-  @media (max-width: 991px) {
-    section.stratum-ai-band .stratum-ai-grid { grid-template-columns: 1fr !important; }
-  }
-</style>
-  <div class="stratum-ai-inner">
-    <div class="stratum-ai-header">
-      <div class="stratum-ai-eyebrow"><svg viewBox="0 0 24 24" style="width:13px;height:13px;fill:#fbbf24;flex:0 0 13px;"><path d="M12 2l2.1 6.1L20.2 10l-6.1 2.1L12 18.2l-2.1-6.1L3.8 10l6.1-1.9L12 2zm6.5 13l1.1 3.1 3.1 1.1-3.1 1.1-1.1 3.1-1.1-3.1-3.1-1.1 3.1-1.1 1.1-3.1zM5.5 15l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9.9-2.4z"/></svg><span>YENİ • YERLEŞİK SALT OKUNUR YAPAY ZEKA ASİSTANI</span></div>
-      <h2 class="stratum-ai-title">Güvenlik duvarınıza doğal dilde sorun — sıfır değişiklik riskiyle</h2>
-    </div>
-    <div class="stratum-ai-grid">
-      <div>
-        <p class="stratum-ai-lead">Son bir saatte nelerin engellendiğini, WAN2 hattının sağlığını veya iç ağda şüpheli bir cihaz olup olmadığını kendi cümlelerinizle sorun. 15 salt okunur MCP aracıyla çalışan asistan canlı durumu analiz eder, hiçbir ayarı değiştiremez.</p>
-        <ul class="stratum-ai-points">
-          <li><strong>Otomatik Genel IP Maskeleme (<code>PUB-1</code>):</strong> Gerçek genel IP adreslerini buluta göndermeden önce maskeler, yanıtta yerel olarak geri yazar.</li>
-          <li><strong>Gizli Anahtarlara Sıfır Erişim:</strong> Parolalar, <code>0600</code> anahtarlar ve VPN profilleri okunamaz; sohbet yalnızca 1 saat RAM'de tutulur, diske yazılmaz.</li>
-          <li><strong>Şeffaf Araç Etiketleri:</strong> Çalıştırdığı MCP araçlarını yanıtın altında gösterir ve değişiklik gerektiğinde ilgili panel ekranına yönlendirir.</li>
-        </ul>
-        <div class="stratum-ai-providers">
-          <span class="stratum-ai-chip">Claude</span>
-          <span class="stratum-ai-chip">OpenAI</span>
-          <span class="stratum-ai-chip">DeepSeek</span>
-          <span class="stratum-ai-chip">Gemini</span>
-          <span class="stratum-ai-chip ollama">Yerel Ollama (Veri Ağdan Çıkmaz)</span>
-        </div>
-        <div class="stratum-ai-actions">
-          <a href="/tr/product/ai-assistant/" class="stratum-ai-btn1">Yapay Zeka Mimarisini İncele →</a>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-ai-btn2">Canlı Demoyu Aç</a>
+      <div class="sfw-threat-picker">
+        <span class="sfw-picker-label">Bir tehdit bırakın:</span>
+        <div class="sfw-threat-chips" role="tablist" aria-label="Bir tehdit bırakın">
+          <button type="button" class="sfw-threat-chip is-active" data-stop="6" data-label="PDF kılığında .exe" data-packet="fatura_aralik.pdf · ilk baytlar: 4D 5A (MZ yürütülebilir)">PDF kılığında <code>.exe</code></button>
+          <button type="button" class="sfw-threat-chip" data-stop="1" data-label="Bilinen saldırgan IP adresi" data-packet="185.220.101.42 -> WAN :443 · pf tablosunda eşleşti">Saldırgan IP</button>
+          <button type="button" class="sfw-threat-chip" data-stop="2" data-label="Zararlı komuta alan adı" data-packet="DNS A? dga-91f0c2.top · HaGeZi tehdit listesi">Zararlı alan adı</button>
+          <button type="button" class="sfw-threat-chip" data-stop="3" data-label="IP adresi değişmiş yasaklı site" data-packet="TLS SNI · anahtar kelime eşleşmesi">IP değiştiren site</button>
+          <button type="button" class="sfw-threat-chip" data-stop="4" data-label="İzinsiz uzak masaüstü / tünel uygulaması" data-packet="SNI uygulama imzası · trafik çözülmeden tanındı">İzinsiz uygulama</button>
+          <button type="button" class="sfw-threat-chip" data-stop="5" data-label="Ağ istismar paketi (exploit)" data-packet="Suricata 8 IPS · satır içi kural eşleşmesi">İstismar paketi</button>
+          <button type="button" class="sfw-threat-chip" data-stop="7" data-label="Arşiv içinde bilinen zararlı yazılım" data-packet="teklif.zip -> ClamAV akış taraması">Virüslü arşiv</button>
+          <button type="button" class="sfw-threat-chip" data-stop="8" data-label="İmzası henüz olmayan şüpheli dosya" data-packet="patch_loader.bin · çalıştırmadan statik analiz">Sıfırıncı gün dosyası</button>
+          <button type="button" class="sfw-threat-chip" data-stop="9" data-label="İzin verdiğiniz normal HTTPS trafiği" data-packet="LAN -> 443 · kural izniyle geçti">Normal HTTPS trafiği</button>
         </div>
       </div>
-      <div class="stratum-ai-visual">
-        <img src="/images/ai-assistant-ui.jpg" alt="Stratum Firewall Yerlesik Salt Okunur Yapay Zeka Asistani" loading="eager" width="1376" height="768">
+
+      <div class="sfw-layers-board">
+        <div class="sfw-verdict-bar">
+          <span id="sfw-verdict-text"><strong>PDF kılığında .exe</strong> &rarr; <strong>6. katmanda (Download Control)</strong> ağa ulaşmadan düşürüldü.</span>
+          <span class="sfw-verdict-packet" id="sfw-verdict-packet">fatura_aralik.pdf · ilk baytlar: 4D 5A (MZ yürütülebilir)</span>
+        </div>
+        <ol class="sfw-layer-list">
+          <li class="sfw-layer-row" data-layer="1">
+            <span class="sfw-layer-num">01</span>
+            <strong class="sfw-layer-name">Blocklists</strong>
+            <span class="sfw-layer-desc">Kötü niyetli IP adresleri paket düzeyinde, çekirdekte düşer.</span>
+            <span class="sfw-layer-status">Geçti</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="2">
+            <span class="sfw-layer-num">02</span>
+            <strong class="sfw-layer-name">DNS Security</strong>
+            <span class="sfw-layer-desc">850.000’e kadar tehdit alan adı. Virüs bulaşmış cihazı da işaretler.</span>
+            <span class="sfw-layer-status">Geçti</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="3">
+            <span class="sfw-layer-num">03</span>
+            <strong class="sfw-layer-name">Web Filter</strong>
+            <span class="sfw-layer-desc">Numarası değişmiş. Anahtar kelime onu ilk sorguda yakaladı.</span>
+            <span class="sfw-layer-status">Geçti</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="4">
+            <span class="sfw-layer-num">04</span>
+            <strong class="sfw-layer-name">Application Control</strong>
+            <span class="sfw-layer-desc">430’dan fazla uygulamayı trafiği çözmeden, sunucu adından tanır.</span>
+            <span class="sfw-layer-status">Geçti</span>
+          </li>
+          <li class="sfw-layer-row" data-layer="5">
+            <span class="sfw-layer-num">05</span>
+            <strong class="sfw-layer-name">Intrusion Detection</strong>
+            <span class="sfw-layer-desc">Suricata 8; her arayüzde ayrı ayrı izler veya engeller.</span>
+            <span class="sfw-layer-status">Geçti</span>
+          </li>
+          <li class="sfw-layer-row is-caught" data-layer="6">
+            <span class="sfw-layer-num">06</span>
+            <strong class="sfw-layer-name">Download Control</strong>
+            <span class="sfw-layer-desc">Dosyanın adına değil, ilk baytlarına bakar.</span>
+            <span class="sfw-layer-status">Katman 6 durdurdu</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="7">
+            <span class="sfw-layer-num">07</span>
+            <strong class="sfw-layer-name">Anti Virus</strong>
+            <span class="sfw-layer-desc">ClamAV, inen dosyayı cihaza ulaşmadan tarar. İmzalar günde 12 kez yenilenir.</span>
+            <span class="sfw-layer-status">Korundu</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="8">
+            <span class="sfw-layer-num">08</span>
+            <strong class="sfw-layer-name">Zero-Day Protection</strong>
+            <span class="sfw-layer-desc">İmzası henüz olmayan dosyayı çalıştırmadan inceler.</span>
+            <span class="sfw-layer-status">Korundu</span>
+          </li>
+          <li class="sfw-layer-row is-shielded" data-layer="9">
+            <span class="sfw-layer-num">09</span>
+            <strong class="sfw-layer-name">Ağınız</strong>
+            <span class="sfw-layer-desc">Her arayüz kapalı başlar; siz izin verene kadar ağlar arasında trafik geçmez.</span>
+            <span class="sfw-layer-status">Korundu</span>
+          </li>
+        </ol>
       </div>
     </div>
-  </div>
-</section>
-<!-- STRATUM-AI-BAND-END -->
+  </section>
 
-<section class="section section-canvas" id="gallery">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Canlı Arayüz Önizlemesi</span>
-      <h2>FastAPI Kontrol Düzlemini Yakından İnceleyin</h2>
-      <p>Eski PHP/XML karmaşasından arındırılmış hızlı ve sade Python 3.12 &amp; FastAPI yönetim paneli. Tam boy görmek için ekranlara tıklayın veya gerçek FreeBSD 15.1 sanal makinesini tarayıcınızda deneyin.</p>
-    </div>
+  <!-- 2. TRAFFIC LOG -->
+  <section class="sfw-stratum">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Log &amp; Monitor &middot; Traffic Log</span>
+      <h2>Ağınızdan geçen her bağlantıyı görürsünüz</h2>
+      <p class="sfw-lead">Traffic Log açıldığı andan itibaren izin verilen ve engellenen bağlantıları kaydeder: kim, nereye, hangi uygulamayla, ne kadar veri.</p>
 
-    <div class="stratum-v0303-gallery-wrap">
-      <div class="stratum-gallery-featured" onclick="openLightbox('/images/gallery/stratum-v0303-showcase.webp')">
-        <div class="stratum-gallery-featured-media">
-          <img src="/images/gallery/stratum-v0303-showcase.jpg?v=evergreen" alt="Stratum Firewall Donanım ve FastAPI Yönetim Paneli Görünümü" loading="lazy">
-        </div>
-        <div class="stratum-gallery-featured-bar">
-          <div class="stratum-gallery-featured-meta">
-            <strong>Stratum Firewall &middot; FreeBSD 15.1 &amp; Çekirdek pf Güvenlik Duvarı İS</strong>
-            <span>Bildirimsel JSON motoru, atomik ZFS Önyükleme Ortamları, 120 saniyelik Safe-Apply geri alma koruması ve sıfır yıllık abonelik.</span>
+      <div class="sfw-tlog-panel">
+        <div class="sfw-tlog-toolbar">
+          <div class="sfw-tab-group" role="tablist">
+            <button type="button" class="sfw-tab-btn is-active" data-map-mode="blocked">Engellenen saldırılar</button>
+            <button type="button" class="sfw-tab-btn" data-map-mode="outbound">Ağınızdan çıkan trafik</button>
           </div>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-gallery-demo-cta" onclick="event.stopPropagation()">Canlı FreeBSD 15.1 Demoyu Aç &rarr;</a>
+          <span class="sfw-sample-note">Harita ve akış şeması örnek verilerle çizildi.</span>
         </div>
-      </div>
 
-      <div class="stratum-gallery-grid-v0303">
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-dashboard-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-dashboard-v0303.webp" alt="Stratum FW Canlı Kontrol Paneli ve Çoklu WAN İzleme" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>12 Sütunlu Canlı Kontrol Paneli</strong>
-              <span class="stratum-panel-shot-tag">Çoklu WAN</span>
+        <div class="sfw-tlog-visuals">
+          <div class="sfw-map-box">
+            <div class="sfw-vis-caption">
+              <span>CANLI HARİTA ÖRNEĞİ</span>
+              <span>pflow &middot; GeoIP</span>
             </div>
-            <p>Anlık hat trafiği, Statik/PPPoE/DHCP WAN yedekleme ölçümleri, ZFS havuz sağlığı ve son 24 saatlik engelleme sayaçları.</p>
+            <svg class="sfw-svg-fluid" viewBox="0 0 540 230" role="img" aria-label="Traffic Log World Map">
+              <rect width="540" height="230" rx="6" fill="#0E0A1B"/>
+              <!-- Subtle graticule -->
+              <g stroke="rgba(250,247,242,0.06)" stroke-width="1">
+                <line x1="0" y1="58" x2="540" y2="58"/>
+                <line x1="0" y1="115" x2="540" y2="115"/>
+                <line x1="0" y1="172" x2="540" y2="172"/>
+                <line x1="135" y1="0" x2="135" y2="230"/>
+                <line x1="270" y1="0" x2="270" y2="230"/>
+                <line x1="405" y1="0" x2="405" y2="230"/>
+              </g>
+              <!-- Simplified continental silhouettes -->
+              <g fill="rgba(250,247,242,0.11)" stroke="rgba(250,247,242,0.18)" stroke-width="0.7">
+                <path d="M52,48 L138,42 L162,76 L132,114 L96,120 L62,92 Z"/>
+                <path d="M132,132 L172,138 L184,186 L154,214 L136,178 Z"/>
+                <path d="M236,46 L312,40 L330,72 L302,96 L252,94 L232,70 Z"/>
+                <path d="M248,104 L308,104 L322,154 L292,198 L258,172 Z"/>
+                <path d="M332,48 L456,44 L478,96 L432,126 L356,114 L334,82 Z"/>
+                <path d="M418,154 L476,152 L486,192 L434,198 Z"/>
+              </g>
+              <!-- Blocked attacks mode -->
+              <g id="sfw-map-blocked">
+                <path d="M98,74 Q198,22 298,86" fill="none" stroke="#FB7185" stroke-width="1.7" stroke-dasharray="4 3"/>
+                <path d="M424,78 Q362,30 298,86" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-dasharray="4 3"/>
+                <path d="M372,58 Q336,42 298,86" fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+                <path d="M162,162 Q226,118 298,86" fill="none" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="98" cy="74" r="3.5" fill="#FB7185"/>
+                <circle cx="424" cy="78" r="4" fill="#FB7185"/>
+                <circle cx="372" cy="58" r="3.5" fill="#F59E0B"/>
+                <circle cx="162" cy="162" r="3.5" fill="#FB7185"/>
+              </g>
+              <!-- Outbound allowed traffic mode -->
+              <g id="sfw-map-outbound" style="display:none;">
+                <path d="M298,86 Q276,58 258,66" fill="none" stroke="#34D399" stroke-width="2"/>
+                <path d="M298,86 Q210,36 122,72" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+                <path d="M298,86 Q370,56 442,88" fill="none" stroke="#34D399" stroke-width="1.6"/>
+                <circle cx="258" cy="66" r="3.5" fill="#34D399"/>
+                <circle cx="122" cy="72" r="3.5" fill="#38BDF8"/>
+                <circle cx="442" cy="88" r="3.5" fill="#34D399"/>
+              </g>
+              <!-- Firewall appliance node -->
+              <circle cx="298" cy="86" r="9" fill="rgba(245,158,11,0.25)"/>
+              <circle cx="298" cy="86" r="4.5" fill="#FBBF24"/>
+              <text x="311" y="90" fill="#FAF7F2" font-family="JetBrains Mono, monospace" font-size="10.5">Güvenlik duvarınız</text>
+            </svg>
           </div>
-        </div>
 
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-opnsense-import-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-opnsense-import-v0303.webp" alt="OPNsense config.xml, OpenVPN PKI ve Unbound DNSBL Geçiş Sihirbazı" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>Tek Tıkla OPNsense &amp; DNSBL Geçişi</strong>
-              <span class="stratum-panel-shot-tag">FreeBSD 15.1</span>
+          <div class="sfw-sankey-box">
+            <div class="sfw-vis-caption">
+              <span>INTERFACE FLOWS</span>
+              <span>LAN &middot; VLAN 20 &middot; VLAN 30</span>
             </div>
-            <p>Ağ portlarını eşleştirir; VLAN, kural, tam aralıklı DHCP, Unbound DNSBL kara listeleri ve OpenVPN sertifika/parolalarını taşır.</p>
+            <svg class="sfw-svg-fluid" viewBox="0 0 380 230" role="img" aria-label="Interface flows diagram">
+              <rect width="380" height="230" rx="6" fill="#0E0A1B"/>
+              <!-- Left source nodes -->
+              <rect x="16" y="26" width="10" height="54" rx="2" fill="#FBBF24"/>
+              <text x="34" y="49" fill="#FAF7F2" font-size="11.5" font-weight="600">Ofis (LAN)</text>
+              <text x="34" y="65" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">18.4 GB</text>
+
+              <rect x="16" y="98" width="10" height="44" rx="2" fill="#A78BFA"/>
+              <text x="34" y="117" fill="#FAF7F2" font-size="11.5" font-weight="600">Misafir Wi-Fi</text>
+              <text x="34" y="133" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">6.1 GB</text>
+
+              <rect x="16" y="160" width="10" height="44" rx="2" fill="#FB7185"/>
+              <text x="34" y="179" fill="#FAF7F2" font-size="11.5" font-weight="600">Kameralar</text>
+              <text x="34" y="195" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">0 B WAN</text>
+
+              <!-- Flow ribbons -->
+              <path d="M122,46 C195,46 195,44 258,44" fill="none" stroke="rgba(251,191,36,0.42)" stroke-width="22"/>
+              <path d="M122,66 C195,66 195,115 258,115" fill="none" stroke="rgba(52,211,153,0.34)" stroke-width="10"/>
+              <path d="M122,114 C195,114 195,62 258,62" fill="none" stroke="rgba(167,139,250,0.36)" stroke-width="14"/>
+              <path d="M122,128 C195,128 195,174 258,174" fill="none" stroke="rgba(251,113,133,0.38)" stroke-width="9"/>
+              <path d="M122,182 C195,182 195,188 258,188" fill="none" stroke="rgba(251,113,133,0.52)" stroke-width="14"/>
+
+              <!-- Right destination nodes -->
+              <rect x="258" y="28" width="10" height="52" rx="2" fill="#34D399"/>
+              <text x="276" y="51" fill="#FAF7F2" font-size="11.5" font-weight="600">HTTPS / İş</text>
+              <text x="276" y="67" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">:443 TLS</text>
+
+              <rect x="258" y="98" width="10" height="36" rx="2" fill="#38BDF8"/>
+              <text x="276" y="115" fill="#FAF7F2" font-size="11.5" font-weight="600">DNS / NTP</text>
+              <text x="276" y="129" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">DNSSEC</text>
+
+              <rect x="258" y="156" width="10" height="48" rx="2" fill="#FB7185"/>
+              <text x="276" y="177" fill="#FB7185" font-size="11.5" font-weight="600">Engellenen</text>
+              <text x="276" y="193" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">Drop / Rule</text>
+            </svg>
           </div>
         </div>
 
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-threat-forcedns-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-threat-forcedns-v0303.webp" alt="Çift Motorlu Suricata 8 IPS, Zorunlu DNS ve 55 Kategorili Web Filtresi" loading="lazy">
+        <div class="sfw-tlog-cols">
+          <div class="sfw-tlog-col">
+            <h3>Her ağın trafiği nereye gidiyor</h3>
+            <p>Interface flows, ofisin, misafirin ve kameraların trafiğini ayrı ayrı izler; engelleneni de gösterir.</p>
           </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>Suricata 8 IPS, Zorunlu DNS &amp; Web Filtresi</strong>
-              <span class="stratum-panel-shot-tag">Kayıtsız DNS</span>
+          <div class="sfw-tlog-col">
+            <h3>Şu anda açık bağlantılar</h3>
+            <p>Open now görünümü süren indirmeleri canlı listeler; engellenen her satırda kararı veren kural yazar.</p>
+          </div>
+          <div class="sfw-tlog-col">
+            <h3>Kayıtlar sizde kalır</h3>
+            <p>Ayrıntılar varsayılan olarak 30 gün cihazın diskinde durur. Yalnızca yöneticiler açabilir ve her bakış denetim günlüğüne yazılır.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 120 SANİYELİK GERİ ALMA -->
+  <section class="sfw-stratum">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div class="sfw-prose-stack">
+          <span class="sfw-depth-tag">Smart Apply &middot; OpenZFS</span>
+          <h2>Kendinizi dışarıda bırakamazsınız</h2>
+          <p>Erişimi kesebilecek bir değişiklik uyguladığınızda 120 saniye sayılır. Onaylamazsanız güvenlik duvarı önceki ayarına kendiliğinden döner.</p>
+          <p>Sıradan bir kural değişikliğinde bekleme yoktur; hemen uygulanır. Güncellemeler de ayrı bir ZFS önyükleme ortamına kurulur, eski sürüm bir yeniden başlatma uzağınızda kalır.</p>
+        </div>
+
+        <div class="sfw-rollback-card">
+          <div class="sfw-rb-field" id="sfw-rb-field">
+            <span class="sfw-rb-label">LAN address</span>
+            <span><span class="sfw-rb-old">192.168.1.1/24</span> <span class="sfw-rb-new">10.20.0.1/24</span></span>
+          </div>
+          <div class="sfw-rb-timer-row">
+            <span class="sfw-rb-seconds" id="sfw-rb-sec">120 saniye</span>
+            <span class="sfw-rb-state" id="sfw-rb-state">Uygulayın, sonra hiçbir şey yapmadan bekleyin.</span>
+          </div>
+          <div class="sfw-rb-bar-track">
+            <div class="sfw-rb-bar-fill" id="sfw-rb-bar"></div>
+          </div>
+          <div class="sfw-rb-actions">
+            <button type="button" class="sfw-rb-btn sfw-rb-btn--apply" id="sfw-rb-apply">Apply (Uygula)</button>
+            <button type="button" class="sfw-rb-btn sfw-rb-btn--keep" id="sfw-rb-keep" disabled>Keep (Onayla)</button>
+          </div>
+          <p class="sfw-rb-hint">Bu gösterim on kat hızlı sayar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. YAPAY ZEKA ASİSTANI -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div>
+          <span class="sfw-depth-tag">Salt Okunur Tanılama &middot; IP Maskeleme</span>
+          <h2>Güvenlik duvarınıza soru sorun</h2>
+          <p class="sfw-lead">Yerleşik asistan canlı durumu okur ve düz dille yanıtlar. Hiçbir ayarı değiştiremez.</p>
+          <ul class="sfw-bullet-list">
+            <li>Genel IP adresleriniz buluta gitmeden önce takma adla değiştirilir.</li>
+            <li>Parola, anahtar ve VPN ayarlarını hiç görmez.</li>
+            <li>Claude, OpenAI, Gemini, DeepSeek ya da kendi ağınızdaki Ollama ile çalışır.</li>
+          </ul>
+          <a href="/tr/product/ai-assistant/" class="sfw-text-link">Asistanı tanıyın &rarr;</a>
+        </div>
+
+        <div class="sfw-ai-card">
+          <div class="sfw-ai-head">
+            <div class="sfw-tab-group" role="tablist">
+              <button type="button" class="sfw-tab-btn is-active" data-ai-view="user">Sizin gördüğünüz</button>
+              <button type="button" class="sfw-tab-btn" data-ai-view="model">Modelin gördüğü</button>
             </div>
-            <p>Eşzamanlı netmap IPS + pcap IDS, DoT 853 engelli ve AD istisnalı Zorunlu DNS ile 55 kategorili Unbound RPZ filtreleme.</p>
           </div>
-        </div>
-
-        <div class="stratum-panel-shot" onclick="openLightbox('/images/gallery/panel-totp-wireguard-v0303.webp')">
-          <div class="stratum-panel-shot-img">
-            <img src="/images/gallery/panel-totp-wireguard-v0303.webp" alt="Tarayıcıda Yerel QR TOTP 2FA, 120 sn Safe-Apply ve Çekirdek WireGuard VPN" loading="lazy">
-          </div>
-          <div class="stratum-panel-shot-cap">
-            <div class="stratum-panel-shot-head">
-              <strong>Yerel QR TOTP 2FA &amp; Çekirdek WireGuard</strong>
-              <span class="stratum-panel-shot-tag">FreeBSD 15.1</span>
+          <div class="sfw-ai-body">
+            <div class="sfw-chat-q">Son bir saatte ne engellendi? WAN2 sağlıklı mı?</div>
+            <div class="sfw-chat-a">
+              <p>Son bir saatte 312 paket engellendi. En ısrarcı adres <span class="sfw-ip-token" id="sfw-ai-ip1">198.51.100.24</span>; kapalı olan 22 ve 3389 portlarını denedi.</p>
+              <p>WAN2 çalışıyor: <span class="sfw-ip-token" id="sfw-ai-ip2">203.0.113.10</span>, gecikme 16 ms, kayıp yok.</p>
             </div>
-            <p>Tarayıcıda yerel çizilen QR kodlu iki aşamalı giriş, 10 kurtarma kodu, 120 sn Safe-Apply güvencesi ve yerleşik if_wg VPN.</p>
+          </div>
+          <div class="sfw-ai-foot">
+            <span id="sfw-ai-note">Örnek konuşma</span>
+            <span>Read-Only &middot; MCP</span>
           </div>
         </div>
       </div>
     </div>
-  </div>
-<!-- STRATUM-HOME-LIGHTBOX-START -->
-<style>
-#gallery img:not(#stratum-lb-img){cursor:zoom-in !important;transition:transform 0.22s ease,filter 0.22s ease;}
-#gallery img:not(#stratum-lb-img):hover{filter:brightness(1.06);}
-.stratum-zoom-hint{display:inline-flex;align-items:center;gap:0.45rem;margin-top:0.65rem;padding:0.32rem 0.9rem;border-radius:999px;background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);color:#38bdf8 !important;font-size:0.78rem;font-weight:600;}
-.stratum-lb-backdrop{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:1.25rem;background:rgba(3,7,18,0.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
-.stratum-lb-backdrop.is-open{display:flex;}
-.stratum-lb-dialog{position:relative;max-width:min(95vw,1360px);width:100%;display:flex;flex-direction:column;align-items:center;gap:0.85rem;}
-.stratum-lb-img{max-width:100%;max-height:80vh;width:auto;height:auto;border-radius:14px;border:1px solid rgba(148,163,184,0.28);box-shadow:0 28px 80px rgba(0,0,0,0.75);object-fit:contain;background:#070d19;}
-.stratum-lb-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.85rem;width:100%;max-width:1120px;padding:0.65rem 1rem;border-radius:12px;background:rgba(15,23,42,0.9);border:1px solid rgba(148,163,184,0.22);color:#e2e8f0 !important;font-size:0.9rem;}
-.stratum-lb-actions{display:flex;align-items:center;gap:0.5rem;}
-.stratum-lb-btn{cursor:pointer;padding:0.42rem 0.82rem;border-radius:8px;border:1px solid rgba(148,163,184,0.28);background:rgba(30,41,59,0.88);color:#f8fafc !important;font-size:0.84rem;font-weight:600;text-decoration:none !important;}
-.stratum-lb-btn:hover{background:rgba(51,65,85,0.96);}
-.stratum-lb-demo{background:rgba(245,158,11,0.18);border-color:rgba(245,158,11,0.48);color:#fbbf24 !important;}
-</style>
-<div class="stratum-lb-backdrop" id="stratum-lb" role="dialog" aria-modal="true" aria-label="Interface Preview">
-  <div class="stratum-lb-dialog">
-    <img class="stratum-lb-img" id="stratum-lb-img" src="" alt="">
-    <div class="stratum-lb-bar">
-      <span id="stratum-lb-cap"></span>
-      <div class="stratum-lb-actions">
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-prev">←</button>
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-next">→</button>
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-lb-btn stratum-lb-demo">Canlı Demoda Dene →</a>
-        <button type="button" class="stratum-lb-btn" id="stratum-lb-close">✕ Kapat</button>
-      </div>
-    </div>
-  </div>
-</div>
-<script>
-(function(){
-  var gal=document.getElementById('gallery');
-  var lb=document.getElementById('stratum-lb');
-  if(!gal||!lb)return;
-  var imgs=Array.prototype.slice.call(gal.querySelectorAll('img:not(#stratum-lb-img)'));
-  if(!imgs.length)return;
-  var sub=gal.querySelector('p');
-  if(sub&&!gal.querySelector('.stratum-zoom-hint')){
-    var hint=document.createElement('div');
-    hint.innerHTML='<span class="stratum-zoom-hint">🔍 Tam ekran incelemek için herhangi bir görsele tıklayın</span>';
-    sub.parentNode.insertBefore(hint,sub.nextSibling);
-  }
-  var lbImg=document.getElementById('stratum-lb-img');
-  var lbCap=document.getElementById('stratum-lb-cap');
-  var idx=0;
-  function show(i){
-    idx=(i+imgs.length)%imgs.length;
-    var el=imgs[idx];
-    lbImg.src=el.currentSrc||el.src;
-    lbImg.alt=el.alt||'';
-    lbCap.textContent=(idx+1)+' / '+imgs.length+(el.alt?' — '+el.alt:'');
-    lb.classList.add('is-open');
-    document.body.style.overflow='hidden';
-  }
-  function hide(){
-    lb.classList.remove('is-open');
-    document.body.style.overflow='';
-  }
-  imgs.forEach(function(im,i){
-    im.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();show(i);});
-  });
-  document.getElementById('stratum-lb-prev').addEventListener('click',function(){show(idx-1);});
-  document.getElementById('stratum-lb-next').addEventListener('click',function(){show(idx+1);});
-  document.getElementById('stratum-lb-close').addEventListener('click',hide);
-  lb.addEventListener('click',function(e){if(e.target===lb)hide();});
-  document.addEventListener('keydown',function(e){
-    if(!lb.classList.contains('is-open'))return;
-    if(e.key==='Escape')hide();
-    if(e.key==='ArrowLeft')show(idx-1);
-    if(e.key==='ArrowRight')show(idx+1);
-  });
-})();
-</script>
-<!-- STRATUM-HOME-LIGHTBOX-END -->
-</section>
+  </section>
 
-<!-- STRATUM-HOME-COMPARE-START -->
-<section class="home-compare-sec">
-  <div class="wrap">
-    <div class="home-compare-box">
-      <div class="home-compare-left">
-        <div class="home-compare-badge" aria-hidden="true">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
-        </div>
-        <div class="home-compare-copy">
-          <span class="eyebrow-tag">2026 Mimari Karşılaştırması</span>
-          <h3>Stratum FW vs. OPNsense vs. pfSense CE vs. IPFire</h3>
-          <p>FreeBSD 15.1 ve Python/FastAPI kontrol katmanının; klasik PHP/XML ve Linux güvenlik duvarı dağıtımlarıyla 15 teknik kriterde nasıl ayrıştığını yan yana inceleyin.</p>
-          <div class="home-compare-pills">
-            <span>Sıfır PHP / XML</span>
-            <span>Ücretsiz ZFS Geri Alma</span>
-            <span>120 sn Safe-Apply Koruması</span>
-            <span>Tek Tık OPNsense Geçişi</span>
+  <!-- 5. ARALIK AYINDA NELER DEĞİŞTİ -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Sürüm Akışı &middot; Aralık 2026</span>
+      <h2>Aralık ayında neler değişti</h2>
+      <p class="sfw-lead">Son sürümlerin çoğu, sahada cihazı kullanan müşterilerin ve bayilerin isteklerinden çıktı.</p>
+
+      <ol class="sfw-releases-grid">
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.49.0</span>
+            <span class="sfw-release-date">17 Aralık 2026</span>
           </div>
+          <h3>Trusted Devices</h3>
+          <p>IPTV kutusu veya akıllı TV gibi seçtiğiniz cihazlar IP ya da MAC adresiyle filtrelerin dışında tutulur.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.48</span>
+            <span class="sfw-release-date">17 Aralık 2026</span>
+          </div>
+          <h3>Control Center</h3>
+          <p>Açılış ekranı yeniden tasarlandı. Antivirüs ve sıfırıncı gün olayları önde, güncelleme denetimi en üstte.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.47.0</span>
+            <span class="sfw-release-date">15 Aralık 2026</span>
+          </div>
+          <h3>Zero-Day Protection</h3>
+          <p>Bilinen imzası olmayan dosyalar güvenlik duvarının üzerinde statik analizden geçer.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.46.0</span>
+            <span class="sfw-release-date">15 Aralık 2026</span>
+          </div>
+          <h3>DNS Security, Anti Virus</h3>
+          <p>Koruma motorları tek Security menüsünde toplandı. Keep onayı artık yalnızca erişimi kesebilecek değişikliklerde sorulur.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.45.0</span>
+            <span class="sfw-release-date">15 Aralık 2026</span>
+          </div>
+          <h3>Traffic Log, Network Users</h3>
+          <p>Dünya haritalı trafik günlüğü, adres nesneleri, hazır servis grupları ve kişiye göre web filtresi.</p>
+        </li>
+        <li class="sfw-release-card">
+          <div class="sfw-release-meta">
+            <span class="sfw-release-ver">0.44.0</span>
+            <span class="sfw-release-date">14 Aralık 2026</span>
+          </div>
+          <h3>Stratum Central</h3>
+          <p>Güvenlik duvarları merkezi yönetim konsoluna bağlanır ve tek yerden izlenir.</p>
+        </li>
+      </ol>
+
+      <a href="/tr/download/#changelog" class="sfw-text-link">Bütün sürüm notları &rarr;</a>
+    </div>
+  </section>
+
+  <!-- 6. KUTUDAN ÇIKAN HER ŞEY -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Tam Kapsam &middot; Ek Lisans Yok</span>
+      <h2>Kutudan çıkan her şey</h2>
+
+      <div class="sfw-box-grid">
+        <div class="sfw-box-col">
+          <h3>Ağ</h3>
+          <ul>
+            <li>Birden fazla internet hattı ve otomatik yedekleme</li>
+            <li>VLAN, sanal IP ve statik rotalar</li>
+            <li>DHCP ve DNSSEC doğrulamalı DNS</li>
+            <li>Ağ veya cihaz başına hız sınırı</li>
+            <li>WAN’da IPv6; PPPoE dahil</li>
+            <li>Zaman planlı kurallar, 1:1 NAT</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>VPN</h3>
+          <ul>
+            <li>OpenVPN</li>
+            <li>WireGuard</li>
+            <li>Şubeler arası WireGuard</li>
+            <li>IPsec: FortiGate, MikroTik, Cisco, pfSense, OPNsense</li>
+            <li>Kullanıcıya sadece seçtiğiniz ağlar açılır</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>Kullanıcı ve misafir</h3>
+          <ul>
+            <li>Kişi ve grup bazında web filtresi</li>
+            <li>Misafir Wi-Fi giriş sayfası, RADIUS</li>
+            <li>5651 bağlantı kaydı gönderimi</li>
+            <li>Hangi cihaz hangi siteye girdi</li>
+            <li>Active Directory oturumları (önizleme)</li>
+          </ul>
+        </div>
+        <div class="sfw-box-col">
+          <h3>Yönetim</h3>
+          <ul>
+            <li>Yönetici, operatör ve salt okunur roller</li>
+            <li>İki aşamalı giriş</li>
+            <li>SFTP veya SMB’ye şifreli otomatik yedek</li>
+            <li>İmzalı güncelleme, ZFS ile önceki sürüme dönüş</li>
+            <li>Claude, ChatGPT ve Gemini için MCP sunucusu</li>
+            <li>SNMP</li>
+          </ul>
         </div>
       </div>
-      <div>
-        <a href="/tr/compare/" class="btn btn-primary">Karşılaştırmayı İncele &rarr;</a>
-      </div>
+
+      <a href="/tr/manual/" class="sfw-text-link">Kullanım kılavuzunda ayrıntılarına bakın &rarr;</a>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="stats">
-  <div class="wrap">
-    <div class="stat"><b>FreeBSD</b><span>Çekirdek Düzeyinde Güvenlik</span></div>
-    <div class="stat"><b>pf</b><span>Durum Bilgili Paket Filtresi</span></div>
-    <div class="stat"><b>%100</b><span>API Odaklı Panel</span></div>
-    <div class="stat"><b>RBAC</b><span>Rol Tabanlı Erişim</span></div>
-  </div>
-</section>
+  <!-- 7. OPNSENSE'TEN TEK DOSYAYLA GEÇİN -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <div class="sfw-split-2">
+        <div>
+          <span class="sfw-depth-tag">Göç Sihirbazı &middot; config.xml</span>
+          <h2>OPNsense’ten tek dosyayla geçin</h2>
+          <ol class="sfw-opn-steps">
+            <li>OPNsense yedeğinizi (config.xml) panele yükleyin.</li>
+            <li>Eski portları yeni cihazın portlarıyla eşleştirin.</li>
+            <li>Raporu okuyun: ne taşındı, ne değişti, ne taşınamadı ve neden.</li>
+            <li>Beğendiyseniz uygulayın. O ana kadar hiçbir şey kaydedilmez.</li>
+          </ol>
+          <a href="/tr/compare/" class="sfw-text-link">OPNsense, pfSense ve diğerleriyle karşılaştırın &rarr;</a>
+        </div>
 
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Temel Yetenekler</span>
-      <h2>Mutlak kontrol için tasarlandı</h2>
-      <p data-moved-hero-lead="1">Stratum Firewall, kendini kanıtlamış <strong>pf paket filtresini</strong> şimşek hızındaki bir FastAPI yönetim paneliyle birleştirir. Tescilli bağımlılıklar yok, mutlak kontrol var. Modern altyapılar için güvenlik odaklı bir mimariyle inşa edildi.</p>
-    </div>
-    <div class="card-grid grid-3">
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10c2-3.3 5-5 8-5s6 1.7 8 5c-2 3.3-5 5-8 5s-6-1.7-8-5Z"/><circle cx="10" cy="10" r="2"/></svg></div>
-        <h3>pf Paket Filtresi</h3>
-        <p>FreeBSD çekirdek pf motorunda durum bilgili paket filtreleme ve NAT; ağ ve istemci bazlı bant genişliği sınırları pf ile birlikte çalışan dummynet üzerinden uygulanır.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="14" height="9" rx="1.5"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg></div>
-        <h3>Çoklu Üretici S2S ve Uzak VPN</h3>
-        <p>FortiGate, MikroTik RouterOS 7, pfSense/OPNsense, Cisco ve bulut ağ geçitlerine IPsec (IKEv2/IKEv1, strongSwan) ve FreeBSD çekirdek WireGuard tünelleri. Anahtarlar OpenSSL (openssl aracı ve Python cryptography) ile üretilir; Stratum kendi özel kriptografisini yazmaz.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M12 16h4v-4M4 16l5-5M16 4l-5 5"/></svg></div>
-        <h3>Bildirimsel Yapılandırma</h3>
-        <p>Tek bir <code>config.json</code> dosyası tüm sistemi yönetir. Python motorumuz, <code>pf.conf</code>, DHCP ve DNS dosyalarınızı mutlak bir hassasiyetle dinamik olarak oluşturur.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l-8 8 8 8 8-8-8-8z"/><path d="M8 12l4-4"/></svg></div>
-        <h3>FastAPI Arka Ucu</h3>
-        <p>Tamamen eşzamansız (asynchronous) bir Python arka ucu. Panel, hafif ve yüksek performanslı bir REST API ile kullanıcı arayüzü olarak hizmet vererek bellek kullanımını minimumda tutar.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"/><path d="M10 6v4l3 3"/></svg></div>
-        <h3>Rol Tabanlı Erişim</h3>
-        <p>Kurumsal düzeyde RBAC standart olarak gelir. Her API ve arayüzde Yöneticiler, Operatörler ve Salt Okunur kullanıcılar arasında ayrım yapın.</p>
-      </div>
-
-      <div class="card">
-        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 17.5S4 12.8 4 8a6 6 0 0 1 12 0c0 4.8-6 9.5-6 9.5Z"/></svg></div>
-        <h3>IP ve DNS Karalisteleri</h3>
-        <p>Ağınızı her iki katmanda koruyun. Kötü amaçlı IP'leri paket düzeyinde engellemek için genel tehdit akışlarını kullanın, aynı zamanda DNSBL aracılığıyla kötü amaçlı alan adlarını düşürün.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section class="section section-dark">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow">Neden Stratum?</span>
-      <h2>Mühendisler tarafından, mühendisler için</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-item">
-        <div class="num">01</div>
-        <h3>Güvenli Uygulama (Safe-Apply)</h3>
-        <p>Her değişiklik uygulanmadan önce ön kontrolden geçirilir (pf, nginx, DNS ve SSH yapılandırma testleri). 120 saniyelik süre içinde onaylamazsanız otomatik olarak geri alınır; böylece hatalı bir ayar sizi sistemden kilitleyemez.</p>
-      </div>
-      <div class="why-item">
-        <div class="num">02</div>
-        <h3>Sıfır Satıcı Bağımlılığı</h3>
-        <p>Mevcut OPNsense yapılandırmanızı (arayüzler, VLAN'lar, kurallar, NAT, takma adlar, DHCP, OpenVPN kullanıcıları, DNS engelleme listeleri) doğrudan içe aktarın. Bulut hesabı, abonelik ve dış telemetri olmadan kendi donanımınızda çalışır.</p>
-      </div>
-      <div class="why-item">
-        <div class="num">03</div>
-        <h3>Tasarımdan Şeffaf ve Denetlenebilir</h3>
-        <p>Tasarımdan şeffaf mimari: tüm ayarlar okunabilir dosyalarda (<code>config.json</code>, <code>pf.conf</code>, <code>swanctl.conf</code>, <code>wg*.conf</code>) tutulur; çekirdeğin çalıştırdığı kurallar birebir gözünüzün önündedir. Kaynak kodu GitHub'da yayınlanacaktır.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="stratum-lifecycle-band" id="deployment">
-<style>
-  section.stratum-lifecycle-band {
-    padding: 4.5rem 0 !important;
-    background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%) !important;
-    border-top: 1px solid #e2e8f0 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-inner {
-    max-width: 1240px !important;
-    margin: 0 auto !important;
-    padding: 0 2rem !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-grid {
-    display: grid !important;
-    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.22fr) !important;
-    gap: 3rem !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-copy {
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    max-width: 520px !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-eyebrow {
-    display: inline-flex !important;
-    align-items: center !important;
-    gap: 0.45rem !important;
-    font-size: 0.70rem !important;
-    font-weight: 700 !important;
-    letter-spacing: 0.09em !important;
-    text-transform: uppercase !important;
-    color: #d97706 !important;
-    margin: 0 0 0.55rem 0 !important;
-  }
-  section.stratum-lifecycle-band h2.stratum-lifecycle-title {
-    font-size: clamp(1.35rem, 1.85vw, 1.62rem) !important;
-    line-height: 1.25 !important;
-    font-weight: 800 !important;
-    letter-spacing: -0.02em !important;
-    color: #0f172a !important;
-    margin: 0 0 0.65rem 0 !important;
-  }
-  section.stratum-lifecycle-band p.stratum-lifecycle-lead {
-    font-size: 0.88rem !important;
-    line-height: 1.56 !important;
-    color: #475569 !important;
-    margin: 0 0 1rem 0 !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list {
-    list-style: none !important;
-    padding: 0 !important;
-    margin: 0 0 1.25rem 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 0.52rem !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list li {
-    display: flex !important;
-    align-items: flex-start !important;
-    gap: 0.6rem !important;
-    font-size: 0.825rem !important;
-    line-height: 1.46 !important;
-    color: #334155 !important;
-    margin: 0 !important;
-  }
-  section.stratum-lifecycle-band ul.stratum-lifecycle-list li strong {
-    color: #0f172a !important;
-    font-weight: 700 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-check {
-    flex: 0 0 18px !important;
-    width: 18px !important;
-    height: 18px !important;
-    margin-top: 2px !important;
-    border-radius: 999px !important;
-    background: rgba(245, 158, 11, 0.14) !important;
-    border: 1px solid rgba(217, 119, 6, 0.35) !important;
-    color: #d97706 !important;
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    font-size: 0.68rem !important;
-    font-weight: 800 !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    align-items: center !important;
-    gap: 0.65rem !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-primary {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0.58rem 1.15rem !important;
-    font-size: 0.82rem !important;
-    font-weight: 700 !important;
-    border-radius: 8px !important;
-    background: #f59e0b !important;
-    color: #0f172a !important;
-    text-decoration: none !important;
-    border: 1px solid #d97706 !important;
-    transition: transform 0.15s ease, background 0.15s ease !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-primary:hover {
-    background: #fbbf24 !important;
-    transform: translateY(-1px) !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-secondary {
-    display: inline-flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    padding: 0.58rem 1.05rem !important;
-    font-size: 0.82rem !important;
-    font-weight: 600 !important;
-    border-radius: 8px !important;
-    background: #ffffff !important;
-    color: #1e293b !important;
-    text-decoration: none !important;
-    border: 1px solid #cbd5e1 !important;
-    transition: transform 0.15s ease, border-color 0.15s ease !important;
-  }
-  section.stratum-lifecycle-band .stratum-btn-secondary:hover {
-    border-color: #94a3b8 !important;
-    transform: translateY(-1px) !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-visual {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    width: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    background: transparent !important;
-    border: 0 !important;
-    box-shadow: none !important;
-  }
-  section.stratum-lifecycle-band .stratum-lifecycle-visual img {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    margin: 0 auto !important;
-    border-radius: 16px !important;
-    border: 1px solid rgba(15, 23, 42, 0.12) !important;
-    box-shadow: 0 22px 48px -12px rgba(15, 23, 42, 0.24) !important;
-  }
-  @media (max-width: 991px) {
-    section.stratum-lifecycle-band .stratum-lifecycle-grid {
-      grid-template-columns: 1fr !important;
-      gap: 2rem !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-copy {
-      max-width: 640px !important;
-      margin: 0 auto !important;
-      text-align: center !important;
-      align-items: center !important;
-    }
-    section.stratum-lifecycle-band ul.stratum-lifecycle-list {
-      text-align: left !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-actions {
-      justify-content: center !important;
-    }
-    section.stratum-lifecycle-band .stratum-lifecycle-visual {
-      max-width: 680px !important;
-      margin: 0 auto !important;
-    }
-  }
-</style>
-  <div class="stratum-lifecycle-inner">
-    <div class="stratum-lifecycle-grid">
-      <div class="stratum-lifecycle-copy">
-        <div class="stratum-lifecycle-eyebrow">ÜRETİM KURULUMU VE YAŞAM DÖNGÜSÜ</div>
-        <h2 class="stratum-lifecycle-title">Fiziksel donanıma veya sanallaştırma ortamına dakikalar içinde kurun</h2>
-        <p class="stratum-lifecycle-lead">Stratum Firewall; x86_64 donanımlar, Proxmox VE, VMware ESXi ve KVM/QEMU için çevrimdışı VGA ISO ve ekransız seri konsol (115200 8N1) IMG imajlarıyla bağımsız bir FreeBSD 15.1-RELEASE güvenlik duvarı işletim sistemi olarak kurulur.</p>
-        <ul class="stratum-lifecycle-list">
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Çevrimdışı OpenZFS ve Önyükleme Koruması:</strong> Rehberli ZFS kök kurulumu ve her güncelleme öncesi anlık <code>bectl</code> geri dönüş noktaları.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Bildirimsel JSON ve 120 sn Safe-Apply:</strong> Erişim kaybında otomatik geri alma ve <code>0600</code> izole anahtar korumalı Python 3.12 / FastAPI kontrol katmanı.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>Çekirdek Yönlendirme, Çoklu VPN ve DPI:</strong> Durum bilgili <code>pf</code>, Multi-WAN yedeklilik, IKEv2/IKEv1 IPsec, izole WireGuard S2S, Unbound RPZ ve Suricata 8 IPS.</span></li>
-          <li><span class="stratum-lifecycle-check">✓</span><span><strong>OPNsense Geçişi, Şifreli Yedek ve MCP:</strong> Doğrudan <code>config.xml</code> + PKI geçiş aracı, zamanlanmış <code>.stbk</code> SFTP yedekleme ve 15 araçlı salt okunur MCP sunucusu.</span></li>
-        </ul>
-        <div class="stratum-lifecycle-actions">
-          <a href="/tr/download/" class="stratum-btn-primary">ISO / IMG İndir</a>
-          <a href="/tr/resources/documentation/" class="stratum-btn-secondary">Dokümantasyon</a>
-          <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="stratum-btn-secondary">Canlı Demo</a>
+        <div class="sfw-opn-table-card">
+          <h3>Yedekten neler geliyor</h3>
+          <table class="sfw-table">
+            <tbody>
+              <tr><td>Portlar, VLAN’lar, ağ geçitleri</td><td><span class="sfw-badge-ok">Taşınır</span></td></tr>
+              <tr><td>Kurallar, NAT, adres listeleri</td><td><span class="sfw-badge-ok">Taşınır</span></td></tr>
+              <tr><td>DHCP aralıkları ve rezervasyonlar</td><td><span class="sfw-badge-ok">Taşınır</span></td></tr>
+              <tr><td>DNS engelleme listeleri</td><td><span class="sfw-badge-ok">Taşınır</span></td></tr>
+              <tr><td>OpenVPN kullanıcıları ve sertifikaları</td><td><span class="sfw-badge-ok">Taşınır</span></td></tr>
+              <tr><td>IPsec, WireGuard ve eklentiler</td><td><span class="sfw-badge-manual">Elle kurulur</span></td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
-      <div class="stratum-lifecycle-visual">
-        <img src="/images/home-deploy-stack.jpg" alt="Stratum Firewall FreeBSD 15.1 OpenZFS FastAPI Mimari Katmanları" loading="lazy" width="1200" height="900">
+    </div>
+  </section>
+
+  <!-- 8. OFİS KÖŞESİNDEN SİSTEM ODASINA -->
+  <section class="sfw-stratum sfw-stratum--violet">
+    <div class="sfw-container">
+      <span class="sfw-depth-tag">Donanım ve Sanallaştırma</span>
+      <h2>Ofis köşesinden sistem odasına</h2>
+
+      <div class="sfw-hw-layout">
+        <div class="sfw-hw-photo">
+          <img src="/images/hardware-stratum-family.jpg" alt="Stratum FW 4 portlu masaüstü, 8 portlu şube ve 12 portlu 1U kabinet cihazları" loading="lazy">
+        </div>
+
+        <div>
+          <div class="sfw-hw-cards">
+            <div class="sfw-hw-card">
+              <strong>4 port, masaüstü</strong>
+              <span>Fansız ve sessiz, 4 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>8 port, şube</strong>
+              <span>2 SFP+, 6 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>12 port, 1U kabinet</strong>
+              <span>4 SFP+, 8 RJ45</span>
+            </div>
+            <div class="sfw-hw-card">
+              <strong>Kendi donanımınız</strong>
+              <span>64 bit x86 sunucu veya Proxmox, ESXi, KVM, Hyper-V sanal makinesi</span>
+            </div>
+          </div>
+          <a href="/tr/product/hardware/" class="sfw-text-link">Donanım profillerini inceleyin &rarr;</a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-<section id="hardware-lineup" style="padding: 64px 0; background: #F8FAFC; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0;">
-<div class="container" style="max-width: 1240px; margin: 0 auto; padding: 0 24px;">
-<div style="text-align: center; max-width: 820px; margin: 0 auto 30px auto;">
-<div style="color: #D97706; font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;">DONANIM PROFİLLERİ • SIFIR DONANIM BAĞIMLILIĞI</div>
-<h2 style="font-family: var(--font-display, system-ui, sans-serif); color: #090D16; font-size: clamp(1.75rem, 2.6vw, 2.2rem); margin: 0 0 10px 0; font-weight: 700; letter-spacing: -0.015em;">4 Port Masaüstü, 8 Port SFP+ Şube ve 12 Port 1U Rack</h2>
-<p style="color: #334155; font-size: 16px; line-height: 1.62; margin: 0;">Sessiz 4x RJ45 fansız kutulardan 8 portlu (2x SFP+ ve 6x RJ45) şube geçitlerine ve 12 portlu (4x SFP+ ve 8x RJ45) 1U kabinet cihazlarına kadar ölçekleyin ya da kendi standart amd64 sunucu ve sanal makinelerinize $0/yıl maliyetle kurun.</p>
+  </section>
+
+  <!-- 9. BU AKŞAM KURUP DENEYİN -->
+  <section class="sfw-stratum sfw-stratum--violet" style="border-bottom:none;">
+    <div class="sfw-container">
+      <div class="sfw-install-grid">
+        <div class="sfw-install-main">
+          <span class="sfw-depth-tag">Kurulum İmajları &middot; FreeBSD 15.1 amd64</span>
+          <h2>Bu akşam kurup deneyin</h2>
+          <p class="sfw-lead" style="margin-bottom:0;">0.39.5 kurulum imajıyla başlayın, ardından panelden güncel sürüme geçin.</p>
+          <div class="sfw-install-btns">
+            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.iso" class="sfw-btn-primary">ISO indir (1,3 GB)</a>
+            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.img" class="sfw-btn-secondary">Seri konsol IMG (1,5 GB)</a>
+          </div>
+          <a href="/tr/download/" class="sfw-text-link">SHA-256 özetleri ve kurulum adımları &rarr;</a>
+        </div>
+
+        <div class="sfw-install-help">
+          <h3>Kurulumu bizimle yapmak ister misiniz?</h3>
+          <p>Kurulum, geçiş ve bakım için ağınızı kısaca anlatan bir e-posta yeter: <a href="mailto:info@stratumfw.com" class="sfw-mail">info@stratumfw.com</a></p>
+          <a href="/tr/company/contact/" class="sfw-text-link">İletişim sayfası &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </div>
-<a href="/tr/product/hardware/" style="display: block; max-width: 1240px; margin: 0 auto 24px auto; border-radius: 18px; overflow: hidden; border: 1px solid #E2E8F0; background: #FFFFFF; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);">
-<img src="/images/hardware-stratum-family.jpg" alt="Stratum FW 4, 8 ve 12 Portlu Donanım Ailesi" style="width: 100%; display: block;">
-</a>
-<div style="text-align: center;">
-<a href="/tr/product/hardware/" style="display: inline-block; background: #0F172A; color: #FBBF24; border: 1px solid rgba(245, 158, 11, 0.45); font-weight: 700; padding: 11px 24px; border-radius: 999px; text-decoration: none; font-size: 14.5px;">Donanım Profillerini İncele →</a>
-</div>
-</div>
-</section>
-
-
-<!-- STRATUM-V0303-GALLERY-END -->
-
-<!-- Lightbox Modal -->
-<div id="lightbox" class="lightbox" onclick="closeLightbox()">
-  <span class="close">&times;</span>
-  <img class="lightbox-content" id="lightbox-img">
-</div>
-
-<script>
-function openLightbox(src) {
-    var lightbox = document.getElementById("lightbox");
-    var img = document.getElementById("lightbox-img");
-    img.src = src;
-    lightbox.classList.add("active");
-    document.body.style.overflow = 'hidden';
-}
-function closeLightbox() {
-    document.getElementById("lightbox").classList.remove("active");
-    document.body.style.overflow = 'auto';
-}
-document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape') { closeLightbox(); }
-});
-</script>
-
 {{ end }}
