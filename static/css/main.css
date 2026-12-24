@@ -5385,3 +5385,17 @@ main:has(.pc-page-wrap) .wrap,
   .pc-stats-strip { grid-template-columns: 1fr; }
 }
 /* === STRATUM-PLUSCLOUDS-STYLE-END === */
+
+/* Manual: wide tables scroll inside the page on phones */
+@media (max-width: 760px) {
+  .manual-prose table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .manual-prose td code,
+  .manual-prose p code,
+  .manual-prose li code {
+    overflow-wrap: anywhere;
+  }
+}

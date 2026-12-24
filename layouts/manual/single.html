@@ -144,7 +144,7 @@
               <span class="manual-pager-title">{{ $nn }} · {{ .Title }}</span>
             </a>
           {{- else -}}
-            <a href="{{ if $isTR }}https://stratumfw.com/tr/manual/{{ else }}https://stratumfw.com/manual/{{ end }}" class="manual-pager-card is-next is-complete">
+            <a href="{{ $manualRoot }}" class="manual-pager-card is-next is-complete">
               <span class="manual-pager-dir">{{ if $isTR }}Kılavuz Tamamlandı{{ else }}Manual Complete{{ end }} &rarr;</span>
               <span class="manual-pager-title">{{ if $isTR }}Kullanım Kılavuzu Ana Sayfası{{ else }}User Manual Overview{{ end }}</span>
             </a>
