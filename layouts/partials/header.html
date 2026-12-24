@@ -84,11 +84,13 @@
 
       <div class="sfw-actions-mobile">
         <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-demo">{{ if $isTR }}Canlı demo{{ else }}Live demo{{ end }}</a>
+        <a href="{{ $p }}/company/contact/" class="sfw-btn-demo">{{ if $isTR }}Bize ulaşın{{ else }}Contact us{{ end }}</a>
       </div>
     </nav>
 
     <div class="sfw-actions sfw-actions-desktop">
       <a href="{{ $altURL }}" class="sfw-lang-btn" title="{{ if $isTR }}Switch to English{{ else }}Türkçe sayfaya geç{{ end }}">{{ if $isTR }}EN{{ else }}TR{{ end }}</a>
+      <a href="{{ $p }}/company/contact/" class="sfw-btn-contact">{{ if $isTR }}Bize ulaşın{{ else }}Contact us{{ end }}</a>
       <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-demo">{{ if $isTR }}Canlı demo{{ else }}Live demo{{ end }}</a>
       <a href="{{ $p }}/download/" class="sfw-btn-dl">{{ if $isTR }}İndir{{ else }}Download{{ end }}</a>
       <button type="button" class="sfw-burger" aria-label="{{ if $isTR }}Menüyü aç{{ else }}Toggle menu{{ end }}" aria-expanded="false">

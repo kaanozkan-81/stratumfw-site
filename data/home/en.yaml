@@ -1,0 +1,89 @@
+hero:
+  title: "Your network's security in one product, one panel"
+  lead: "Stratum FW is a firewall you install on your own hardware or virtual machine. Threat protection, VPN, traffic records and high availability come together. There is no licence per feature."
+  demo: "Open the live demo"
+  download: "Download the installer"
+  shot: "Stratum FW 0.55.14 Control center: processor, memory, services, threat protection and traffic summary"
+facts:
+  - { k: "Free to use", v: "No subscription, no licence key, no feature that unlocks for a fee" }
+  - { k: "FreeBSD 15.1 and pf", v: "Installed on ZFS, with a copy of the system taken before every update" }
+  - { k: "Records stay with you", v: "Traffic records are kept on your own device's disk" }
+  - { k: "Direct support", v: "Help from the people who build the product, in English or Turkish" }
+layers:
+  title: "Eight layers of protection, each one switched on by itself"
+  lead: "Turn on what you need, watch the results for a few days, then start blocking. The screens come from the real panel; the devices in them are examples."
+  more: "Read in the manual"
+  items:
+    - { id: blocklists, name: "Blocklists", url: "/manual/firewall-blocklists/", d: "Blocks known attacker addresses and harmful domain names with ready-made lists. The report shows what was blocked and how often." }
+    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "Checks a site's name before a device connects. If it is harmful, the connection never starts. It also reports devices that look infected." }
+    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Blocks sites by category, per network, person or group. Keywords catch sites that keep changing their name." }
+    - { id: appctl, name: "Application Control", url: "/manual/firewall-application-control/", d: "Recognises applications such as WhatsApp, YouTube, VPNs and remote desktop. Try a rule in monitor mode first." }
+    - { id: ids, name: "Intrusion Detection", url: "/manual/services-intrusion-detection/", d: "Suricata compares traffic with known attack patterns. Set each interface to watch or to block." }
+    - { id: dlctl, name: "Download Control", url: "/manual/firewall-download-control/", d: "Looks at what a download contains, not at its name. It catches programs that pretend to be a picture or a PDF." }
+    - { id: antivirus, name: "Anti Virus", url: "/manual/security-anti-virus/", d: "Scans files with ClamAV before they reach the computer. Signatures are updated 12 times a day." }
+    - { id: zeroday, name: "Zero-Day Protection", url: "/manual/security-zero-day-protection/", d: "Recognises harmful files without a known signature by the way they are built: macros, hidden commands, misleading names." }
+ha:
+  title: "If one device stops, the other takes over"
+  lead: "With High Availability, two Stratum FW devices work as one firewall. If the working one stops or loses a cable, the other takes over within seconds. Open connections and downloads go on."
+  points:
+    - "You change settings on the first device only; they reach the second by themselves."
+    - "The Dashboard tells you whether the backup is ready and which cable is out."
+    - "Remote-access VPNs are not part of a takeover in this version."
+  more: "How to set it up"
+  net: "Internet"
+  lan: "Your network"
+  a: "First device"
+  b: "Second device"
+  as: "Carries the traffic"
+  bs: "Ready to take over"
+  sync: "Sync"
+  aria: "Two firewalls stand side by side between the internet and your network. The first carries the traffic, the second is ready, and a sync cable connects them."
+  shot: "The High Availability card on the Dashboard: the state of both devices"
+log:
+  title: "Who sent how much data, and where?"
+  lead: "The Traffic Log records every connection through the firewall. Every blocked line names the rule that blocked it."
+  shot: "Traffic Log live sessions, with the details of the selected connection on the right"
+  map: "World map: the countries of your traffic and of blocked attempts"
+  flows: "Interface flows: where each network's traffic goes"
+  mapc: "The countries of your traffic and of blocked attempts"
+  flowsc: "Where each network's traffic goes"
+  more: "About the Traffic Log"
+ai:
+  title: "Ask your question, approve the change"
+  lead: "The AI Assistant answers from the live state of your firewall. If you ask, it prepares a rule, a port forward or an alias. Saving and applying are always up to you."
+  points:
+    - "Passwords, keys and VPN settings are never sent."
+    - "Your public IP addresses are replaced with aliases before they are sent."
+    - "Works with Claude, OpenAI, Gemini, DeepSeek, PlusClouds AI, or Ollama on your own network."
+  shot: "The AI Assistant prepared a rule, shows what would change and leaves saving to the administrator"
+  more: "About the AI Assistant"
+inc:
+  title: "All of it in the same installation"
+  cols:
+    - { h: "Network", l: ["VLANs and interface groups", "Several internet lines with failover", "DHCP, DNS and NTP", "Speed limits per network or device", "NAT, 1:1 NAT and scheduled rules"] }
+    - { h: "Remote access and branches", l: ["OpenVPN: user name, password and certificate", "WireGuard: QR codes for phones and laptops", "WireGuard between branches", "IPsec: FortiGate, MikroTik, Cisco and others"] }
+    - { h: "Guest networks", l: ["Captive portal with your own logo and texts", "Sign-in with local accounts or RADIUS", "Time and speed limits", "Connection records for Turkish law 5651"] }
+    - { h: "Management", l: ["Administrator, operator and read-only roles", "Two-factor sign-in", "Encrypted automatic backups over SMB or SFTP", "Telegram and e-mail notifications", "Stratum Central for several devices"] }
+  more: "The complete user manual"
+run:
+  title: "Runs on your hardware or in a virtual machine"
+  lead: "Any 64-bit x86 device will do. Choose the memory for the features you want to use."
+  th: ["Use", "Memory", "Disk"]
+  rows:
+    - ["Basic firewall and VPN", "2 GB", "8 GB"]
+    - ["DNS lists and Web Filter", "4 GB", "32 GB SSD"]
+    - ["With Intrusion Detection", "8 GB or more", "32 GB SSD or more"]
+  note: "A processor with AES-NI makes VPNs faster. At least two network ports are recommended."
+  env:
+    - { h: "Physical device", d: "A mini PC, a network appliance or a server. Devices without a screen are installed over the console port." }
+    - { h: "Virtual machine", d: "Proxmox, KVM, VMware ESXi, Hyper-V and VirtualBox." }
+    - { h: "PlusClouds", d: "Stratum FW Cloud Edition runs ready-made in the PlusClouds cloud.", url: "/plusclouds/" }
+  more: "Hardware options"
+start:
+  title: "From first look to support"
+  steps:
+    - { h: "Look before you install", d: "The live demo opens in your browser and shows the panel's real screens.", a: "Open the live demo", u: "https://demo.stratumfw.com" }
+    - { h: "Install or migrate", d: "Install from the ISO or IMG. If you use OPNsense, import your settings from its config.xml file.", a: "Download page", u: "/download/", a2: "Migrating from OPNsense", u2: "/manual/migrating-from-opnsense/" }
+    - { h: "Leave the upkeep to us", d: "Write to us about installation, migration and monthly or yearly maintenance. We agree the scope with you.", a: "Contact us", u: "/company/contact/" }
+  ver: "The current version is 0.55.14. The installer is 0.39.5; you update it from the panel after installing."
+  mail: "A question?"
