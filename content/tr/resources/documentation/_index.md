@@ -8,11 +8,11 @@ hide_pages: true
 
 <div class="docs-layout">
 
-<div class="manual-doc-callout" style="margin:0 0 28px 0;padding:18px 22px;background:#FFFBEB;border:1px solid #FDE68A;border-left:4px solid #D97706;border-radius:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;"><div style="color:#1E293B;font-size:15px;line-height:1.55;"><strong style="color:#0F172A;">Adım adım kullanım rehberini mi arıyorsunuz?</strong> Bölüm 01 (Giriş) ile başlayan yeni <strong style="color:#0F172A;">Stratum FW Kullanım Kılavuzu</strong> bölümünü inceleyin.</div><a href="/tr/manual/introduction/" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#D97706;color:#FFFFFF;font-weight:700;font-size:13.5px;text-decoration:none;">Kullanım Kılavuzunu Aç &rarr;</a></div>
+<div class="manual-doc-callout" style="margin:0 0 28px 0;padding:18px 22px;background:#FFFBEB;border:1px solid #FDE68A;border-left:4px solid #D97706;border-radius:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;"><div style="color:#1E293B;font-size:15px;line-height:1.55;flex:1 1 320px;"><strong style="color:#0F172A;">Stratum FW Kullanım Kılavuzu</strong> 0.55.14 sürümünü kurulumdan AI Assistant'a kadar anlatır. Çevrimiçi okuyun veya PDF olarak indirin.</div><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="/tr/manual/" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#B45309;color:#FFFFFF;font-weight:700;font-size:13.5px;text-decoration:none;">Çevrimiçi oku</a><a href="/docs/Stratum-FW-Kullanim-Kilavuzu-TR.pdf" download style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#FFFFFF;color:#92400E;border:1px solid #D97706;font-weight:700;font-size:13.5px;text-decoration:none;">PDF, Türkçe (11 MB)</a><a href="/docs/Stratum-FW-User-Manual-EN.pdf" download style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#FFFFFF;color:#92400E;border:1px solid #D97706;font-weight:700;font-size:13.5px;text-decoration:none;">PDF, English (11 MB)</a></div></div>
 
 
 <div class="docs-intro">
-  <p>Stratum Firewall; ZFS Önyükleme Ortamları (Boot Environments), yerleşik iki aşamalı giriş (TOTP 2FA), bildirimsel yapılandırma motoru ve 120 saniyelik Güvenli Uygulama (Safe-Apply) geri alma mimarisiyle anahtar teslim bir FreeBSD 15.1 güvenlik duvarı işletim sistemi olarak sunulur. Kuruluma başlamak için <a href="/tr/download/">VGA ISO veya Serial IMG imajını indirin</a> ya da önce <a href="https://demo.stratumfw.com" target="_blank" rel="noopener">Canlı Tarayıcı Demosu</a> üzerinden arayüzü inceleyin.</p>
+  <p>Stratum Firewall; ZFS Önyükleme Ortamları (Boot Environments), yerleşik iki aşamalı giriş (TOTP 2FA) ve uygulanmadan önce denetlenen ayarlarıyla anahtar teslim bir FreeBSD 15.1 güvenlik duvarı işletim sistemi olarak sunulur. Kuruluma başlamak için <a href="/tr/download/">VGA ISO veya Serial IMG imajını indirin</a> ya da önce <a href="https://demo.stratumfw.com" target="_blank" rel="noopener">Canlı Tarayıcı Demosu</a> üzerinden arayüzü inceleyin.</p>
 </div>
 
 <section id="getting-started" class="docs-section">
@@ -49,7 +49,7 @@ hide_pages: true
   <div class="card-grid grid-3">
     <div class="card">
       <h3>Panel Turu ve Operasyonlar</h3>
-      <p>12 sütunlu kontrol panelini özelleştirin, servis durumlarını yönetin, TOTP 2FA/RBAC ve şifreli SFTP yedeklerini kurun.</p>
+      <p>Control center sayfasını okuyun, servisleri yönetin, TOTP 2FA/RBAC ve şifreli SFTP yedeklerini kurun.</p>
       <a href="/tr/resources/documentation/panel-tour/" class="card-link">Rehberi Oku →</a>
     </div>
     <div class="card">

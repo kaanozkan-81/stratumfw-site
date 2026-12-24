@@ -8,11 +8,11 @@ hide_pages: true
 
 <div class="docs-layout">
 
-<div class="manual-doc-callout" style="margin:0 0 28px 0;padding:18px 22px;background:#FFFBEB;border:1px solid #FDE68A;border-left:4px solid #D97706;border-radius:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;"><div style="color:#1E293B;font-size:15px;line-height:1.55;"><strong style="color:#0F172A;">Looking for the step-by-step book guide?</strong> Read the new <strong style="color:#0F172A;">Stratum FW User Manual</strong> starting from Chapter 01 (Introduction).</div><a href="/manual/introduction/" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#D97706;color:#FFFFFF;font-weight:700;font-size:13.5px;text-decoration:none;">Open User Manual &rarr;</a></div>
+<div class="manual-doc-callout" style="margin:0 0 28px 0;padding:18px 22px;background:#FFFBEB;border:1px solid #FDE68A;border-left:4px solid #D97706;border-radius:12px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;"><div style="color:#1E293B;font-size:15px;line-height:1.55;flex:1 1 320px;"><strong style="color:#0F172A;">Stratum FW User Manual</strong> covers version 0.55.14, from installation to the AI Assistant. Read it online or download the PDF.</div><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="/manual/" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#B45309;color:#FFFFFF;font-weight:700;font-size:13.5px;text-decoration:none;">Read online</a><a href="/docs/Stratum-FW-User-Manual-EN.pdf" download style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#FFFFFF;color:#92400E;border:1px solid #D97706;font-weight:700;font-size:13.5px;text-decoration:none;">PDF, English (11 MB)</a><a href="/docs/Stratum-FW-Kullanim-Kilavuzu-TR.pdf" download style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#FFFFFF;color:#92400E;border:1px solid #D97706;font-weight:700;font-size:13.5px;text-decoration:none;">PDF, Türkçe (11 MB)</a></div></div>
 
 
 <div class="docs-intro">
-  <p>Stratum Firewall ships as a turnkey FreeBSD 15.1 appliance OS with ZFS Boot Environments, TOTP two-factor sign-in, a declarative configuration engine, and a 120-second Safe-Apply rollback workflow. Grab the <a href="/download/">VGA ISO or Serial IMG installer</a>, or explore the interface first in our <a href="https://demo.stratumfw.com" target="_blank" rel="noopener">Live Browser Demo</a>.</p>
+  <p>Stratum Firewall ships as a turnkey FreeBSD 15.1 appliance OS with ZFS Boot Environments, TOTP two-factor sign-in, and settings that are checked before they are applied. Grab the <a href="/download/">VGA ISO or Serial IMG installer</a>, or explore the interface first in our <a href="https://demo.stratumfw.com" target="_blank" rel="noopener">Live Browser Demo</a>.</p>
 </div>
 
 <section id="getting-started" class="docs-section">
@@ -44,12 +44,12 @@ hide_pages: true
   <div class="docs-section-head">
     <span class="eyebrow">02</span>
     <h2>Panel, Firewall &amp; Routing</h2>
-    <p>Operate the customizable web panel, schedule stateful pf rules, map 1:1 NAT, and steer Multi-WAN traffic.</p>
+    <p>Operate the web panel, schedule stateful pf rules, map 1:1 NAT, and steer Multi-WAN traffic.</p>
   </div>
   <div class="card-grid grid-3">
     <div class="card">
       <h3>Panel Tour &amp; Operations</h3>
-      <p>Customize the 12-column dashboard, manage services, enforce TOTP 2FA &amp; RBAC, and schedule encrypted SFTP backups.</p>
+      <p>Read the Control center, manage services, enforce TOTP 2FA &amp; RBAC, and schedule encrypted SFTP backups.</p>
       <a href="/resources/documentation/panel-tour/" class="card-link">Read guide →</a>
     </div>
     <div class="card">

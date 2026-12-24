@@ -28,6 +28,9 @@
           <a href="{{ $firstURL }}" class="manual-btn-primary">
             {{ if $isTR }}Okumaya Başla: 01 · Giriş &rarr;{{ else }}Start Reading: 01 · Introduction &rarr;{{ end }}
           </a>
+          <a href="{{ if $isTR }}/docs/Stratum-FW-Kullanim-Kilavuzu-TR.pdf{{ else }}/docs/Stratum-FW-User-Manual-EN.pdf{{ end }}" class="manual-btn-secondary" download>
+            {{ if $isTR }}PDF indir (11 MB){{ else }}Download PDF (11 MB){{ end }}
+          </a>
           <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="manual-btn-secondary">
             {{ if $isTR }}Canlı Paneli İncele{{ else }}Open Live Demo{{ end }}
           </a>
@@ -53,8 +56,8 @@
           <strong>FreeBSD 15.1 · pf · OpenZFS</strong>
         </div>
         <div class="manual-hub-meta-row">
-          <span>{{ if $isTR }}Güvenli Uygulama{{ else }}Safe-Apply Timer{{ end }}</span>
-          <strong>{{ if $isTR }}120 sn (Panel) / 180 sn (CLI){{ else }}120 s (Panel) / 180 s (CLI){{ end }}</strong>
+          <span>{{ if $isTR }}Anlatılan Sürüm{{ else }}Version Described{{ end }}</span>
+          <strong>0.55.14</strong>
         </div>
         <div class="manual-hub-meta-row">
           <span>{{ if $isTR }}Yayınlanan Bölüm{{ else }}Published Chapters{{ end }}</span>
@@ -66,7 +69,7 @@
     <section style="margin-bottom: 40px;">
       <div class="manual-sec-head">
         <h2>{{ if $isTR }}Bölümler{{ else }}Chapters{{ end }}</h2>
-        <span>{{ if $isTR }}Kurulumdan güvenlik duvarı kurallarına, Uygulama Kontrolü, Web Filtresi Anahtar Kelimeleri, VPN, Captive Portal, Yapay Zeka Asistanı ve OPNsense geçişine kadar {{ len $pages }} bölümlük tam başvuru kılavuzu.{{ else }}Complete {{ len $pages }}-chapter reference guide covering installation, firewall rules, Application Control, Web Filter Keywords, VPN, Captive Portal, AI Assistant, and OPNsense migration.{{ end }}</span>
+        <span>{{ if $isTR }}Panelin menüsünü sırayla izler: Dashboard ile başlar, AI Assistant ile biter. Her sayfada önce kısa kullanım, altında ayrıntılar.{{ else }}Follows the panel's menu, from the Dashboard to the AI Assistant. Each page starts with the short version; the details are below it.{{ end }}</span>
       </div>
 
       <div class="manual-ch-grid">
