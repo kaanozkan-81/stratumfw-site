@@ -1,22 +1,20 @@
 ---
-title: "Stratum Hotspot Panel User Manual"
-description: "Complete guide to the Stratum Hotspot management panel at https://hotspot.stratumfw.com — initial RADIUS setup, guest Wi-Fi menus, captive portal customization, and Administrator, Reseller, and Customer permissions."
-lead: "Every menu in the Stratum Hotspot panel, how to configure it step by step, and what System Administrator, Reseller, and Customer roles can do."
+title: "Panel manual"
+h1: "Stratum Hotspot panel manual"
+seo_title: "Stratum Hotspot Panel Manual"
+description: "Every menu of the Stratum Hotspot panel: first setup, users, temporary codes, packages, welcome screen, devices, records and what each role may do."
+lead: "Every menu of the panel in order: what it is for, how to set it up and who may do what. The panel itself is in Turkish."
 translationKey: "stratum-hotspot-manual"
-chapter_num: "02"
 weight: 2
+actions:
+  - { t: "Sign in to the panel", u: "https://hotspot.stratumfw.com" }
+  - { t: "What is Stratum Hotspot?", u: "/hotspot/" }
+start_h: "Start from your role"
+start:
+  - { h: "I run the hotel or business", d: "Create guest accounts and temporary meeting codes, look at the records.", u: "#33-users" }
+  - { h: "I am a reseller adding a customer", d: "Set up the customer, site and device, then connect the device to RADIUS.", u: "#2-initial-setup-workflow" }
+  - { h: "Who can do what?", d: "The permission table for customers, resellers and system administrators.", u: "#5-permissions-matrix" }
 ---
-
-This manual explains the Stratum Hotspot management panel at **[https://hotspot.stratumfw.com](https://hotspot.stratumfw.com)**. Below you will find what every menu does, how to set up a new deployment, and what the **System Administrator, Reseller, and Customer** roles are permitted to do.
-
-## Contents
-
-1. Roles and permissions
-2. Initial setup workflow
-3. Hotspot menu: Overview, Active sessions, Users, Meeting and temporary access, Packages, Allowed MAC list, Welcome screen, Devices, Logs
-4. Management menu: Customers, Resellers, Administrator accounts
-5. Permissions matrix
-6. General usage notes
 
 ## 1. Roles and permissions
 

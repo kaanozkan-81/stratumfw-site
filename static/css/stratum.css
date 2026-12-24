@@ -358,3 +358,19 @@ body { font-family: var(--st-font); color: var(--st-ink); }
 .manual-page-bg:has(.manual-hub-hero) { padding-top: 0 !important; margin-top: 0 !important; } .manual-page-bg:has(.manual-hub-hero) .manual-shell { max-width: 1280px; padding-left: 28px !important; padding-right: 28px !important; margin-top: 0 !important; }
 @media (max-width: 720px) { .manual-page-bg:has(.manual-hub-hero) .manual-shell { padding-left: 18px !important; padding-right: 18px !important; } }
 @media (max-width: 720px) { .prose code { overflow-wrap: anywhere; } .prose table { display: block; overflow-x: auto; } }
+
+/* ---------- hotspot panel manual ---------- */
+.inner .guide-start { padding: 64px 0 72px; } .inner .guide-body { padding-top: 0; }
+.guide-grid { display: grid; grid-template-columns: 280px minmax(0, 800px); gap: 72px; align-items: start; padding-top: 56px; } .guide-body .home-wrap::before { content: none; }
+.guide-body { border-top: 1px solid var(--st-line); }
+.guide-toc { position: sticky; top: 100px; max-height: calc(100vh - 124px); overflow-y: auto; font-size: 16px; line-height: 1.4; }
+.guide-toc summary { padding-bottom: 12px; font-size: 18px; font-weight: 600; border-bottom: 3px solid var(--st-amber); list-style: none; } .guide-toc summary::-webkit-details-marker { display: none; }
+.guide-toc a { display: block; padding: 8px 0; color: var(--st-ink); text-decoration: none; } .guide-toc a:hover { color: var(--st-rust); text-decoration: underline; text-underline-offset: 3px; }
+.guide-toc nav > ul > li { border-bottom: 1px solid var(--st-line); font-weight: 600; } .home .guide-toc ul ul { padding: 0 0 8px 16px; } .guide-toc ul ul a { padding: 5px 0; font-weight: 400; color: var(--st-soft); }
+.guide .prose { max-width: none; } .guide .prose h2, .guide .prose h3 { scroll-margin-top: 96px; } .guide .prose h2 { margin: 64px 0 18px; font-size: 30px; } .guide .prose > h2:first-child { margin-top: 0; } .guide .prose h3 { margin: 40px 0 12px; }
+.guide .prose p { margin-bottom: 16px; } .home.guide .prose ul { margin: 0 0 20px; padding-left: 22px; list-style: disc; } .home.guide .prose ol { margin: 0 0 20px; padding-left: 24px; list-style: decimal; } .home.guide .prose li > ul, .home.guide .prose li > ol { margin: 8px 0 4px; }
+.guide .prose code { padding: 2px 6px; background: var(--st-tint); border-radius: 3px; font-size: .86em; } .guide .prose pre { background: var(--st-petrol); border-radius: 6px; } .guide .prose pre code { background: none; padding: 0; overflow-wrap: normal; }
+.guide .prose th { background: none; border-bottom: 2px solid var(--st-ink); color: var(--st-soft); font-size: 15.5px; } .guide .prose td { vertical-align: top; } .guide .prose th, .guide .prose td { padding: 12px 18px 12px 0; }
+@media (max-width: 1000px) {
+  .guide-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 40px; } .guide-toc { position: static; max-height: none; } .guide-toc summary { cursor: pointer; padding-right: 32px; position: relative; } .guide-toc summary::after { content: "+"; position: absolute; right: 8px; top: 0; color: var(--st-rust); } .guide-toc details[open] summary::after { content: "–"; }
+}

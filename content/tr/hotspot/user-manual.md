@@ -1,22 +1,20 @@
 ---
-title: "Stratum Hotspot Panel Kullanım Kılavuzu"
-description: "https://hotspot.stratumfw.com adresindeki Stratum Hotspot yönetim panelinin tüm menüleri, ilk kurulum adımları ve Yönetici, Bayi, Müşteri rol yetkileri."
-lead: "Panelin her menüsünün ne işe yaradığı, nasıl yapılandırıldığı ve Yönetici, Bayi, Müşteri rollerinin neleri yapabildiği aşağıda sırasıyla verilmiştir."
+title: "Panel kılavuzu"
+h1: "Stratum Hotspot panel kılavuzu"
+seo_title: "Stratum Hotspot Panel Kılavuzu"
+description: "Stratum Hotspot panelinin bütün menüleri: ilk kurulum, kullanıcılar, geçici kodlar, paketler, karşılama ekranı, cihazlar, kayıtlar ve rollerin yetkileri."
+lead: "Panelin her menüsü sırasıyla: ne işe yarar, nasıl ayarlanır, kim ne yapabilir."
 translationKey: "stratum-hotspot-manual"
-chapter_num: "02"
 weight: 2
+actions:
+  - { t: "Panele giriş", u: "https://hotspot.stratumfw.com" }
+  - { t: "Stratum Hotspot nedir?", u: "/hotspot/" }
+start_h: "Rolünüze göre başlayın"
+start:
+  - { h: "Oteli veya işletmeyi yönetiyorum", d: "Misafir hesabı açma, toplantı için geçici kod üretme, kayıtlara bakma.", u: "#33-kullanıcılar" }
+  - { h: "Bayiyim, yeni müşteri ekliyorum", d: "Müşteri, lokasyon ve cihaz tanımlama, cihazı RADIUS'a bağlama.", u: "#2-ilk-kurulum-akışı" }
+  - { h: "Kim neyi yapabilir?", d: "Müşteri, bayi ve sistem yöneticisi için yetki tablosu.", u: "#5-yetki-tablosu" }
 ---
-
-Bu kılavuz, **[https://hotspot.stratumfw.com](https://hotspot.stratumfw.com)** adresindeki Stratum Hotspot yönetim panelini anlatır. Panelin her menüsünün ne işe yaradığı, nasıl yapılandırıldığı ve **Yönetici, Bayi, Müşteri** rollerinin neleri yapabildiği aşağıda sırasıyla verilmiştir.
-
-## İçindekiler
-
-1. Roller ve yetkiler
-2. İlk kurulum akışı
-3. Hotspot menüsü: Genel bakış, Anlık bağlılar, Kullanıcılar, Toplantı ve geçici bağlantı, Paketler, İzinli MAC listesi, Karşılama ekranı, Cihazlar, Kayıtlar
-4. Yönetim menüsü: Müşteriler, Bayiler, Yönetici hesapları
-5. Yetki tablosu
-6. Genel kullanım notları
 
 ## 1. Roller ve yetkiler
 

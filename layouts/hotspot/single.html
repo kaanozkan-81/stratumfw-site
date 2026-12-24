@@ -1,112 +1,43 @@
 {{ define "main" }}
-{{- $isTR := eq .Site.Language.Lang "tr" -}}
-{{- $homeRoot := cond $isTR "/tr/" "/" -}}
-{{- $solRoot := cond $isTR "/tr/solutions/" "/solutions/" -}}
-{{- $hsRoot := cond $isTR "/tr/hotspot/" "/hotspot/" -}}
-
-<div class="manual-page-bg hotspot-shell">
-  <div class="manual-shell">
-
-    <details class="manual-mobile-drawer">
-      <summary>{{ if $isTR }}Stratum Hotspot Sayfaları (02 · Kullanım Kılavuzu){{ else }}Stratum Hotspot Pages (02 · User Manual){{ end }}</summary>
-      <ul class="manual-nav-list">
-        <li class="manual-nav-item">
-          <a href="{{ $hsRoot }}">
-            <span class="manual-ch-num">01</span>
-            <span>{{ if $isTR }}Genel Bakış ve Entegrasyon{{ else }}Overview &amp; Integration{{ end }}</span>
-          </a>
-        </li>
-        <li class="manual-nav-item is-active">
-          <a href="{{ .RelPermalink }}">
-            <span class="manual-ch-num">02</span>
-            <span>{{ .Title }}</span>
-          </a>
-        </li>
-      </ul>
-    </details>
-
-    <div class="manual-grid">
-      <aside class="manual-sidebar" aria-label="Stratum Hotspot">
-        <a href="{{ $hsRoot }}" class="manual-sb-brand">
-          <span class="manual-sb-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-          </span>
-          <span>
-            <span class="manual-sb-title">Stratum Hotspot</span>
-            <span class="manual-sb-sub">hotspot.stratumfw.com</span>
-          </span>
-        </a>
-
-        <div class="manual-sb-label">{{ if $isTR }}Dokümantasyon{{ else }}Documentation{{ end }}</div>
-        <ul class="manual-nav-list">
-          <li class="manual-nav-item">
-            <a href="{{ $hsRoot }}">
-              <span class="manual-ch-num">01</span>
-              <span>{{ if $isTR }}Genel Bakış ve Entegrasyon{{ else }}Overview &amp; Integration{{ end }}</span>
-            </a>
-          </li>
-          <li class="manual-nav-item is-active">
-            <a href="{{ .RelPermalink }}">
-              <span class="manual-ch-num">02</span>
-              <span>{{ if $isTR }}Panel Kullanım Kılavuzu{{ else }}Panel User Manual{{ end }}</span>
-            </a>
-          </li>
-        </ul>
-
-        <div style="margin-top:16px;padding-top:14px;border-top:1px solid #E2E8F0;">
-          <a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" class="manual-btn-primary" style="width:100%;justify-content:center;box-sizing:border-box;padding:10px 14px;font-size:13.5px;">
-            {{ if $isTR }}Hotspot Panelini Aç ↗{{ else }}Open Hotspot Panel ↗{{ end }}
-          </a>
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+{{- $p := cond $tr "/tr" "" -}}
+<div class="home inner guide">
+  <section class="in-hero">
+    <div class="home-strata-box"><svg class="home-strata" viewBox="0 0 900 700" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <polygon class="s3" points="450,420 900,645 450,870 0,645"/><polygon class="s2" points="450,270 900,495 450,720 0,495"/><polygon class="s2e" points="0,495 450,720 450,770 0,545"/><polygon class="s1" points="450,90 900,315 450,540 0,315"/><polygon class="s1e" points="0,315 450,540 450,590 0,365"/><polyline class="edge" points="0,315 450,540 900,315"/>
+    </svg></div>
+    <div class="home-wrap in-hero-grid">
+      <div>
+        {{ partial "crumbs.html" . }}
+        <h1>{{ .Params.h1 | default .Title }}</h1>
+        {{ with .Params.lead }}<p class="home-lead">{{ . | markdownify }}</p>{{ end }}
+        <div class="home-actions">
+          {{- range $i, $a := .Params.actions }}<a class="{{ if eq $i 0 }}btn-a{{ else }}btn-b{{ end }}" href="{{ partial "u.html" (dict "u" $a.u "p" $p) | safeURL }}"{{ if hasPrefix $a.u "http" }} target="_blank" rel="noopener"{{ end }}>{{ $a.t }}</a>{{ end }}
         </div>
-      </aside>
-
-      <article class="manual-article">
-        <div class="manual-topbar">
-          <nav class="manual-breadcrumbs" aria-label="Breadcrumb">
-            <a href="{{ $homeRoot }}">{{ if $isTR }}Ana Sayfa{{ else }}Home{{ end }}</a>
-            <span class="sep">/</span>
-            <a href="{{ $hsRoot }}">Stratum Hotspot</a>
-            <span class="sep">/</span>
-            <span class="cur">{{ if $isTR }}Kullanım Kılavuzu{{ else }}User Manual{{ end }}</span>
-          </nav>
-
-          {{- range .Translations -}}
-            <a href="{{ .RelPermalink }}" class="manual-lang-pill">
-              {{- if eq .Language.Lang "tr" -}}TR · Türkçe Oku{{- else -}}EN · Read in English{{- end -}}
-            </a>
-          {{- end -}}
-        </div>
-
-        <div class="manual-head-badge">
-          {{ if $isTR }}Bölüm 02 · Resmî Panel Kılavuzu{{ else }}Part 02 · Official Panel Guide{{ end }}
-        </div>
-        <h1>{{ .Title }}</h1>
-        {{- with .Params.lead -}}
-          <p class="manual-lead">{{ . }}</p>
-        {{- end -}}
-
-        <div class="manual-prose">
-          {{ .Content }}
-        </div>
-
-        <nav class="manual-pager" aria-label="Hotspot Navigation">
-          <a href="{{ $hsRoot }}" class="manual-pager-card">
-            <span class="manual-pager-dir">&larr; {{ if $isTR }}Önceki Sayfa{{ else }}Previous Page{{ end }}</span>
-            <span class="manual-pager-title">{{ if $isTR }}01 · Genel Bakış ve Entegrasyon{{ else }}01 · Overview &amp; Integration{{ end }}</span>
-          </a>
-          <a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener" class="manual-pager-card is-next is-complete">
-            <span class="manual-pager-dir">{{ if $isTR }}Yönetim Paneli{{ else }}Management Panel{{ end }} &rarr;</span>
-            <span class="manual-pager-title">hotspot.stratumfw.com ↗</span>
-          </a>
-        </nav>
-      </article>
-
-      <aside class="manual-toc" aria-label="{{ if $isTR }}Bu Sayfada{{ else }}On This Page{{ end }}">
-        <div class="manual-toc-title">{{ if $isTR }}Bu Sayfada{{ else }}On This Page{{ end }}</div>
-        {{ .TableOfContents }}
-      </aside>
+      </div>
     </div>
-
-  </div>
+  </section>
+  {{- with .Params.start }}
+  <section class="home-sec guide-start">
+    <div class="home-wrap">
+      <div class="home-head"><h2>{{ $.Params.start_h }}</h2></div>
+      <dl class="rows rows-3">
+        {{- range . }}<div><dt><a href="{{ .u }}">{{ .h }}</a></dt><dd>{{ .d }}</dd></div>{{ end }}
+      </dl>
+    </div>
+  </section>
+  {{- end }}
+  <section class="home-sec guide-body">
+    <div class="home-wrap guide-grid">
+      <aside class="guide-toc">
+        <details open>
+          <summary>{{ if $tr }}Bu kılavuzda{{ else }}In this manual{{ end }}</summary>
+          {{ .TableOfContents }}
+        </details>
+      </aside>
+      <article class="prose">{{ .Content }}</article>
+    </div>
+  </section>
 </div>
+<script>if (matchMedia("(max-width: 1000px)").matches) document.querySelector(".guide-toc details").open = false;</script>
 {{ end }}
