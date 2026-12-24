@@ -5,6 +5,8 @@ description: "Stratum FW panelinin düzeni, Save ve Apply changes düğmelerinin
 weight: 30
 chapter_num: "03"
 url: "/tr/manual/the-panel/"
+aliases:
+  - "/tr/resources/documentation/panel-tour/"
 translationKey: "manual-the-panel"
 ---
 

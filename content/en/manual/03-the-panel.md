@@ -5,6 +5,8 @@ description: "The layout of the Stratum FW panel, how Save and Apply changes wor
 weight: 30
 chapter_num: "03"
 url: "/manual/the-panel/"
+aliases:
+  - "/resources/documentation/panel-tour/"
 translationKey: "manual-the-panel"
 ---
 

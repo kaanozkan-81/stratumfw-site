@@ -6,6 +6,7 @@ weight: 364
 chapter_num: "10.1.2"
 url: "/manual/system-settings-snmp-mcp/"
 aliases:
+  - "/resources/documentation/rest-api/"
   - "/manual/09-04-system-settings-snmp-mcp/"
 translationKey: "manual-09-04-system-settings-snmp-mcp"
 ---

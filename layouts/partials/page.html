@@ -1,0 +1,98 @@
+{{- /* Corporate page: hero + "sections" list from the page's front matter. Same look as the home page. */ -}}
+{{- $page := . -}}
+{{- $p := cond (eq .Site.Language.Lang "tr") "/tr" "" -}}
+<div class="home inner">
+  <section class="in-hero{{ if .Params.hero_img }} has-shot{{ end }}">
+    <div class="home-strata-box"><svg class="home-strata" viewBox="0 0 900 700" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <polygon class="s3" points="450,420 900,645 450,870 0,645"/><polygon class="s2" points="450,270 900,495 450,720 0,495"/><polygon class="s2e" points="0,495 450,720 450,770 0,545"/><polygon class="s1" points="450,90 900,315 450,540 0,315"/><polygon class="s1e" points="0,315 450,540 450,590 0,365"/><polyline class="edge" points="0,315 450,540 900,315"/>
+    </svg></div>
+    <div class="home-wrap in-hero-grid">
+      <div>
+        {{ partial "crumbs.html" . }}
+        <h1>{{ .Params.h1 | default .Title }}</h1>
+        {{ with .Params.lead }}<p class="home-lead">{{ . | markdownify }}</p>{{ end }}
+        {{ with .Params.actions }}<div class="home-actions">
+          {{- range $i, $a := . }}<a class="{{ if eq $i 0 }}btn-a{{ else }}btn-b{{ end }}" href="{{ partial "u.html" (dict "u" $a.u "p" $p) | safeURL }}"{{ if hasPrefix $a.u "http" }} target="_blank" rel="noopener"{{ end }}>{{ $a.t }}</a>{{ end }}
+        </div>{{ end }}
+      </div>
+      {{ with .Params.hero_img }}{{ partial "sec/img.html" (dict "src" . "alt" $page.Params.hero_alt "class" "in-shot" "eager" true) }}{{ end }}
+    </div>
+  </section>
+  {{- range .Params.sections }}
+  {{- $s := . }}
+  <section class="home-sec{{ with .tone }} home-{{ . }}{{ end }}"{{ with .id }} id="{{ . }}"{{ end }}>
+    <div class="home-wrap">
+      {{- if eq .type "split" }}
+      <div class="split{{ if .flip }} is-flip{{ end }}">
+        <div class="home-head">
+          <h2>{{ .h }}</h2>
+          {{ with .p }}<p>{{ . | markdownify }}</p>{{ end }}
+          {{ with .points }}<ul class="home-points">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>{{ end }}
+          {{ partial "sec/more.html" (dict "more" .more "p" $p) }}
+        </div>
+        {{ if eq .img "ha" }}{{ partial "ha-draw.html" $page }}{{ else }}{{ partial "sec/img.html" (dict "src" .img "alt" .alt "class" "shot") }}{{ end }}
+      </div>
+      {{- else }}
+      {{- if .h }}
+      <div class="home-head">
+        <h2>{{ .h }}</h2>
+        {{ with .p }}<p>{{ . | markdownify }}</p>{{ end }}
+      </div>
+      {{- end }}
+      {{- if eq .type "rows" }}
+      <dl class="rows{{ with .cols }} rows-{{ . }}{{ end }}">
+        {{- range .items }}
+        <div><dt>{{ if .u }}<a href="{{ partial "u.html" (dict "u" .u "p" $p) | safeURL }}"{{ if hasPrefix .u "http" }} target="_blank" rel="noopener"{{ end }}>{{ .h }}</a>{{ else }}{{ .h }}{{ end }}</dt><dd>{{ .d | markdownify }}</dd></div>
+        {{- end }}
+      </dl>
+      {{- else if eq .type "cols" }}
+      <div class="inc-grid">
+        {{- range .cols }}<div><h3>{{ .h }}</h3><ul>{{ range .l }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>{{ end }}
+      </div>
+      {{- else if eq .type "table" }}
+      <div class="table-scroll" tabindex="0" role="region" aria-label="{{ .h }}"><table class="run-table wide-table">
+        <thead><tr>{{ range .th }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+        <tbody>{{ range .rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c | markdownify }}</th>{{ else }}<td>{{ $c | markdownify }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
+      </table></div>
+      {{ with .note }}<p class="sec-note">{{ . | markdownify }}</p>{{ end }}
+      {{- else if eq .type "steps" }}
+      <ol class="start-steps steps-{{ len .steps }}">
+        {{- range .steps }}
+        <li><h3>{{ .h }}</h3><p>{{ .d | markdownify }}</p>{{ with .u }}<a class="home-link" href="{{ partial "u.html" (dict "u" . "p" $p) | safeURL }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ end }}{{ with .a }}{{ . }}</a>{{ end }}</li>
+        {{- end }}
+      </ol>
+      {{- else if eq .type "layers" }}
+      {{ partial "layers.html" $page }}
+      {{- else if eq .type "wide" }}
+      {{ partial "sec/img.html" (dict "src" .img "alt" .alt "class" "shot sec-wide") }}
+      {{- else if eq .type "topo" }}
+      <div class="topo" role="group" aria-label="{{ .h }}">
+        <ul class="topo-row topo-up">{{ range .up }}<li><b>{{ .n }}</b><span>{{ .d }}</span></li>{{ end }}</ul>
+        <div class="topo-fw"><img src="/images/logo.svg" alt="" width="34" height="34"><b>{{ .fw.n }}</b><span>{{ .fw.d }}</span></div>
+        <ul class="topo-row topo-down">{{ range .down }}<li><b>{{ .n }}</b><span>{{ .d }}</span></li>{{ end }}</ul>
+      </div>
+      {{- else if eq .type "faq" }}
+      <div class="qa">
+        {{- range .items }}
+        <details><summary>{{ .q }}</summary><div>{{ .a | markdownify }}</div></details>
+        {{- end }}
+      </div>
+      {{- else if eq .type "files" }}
+      {{ partial "sec/files.html" (dict "lang" $page.Site.Language.Lang) }}
+      {{- else if eq .type "text" }}
+      <div class="sec-text">{{ .body | markdownify }}</div>
+      {{- end }}
+      {{ with .more }}<p class="sec-more">{{ partial "sec/more.html" (dict "more" . "p" $p) }}</p>{{ end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+  {{- with .Content }}
+  <section class="home-sec home-tint"><div class="home-wrap">{{ . }}</div></section>
+  {{- end }}
+</div>
+{{- $faq := slice }}
+{{- range .Params.sections }}{{ if eq .type "faq" }}{{ range .items }}{{ $faq = $faq | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" (.a | markdownify | plainify | htmlUnescape))) }}{{ end }}{{ end }}{{ end }}
+{{- with $faq }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" . | jsonify | safeJS }}</script>
+{{- end }}

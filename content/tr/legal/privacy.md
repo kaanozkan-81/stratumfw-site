@@ -24,7 +24,7 @@ Canlı panel demosu, bir demo örneğine karşı çalışır. Kişisel bilgi top
 - Yazılımımızın kullanıcılarından kişisel veri toplamıyoruz.
 
 ## Üçüncü taraf hizmetler
-Sitedeki bazı yazı tipleri **Google Fonts** üzerinden yüklenir. Bu sırada tarayıcınızın IP adresi Google'a iletilir.
+Sitedeki yazı tipleri kendi sunucumuzdan yüklenir. Bunlar için Google'a istek gönderilmez.
 
 ## Haklarınız
 GDPR ve KVKK kapsamında haklarınız vardır. İletişim: info@stratumfw.com

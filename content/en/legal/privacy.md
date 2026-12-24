@@ -48,9 +48,9 @@ To be explicit:
 
 ## Third-party services
 
-### Google Fonts
+### Fonts
 
-This website uses fonts served by Google Fonts. When you load a page, your browser requests font files from Google's servers. This means Google receives your IP address and browser details as part of that request. If you prefer to avoid this, you can block Google Fonts at the browser or network level; the site will fall back to system fonts.
+The fonts on this website are served from our own server. No request is sent to Google for them.
 
 ### Let's Encrypt
 

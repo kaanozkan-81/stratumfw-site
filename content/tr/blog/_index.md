@@ -1,4 +1,4 @@
 ---
 title: "Blog"
-lead: "Ağ güvenliği pratiği, teknik notlar ve sürüm duyuruları."
+lead: "Yeni özellikler, sürüm duyuruları ve ağ güvenliği üzerine yazılar."
 ---

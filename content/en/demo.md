@@ -1,27 +1,26 @@
 ---
 aliases: ["/try-me/"]
-title: "Stratum Firewall Live Demo — Try the FreeBSD Firewall Web UI Online"
-description: "Explore a live FreeBSD 15.1 Stratum Firewall appliance right in your browser with zero installation — inspect pf rules, Suricata IPS, DNSBL reports, Multi-WAN policy routing, and WireGuard VPN."
-lead: "Experience the real Stratum FW management interface running on a live FreeBSD 15.1 virtual appliance directly in your browser — no download or installation required."
-full_width: true
-seo_title: "FreeBSD Firewall Live Browser Demo — Try Stratum Firewall Online"
+title: "Live demo"
+h1: "Walk through the panel without installing it"
+seo_title: "Stratum FW Live Demo: Try the Firewall in Your Browser"
+description: "Explore the Stratum FW panel in your browser. No installation or registration, the user name and password are already filled in."
+lead: "The demo is a real Stratum FW panel. It is read-only, so you can open any page you like."
+actions:
+  - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
+hero_img: "home/dashboard-960.webp"
+hero_alt: "Stratum FW Control center"
+sections:
+  - type: rows
+    h: "Sign-in"
+    items:
+      - { h: "User name: demo", d: "Filled in for you on the sign-in screen." }
+      - { h: "Password: Stratum2026", d: "Filled in for you on the sign-in screen." }
+  - type: rows
+    tone: tint
+    h: "Where to start?"
+    items:
+      - { h: "Dashboard", d: "The general state of the firewall.", u: "/manual/dashboard/" }
+      - { h: "Firewall > Rules", d: "How rules are written.", u: "/manual/firewall-rules/" }
+      - { h: "Security", d: "The layers of protection.", u: "/product/security-guard/" }
+      - { h: "Log & Monitor > Traffic Log", d: "Connection records and the world map.", u: "/manual/log-monitor-traffic-log/" }
 ---
-<div class="download-layout">
-<section class="download-hero">
-<div class="download-hero-left">
-<span class="eyebrow">Interactive Sandbox · FreeBSD 15.1</span>
-<h2>Stratum FW Live Demo</h2>
-<p>Connect directly to a live, isolated Stratum Firewall virtual appliance. Inspect kernel-level <code>pf</code> rules, Port Forward &amp; Outbound NAT, Virtual IPs (VIPs), Country (GeoIP) aliases, OpenVPN &amp; WireGuard, and dual-engine Suricata IPS/IDS in read-only sandbox mode.</p>
-<div style="margin:24px 0;display:flex;gap:12px;flex-wrap:wrap;">
-<a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="btn btn-primary">Launch Live Demo (demo.stratumfw.com)</a>
-<a href="/download/" class="btn btn-secondary">Download VGA ISO / Serial IMG</a>
-</div>
-<div class="download-meta">
-<div class="download-meta-item"><span class="download-meta-label">Username</span><span class="download-meta-value"><code>demo</code> (Auto-filled)</span></div>
-<div class="download-meta-item"><span class="download-meta-label">Password</span><span class="download-meta-value"><code>Stratum2026</code> (Auto-filled)</span></div>
-<div class="download-meta-item"><span class="download-meta-label">System</span><span class="download-meta-value">FreeBSD 15.1</span></div>
-<div class="download-meta-item"><span class="download-meta-label">Mode</span><span class="download-meta-value">Read-Only CoW Sandbox</span></div>
-</div>
-</div>
-</section>
-</div>

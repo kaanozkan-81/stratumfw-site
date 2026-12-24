@@ -1,0 +1,2 @@
+{{- $p := .p -}}
+{{- range $i, $m := .more }}{{ if $i }} {{ end }}<a class="home-link" href="{{ partial "u.html" (dict "u" $m.u "p" $p) | safeURL }}"{{ if hasPrefix $m.u "http" }} target="_blank" rel="noopener"{{ end }}>{{ $m.t }}</a>{{ end -}}

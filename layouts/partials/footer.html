@@ -14,6 +14,7 @@
         {{ else }}
         <p>Firewall running on FreeBSD 15.1. Our servers run on <a href="/plusclouds/">PlusClouds</a> infrastructure.</p>
         {{ end }}
+        <p class="sfw-footer-contact"><a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a><br><a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></p>
       </div>
 
       <div class="sfw-footer-col">

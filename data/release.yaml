@@ -1,0 +1,7 @@
+# Download page: change these lines when a new installer or version is published.
+current: "0.55.14"
+installer: "0.39.5"
+installer_date: "2026-11-26"
+base: "https://update.stratumfw.com/packages/"
+iso: { size: "1,3 GB", size_en: "1.3 GB", sha256: "bdfb1f84411570c8ae527a86cb4ed8eb5130bc7a4880e8f1c261da46eb35c9a2" }
+img: { size: "1,5 GB", size_en: "1.5 GB", sha256: "6aa0531e087c31c780fd3f695c4b82302bc85a4a8da8432fee06a87243284b54" }

@@ -54,4 +54,4 @@ Day-to-day operational polish received equal focus across this release series:
 
 ## Download or Explore the Live Demo
 
-Fresh offline installers (`.iso` for VGA consoles/hypervisors and `.img` for `115200 8N1` headless serial appliances) are ready on the [Download page](/download/), while existing deployments can upgrade in place from **System -> Firmware** with automatic ZFS Boot Environment rollback protection. You can also explore the interface right now in your browser via the [Interactive Live Demo](https://demo.stratumfw.com) or review full architecture specs on the [Features page](/product/features/#s2s-vpn).
+Fresh offline installers (`.iso` for VGA consoles/hypervisors and `.img` for `115200 8N1` headless serial appliances) are ready on the [Download page](/download/), while existing deployments can upgrade in place from **System -> Firmware** with automatic ZFS Boot Environment rollback protection. You can also explore the interface right now in your browser via the [Interactive Live Demo](https://demo.stratumfw.com) or review full architecture specs on the [Features page](/product/features/#vpn).

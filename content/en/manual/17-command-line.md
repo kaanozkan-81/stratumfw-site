@@ -6,6 +6,8 @@ weight: 570
 chapter_num: "17"
 url: "/manual/command-line/"
 aliases:
+  - "/resources/documentation/command-line/"
+  - "/resources/documentation/file-paths/"
   - "/manual/11-02-command-line/"
 translationKey: "manual-11-02-command-line"
 ---

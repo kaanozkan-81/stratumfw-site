@@ -5,6 +5,8 @@ description: "Stratum FW üzerinde hangi VPN seçilmeli: OpenVPN, WireGuard, Wir
 weight: 310
 chapter_num: "09"
 url: "/tr/manual/vpn/"
+aliases:
+  - "/tr/resources/documentation/vpn/"
 translationKey: "manual-vpn"
 ---
 

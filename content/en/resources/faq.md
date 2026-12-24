@@ -1,58 +1,40 @@
 ---
 title: "FAQ"
-description: "Frequently asked questions about Stratum Firewall, OPNsense & OpenVPN migration, Suricata IPS, GeoIP filtering, ZFS boot environments, and installers."
-lead: "Answers to the most common questions about Stratum Firewall, OPNsense migration, security features, updates, and deployment."
-full_width: true
+h1: "Frequently asked questions"
+seo_title: "Stratum FW Frequently Asked Questions"
+description: "Is Stratum FW free, what hardware does it run on, how do you move from OPNsense, how do updates work and how do you get support?"
+lead: "If your question is not answered here, write to [info@stratumfw.com](mailto:info@stratumfw.com)."
+sections:
+  - type: faq
+    h: "Price and support"
+    items:
+      - { q: "Does Stratum FW cost anything?", a: "No. It is free to use. There is no subscription, licence key, user limit or paid feature." }
+      - { q: "Do you offer paid services?", a: "Yes, they are optional. You can hire us for installation, migration and monthly or yearly maintenance. You do not need a service to use the product." }
+      - { q: "Who provides support?", a: "The people who build the product. Reach us by the phone or e-mail on the [contact page](/company/contact/)." }
+      - { q: "What language is the panel in?", a: "The panel is in English. The [user manual](/manual/) is available in English and Turkish. AI Assistant replies in the language you write in." }
+  - type: faq
+    tone: tint
+    h: "Installation and hardware"
+    items:
+      - { q: "Can I see it without installing?", a: "Yes. The [live demo](https://demo.stratumfw.com) opens in your browser." }
+      - { q: "What hardware do I need?", a: "A device with a 64-bit x86 processor, at least 2 GB of memory and an 8 GB disk. We recommend 4 GB of memory for DNS lists and Web Filter, and 8 GB or more for Intrusion Detection. See [Hardware](/product/hardware/)." }
+      - { q: "Does it run in a virtual machine?", a: "Yes: Proxmox, KVM, VMware ESXi, Hyper-V and VirtualBox." }
+      - { q: "Should I download the ISO or the IMG?", a: "The ISO for a virtual machine, the IMG for a USB stick. Both install the same system and work with a screen or over the console port." }
+      - { q: "Can I bring my OPNsense settings?", a: "Yes. Interfaces, rules, aliases, NAT, DHCP, DNS and, if you like, OpenVPN are imported. IPsec, WireGuard, the captive portal and plugins are set up again. [Migration guide](/manual/migrating-from-opnsense/)" }
+  - type: faq
+    h: "Security and VPN"
+    items:
+      - { q: "Are the security features on after installation?", a: "No, they all come switched off. Turn on what you need, watch it for a few days, then move on to the next. [Recommended order](/manual/security/)" }
+      - { q: "Does it open encrypted HTTPS traffic?", a: "Web Filter and DNS Security do not. They only look at the name of the site. Download Control does open the HTTPS connection to inspect downloads, and only on computers where you installed its certificate and set the proxy. Banks and government sites stay on the never-opened list. [Download Control](/manual/firewall-download-control/)" }
+      - { q: "Can I build a tunnel with another brand of firewall?", a: "Yes, with IPsec: FortiGate, MikroTik, Cisco and others. [IPsec chapter](/manual/vpn-ipsec/)" }
+      - { q: "The filters stop my TV from working. What should I do?", a: "Add it to [Trusted Devices](/manual/security-trusted-devices/). It then reaches the internet without passing through the security filters." }
+      - { q: "Is IPv6 supported?", a: "For now only on the main internet line and for the firewall itself. Devices on the internal networks do not get IPv6 in this version." }
+  - type: faq
+    tone: tint
+    h: "Redundancy, updates and records"
+    items:
+      - { q: "What happens if the device breaks down?", a: "If you set up High Availability with two devices, the standby takes over within seconds. With a single device, load your encrypted backup on a new one and carry on." }
+      - { q: "Do updates install themselves?", a: "No. The panel checks for a new version every night and tells you. You choose the time." }
+      - { q: "Can I go back if an update causes trouble?", a: "Yes. A copy of the system is made before every update. Pick it from the list to return to it." }
+      - { q: "Where do my traffic records go?", a: "They stay on the disk of your own firewall. You can send them to your own syslog server." }
 ---
-<div class="faq-sections">
-
-<section class="faq-section">
-  <h2>General &amp; Platform</h2>
-  <div class="faq">
-    <details><summary>What is Stratum Firewall?</summary><div class="faq-body">Stratum Firewall (Stratum FW) is a self-hosted Network Security Operating System built on <strong>FreeBSD 15.1-RELEASE</strong> and the native <code>pf</code> packet filter, managed through a fast, asynchronous <strong>Python 3.12 / FastAPI</strong> web interface and REST API.</div></details>
-    <details><summary>Can I try Stratum Firewall online before installing it?</summary><div class="faq-body">Yes! You can explore a real FreeBSD 15.1 virtual appliance running Stratum FW directly in your browser via our <a href="https://demo.stratumfw.com" target="_blank" rel="noopener">Live Demo (demo.stratumfw.com)</a> in read-only sandbox mode (credentials <code>demo</code> / <code>Stratum2026</code> are auto-filled on the sign-in screen).</div></details>
-    <details><summary>Why did you choose FreeBSD 15.1 instead of Linux?</summary><div class="faq-body">FreeBSD is engineered as a cohesive operating system rather than a patchwork of disparate components. Its battle-tested network stack, native <code>pf</code> firewall, high-speed <code>netmap</code> packet I/O, and built-in <strong>ZFS</strong> boot environments provide rock-solid predictability for network appliances.</div></details>
-    <details><summary>Are there user limits, subscriptions, or telemetry?</summary><div class="faq-body">No. There are zero per-user fees, device limits, or mandatory subscriptions, and Stratum FW sends zero telemetry or analytics. It can run completely air-gapped using signed offline update packages (<code>.sfu</code>).</div></details>
-  </div>
-</section>
-
-<section class="faq-section">
-  <h2>OPNsense Migration, Architecture &amp; Updates</h2>
-  <div class="faq">
-    <details><summary>Can I migrate my existing OPNsense configuration and OpenVPN users?</summary><div class="faq-body">Yes. Under <strong>System &gt; Backup &gt; Import from OPNsense</strong>, upload your OPNsense <code>config.xml</code> to map hardware ports and convert interfaces, VLANs, nested aliases, firewall &amp; NAT rules, DHCP reservations, and DNS overrides. Enabling <em>"Also import OpenVPN"</em> transfers your CA, server &amp; user certificates, <code>tls-crypt</code>/<code>tls-auth</code> keys, and VPN user password hashes (including PHP <code>$2y$</code> bcrypt and <code>argon2id</code>) so existing client <code>.ovpn</code> profiles connect unchanged.</div></details>
-    <details><summary>What are "Declarative Configuration" and the "Safe-Apply" workflow?</summary><div class="faq-body">All settings reside in a single auditable <code>config.json</code> source of truth that generates <code>pf.conf</code>, Unbound, dnsmasq, Suricata, OpenVPN, and WireGuard configs cleanly. Every change is pre-checked (<code>pfctl -n</code>, etc.) and applied with a <strong>120-second confirmation timer</strong>—if a rule cuts off your remote session, Stratum automatically rolls back to the previous working state.</div></details>
-    <details><summary>How do system updates and ZFS Boot Environments work?</summary><div class="faq-body">Appliances update directly from our signed update server (<strong>System &gt; Update</strong>) or via offline <code>.sfu</code> files. Before applying any update, Stratum automatically snapshots the system into a new <strong>ZFS Boot Environment</strong>, allowing instant rollback at boot time if needed.</div></details>
-    <details><summary>Does Stratum support Role-Based Access Control (RBAC) and API automation?</summary><div class="faq-body">Yes. Stratum provides <strong>Administrator</strong>, <strong>Operator</strong>, <strong>Read-Only</strong>, and <strong>VPN-only</strong> user roles, and its API-first FastAPI backend lets you automate configurations with Ansible, Terraform, or Python scripts.</div></details>
-  </div>
-</section>
-
-<section class="faq-section">
-  <h2>Security, VPN &amp; Networking Capabilities</h2>
-  <div class="faq">
-    <details><summary>How does per-interface Suricata IPS/IDS work?</summary><div class="faq-body">Under <strong>Services &gt; Intrusion Detection</strong>, each interface can independently run in <strong>Watch (IDS)</strong> or inline <strong>Block (IPS)</strong> mode. When mixed across interfaces, Stratum supervises dedicated <code>netmap</code> (blocking) and <code>pcap</code> (watch-only) Suricata processes and reloads rule category updates live via FreeBSD <code>SIGUSR2</code> without dropping traffic.</div></details>
-    <details><summary>Do GeoIP country blocking, DNSBL, and IP blocklists require paid API keys?</summary><div class="faq-body">No—everything works out of the box with zero license keys. Stratum includes weekly <strong>Country (GeoIP) aliases</strong> pulled directly from all five Regional Internet Registries (ARIN, RIPE NCC, APNIC, LACNIC, AFRINIC), CDN-friendly <strong>Hostname aliases</strong>, 63 hourly-updated IPv4 threat feeds in <code>pf</code> tables, and Unbound RPZ <strong>DNSBL sinkholing</strong>.</div></details>
-    <details><summary>Do you support WireGuard, Multi-WAN OpenVPN, Virtual IPs (VIPs), and Static Routes?</summary><div class="faq-body">Yes. Stratum supports kernel-native <strong>WireGuard (<code>if_wg</code>)</strong> with instant QR/config generation, <strong>OpenVPN</strong> with multi-WAN <code>multihome</code> reply routing and Windows <code>block-outside-dns</code>, <strong>Multi-WAN failover</strong>, <strong>Virtual IPs (VIPs)</strong> for routed public subnets (<code>/29</code>, etc.) with NAT reflection, and <strong>Static Routes</strong> reconciled cleanly via <code>stratum-netextra</code>.</div></details>
-    <details><summary>What built-in diagnostic tools are included?</summary><div class="faq-body">Stratum includes downloadable Wireshark <strong>Packet Capture (<code>.pcap</code>)</strong> with smart filters, an <strong>ARP Table</strong> with randomized mobile MAC indicators and one-click <strong>Wake-on-LAN</strong>, live firewall rule hit counters, and a <strong>Remote-Safe Factory Reset</strong> that preserves active physical NIC assignments so remote appliances stay reachable.</div></details>
-  </div>
-</section>
-
-<section class="faq-section">
-  <h2>Installers &amp; Support</h2>
-  <div class="faq">
-    <details><summary>Which installer images are available?</summary><div class="faq-body">Stratum FW (FreeBSD 15.1 amd64) ships with both a bootable <strong>VGA ISO (<code>.iso</code>)</strong> for standard displays and virtual machines (Proxmox, VMware, KVM) and a raw <strong>Serial Console USB (<code>.img</code>)</strong> disk image for headless hardware appliances on the <a href="/download/">Download</a> page.</div></details>
-    <details><summary>How do I get help or report a bug?</summary><div class="faq-body">Reach us directly at <a href="mailto:info@stratumfw.com">info@stratumfw.com</a> or open an issue on <a href="https://github.com/kaanozkan-81/stratum-panel/issues" target="_blank" rel="noopener">GitHub Issues</a>.</div></details>
-    <!-- STRATUM-V0300-FAQ-START -->
-    <details><summary>Does Stratum Firewall support Two-Factor Authentication (2FA) for admin sign-in?</summary><div class="faq-body">Yes. Every panel account can enable <strong>TOTP two-factor sign-in</strong> under <strong>My Account</strong> using <em>Google Authenticator</em>, <em>Microsoft Authenticator</em>, <em>1Password</em>, <em>Bitwarden</em>, or any standard authenticator app. The QR code is drawn locally in the browser from a bundled library so your TOTP secret never leaves the firewall. Setup generates <strong>10 one-time recovery codes</strong>, enforces single-use code replay protection, and allows administrators (or physical/serial console access via <code>stratum-menu</code>) to reset 2FA if a phone is lost.</div></details>
-    <details><summary>Can I prevent users from bypassing DNS blocklists and the Web Filter with hardcoded DNS?</summary><div class="faq-body">Yes. Enable <strong>Services &rarr; DNS Resolver &rarr; Force DNS through the firewall</strong> on your chosen LAN, Guest, or VLAN interfaces. Any device querying an external resolver like <code>8.8.8.8</code> or <code>1.1.1.1</code> is transparently redirected to Stratum&rsquo;s local resolver, and <strong>DNS over TLS (<code>TCP 853</code>)</strong> is blocked on those networks. If you run <strong>Active Directory</strong>, add your domain controllers to the <strong>Exception alias</strong> so internal AD lookups bypass redirection, and Force DNS records zero browsing history on its own.</div></details>
-    <details><summary>Does Multi-WAN work with dynamic DHCP backup connections like 4G/5G LTE, Cable, or Starlink?</summary><div class="faq-body">Yes. Secondary and tertiary WAN interfaces (<code>WAN2</code>, <code>WAN3</code>) support <strong>DHCP</strong> alongside Static IPv4 and PPPoE. An additional DHCP WAN never hijacks your default route or system DNS servers&mdash;failover stays governed by the 1-second gateway monitor, and whenever the backup ISP changes your lease gateway, <code>stratum-pfrefresh</code> updates failover, <code>reply-to</code>, and Policy Routing rules within seconds without needing an Apply.</div></details>
-    <!-- STRATUM-V0300-FAQ-END -->
-  </div>
-</section>
-
-</div>
-
-<div style="text-align:center; margin-top:64px;">
-  <h3 style="font-family:var(--font-display); font-size:22px; margin-bottom:12px;">Still have questions?</h3>
-  <p style="color:var(--ash); margin-bottom:24px;">Reach out — we'd rather answer them than have you guess.</p>
-  <a href="/company/contact/" class="btn btn-primary">Contact us</a>
-</div>

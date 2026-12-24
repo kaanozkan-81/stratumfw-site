@@ -1,20 +1,9 @@
 {{ define "main" }}
+{{ if .Params.sections }}{{ partial "page.html" . }}{{ else }}
 
 <section class="page-header">
   <div class="wrap">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="{{ if eq .Site.Language.Lang "tr" }}/tr/{{ else }}/{{ end }}">{{ if eq .Site.Language.Lang "tr" }}Ana Sayfa{{ else }}Home{{ end }}</a>
-      {{ range .Ancestors.Reverse }}
-        {{ if not .IsHome }}
-          <span class="sep">/</span>
-          <a href="{{ .Permalink }}">{{ .Title }}</a>
-        {{ end }}
-      {{ end }}
-      {{ if not .IsHome }}
-        <span class="sep">/</span>
-        <span>{{ .Title }}</span>
-      {{ end }}
-    </nav>
+    {{ partial "crumbs.html" . }}
     <h1>{{ .Title }}</h1>
     {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
   </div>
@@ -30,7 +19,7 @@
           <a href="{{ .Permalink }}" class="card">
             <h3>{{ .Title }}</h3>
             {{ with .Params.lead }}<p>{{ . }}</p>{{ end }}
-            <span class="card-link">Read more →</span>
+            <span class="card-link">{{ if eq $.Site.Language.Lang "tr" }}Sayfayı açın{{ else }}Open page{{ end }}</span>
           </a>
         {{ end }}
       </div>
@@ -38,4 +27,5 @@
   </div>
 </section>
 
+{{ end }}
 {{ end }}

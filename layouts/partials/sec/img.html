@@ -1,0 +1,3 @@
+{{- $f := printf "static/images/%s" .src -}}
+{{- $c := imageConfig $f -}}
+<img class="{{ .class }}" src="/images/{{ .src }}" width="{{ $c.Width }}" height="{{ $c.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>

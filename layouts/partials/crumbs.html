@@ -1,0 +1,8 @@
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+<nav class="breadcrumbs" aria-label="{{ if $tr }}Sayfa yolu{{ else }}Breadcrumb{{ end }}">
+  <a href="{{ if $tr }}/tr/{{ else }}/{{ end }}">{{ if $tr }}Ana sayfa{{ else }}Home{{ end }}</a>
+  {{- range .Ancestors.Reverse }}{{ if not .IsHome }}
+  <span class="sep">/</span> <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{- end }}{{ end }}
+  <span class="sep">/</span> <span aria-current="page">{{ .Title }}</span>
+</nav>

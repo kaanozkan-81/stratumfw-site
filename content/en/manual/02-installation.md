@@ -6,6 +6,9 @@ weight: 20
 chapter_num: "02"
 url: "/manual/installation/"
 aliases:
+  - "/resources/documentation/building-from-source/"
+  - "/resources/documentation/initial-configuration/"
+  - "/resources/documentation/installation/"
   - "/manual/01-installation/"
   - "/manual/03-installation/"
   - "/manual/initial-configuration/"

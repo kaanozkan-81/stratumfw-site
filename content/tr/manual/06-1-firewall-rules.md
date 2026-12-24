@@ -6,6 +6,8 @@ weight: 100
 chapter_num: "06.1"
 url: "/tr/manual/firewall-rules/"
 aliases:
+  - "/tr/resources/documentation/firewall-rules/"
+  - "/tr/resources/documentation/pf-rules/"
   - "/tr/manual/06-01-firewall-rules/"
 translationKey: "manual-06-01-firewall-rules"
 ---
