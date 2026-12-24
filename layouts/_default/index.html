@@ -136,7 +136,7 @@
         </li>
         {{- end }}
       </ol>
-      <p class="start-foot"><span>{{ $d.start.ver }}</span> <span>{{ $d.start.mail }} <a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a>, <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
+      <p class="start-foot"><span>{{ $r := .Site.Data.release }}{{ if eq .Site.Language.Lang "tr" }}Güncel sürüm {{ $r.current }}. {{ if eq $r.current $r.installer }}Kurulum dosyaları da bu sürümdür.{{ else }}Kurulum dosyası {{ $r.installer }} sürümüdür, kurulumdan sonra panelden güncellenir.{{ end }}{{ else }}The current version is {{ $r.current }}. {{ if eq $r.current $r.installer }}The installer is the same version.{{ else }}The installer is {{ $r.installer }}; you update it from the panel after installing.{{ end }}{{ end }}</span> <span>{{ $d.start.mail }} <a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a>, <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
     </div>
   </section>
 

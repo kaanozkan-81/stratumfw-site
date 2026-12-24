@@ -1,7 +1,8 @@
-# Download page: change these lines when a new installer or version is published.
+# Download page and home page: change these lines when a new installer or version is published.
+# When current and installer are the same, the pages say so; otherwise they tell visitors to update after installing.
 current: "0.55.14"
-installer: "0.39.5"
-installer_date: "2026-11-26"
+installer: "0.55.14"
+installer_date: "2026-12-24"
 base: "https://update.stratumfw.com/packages/"
-iso: { size: "1,3 GB", size_en: "1.3 GB", sha256: "bdfb1f84411570c8ae527a86cb4ed8eb5130bc7a4880e8f1c261da46eb35c9a2" }
-img: { size: "1,5 GB", size_en: "1.5 GB", sha256: "6aa0531e087c31c780fd3f695c4b82302bc85a4a8da8432fee06a87243284b54" }
+iso: { size: "1,4 GB", size_en: "1.4 GB", sha256: "9158387e2c11809c68cfe36b1fa4374b90582c41556e9ac2042dd123d35a8ede" }
+img: { size: "1,6 GB", size_en: "1.6 GB", sha256: "73baf46d2a372f080af5aa82f6bdc352a0f7ae308d00e0a2cdc94d0bd6df510e" }

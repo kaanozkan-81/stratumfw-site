@@ -85,5 +85,4 @@ start:
     - { h: "Look before you install", d: "The live demo opens in your browser and shows the panel's real screens.", a: "Open the live demo", u: "https://demo.stratumfw.com" }
     - { h: "Install or migrate", d: "Install from the ISO or IMG. If you use OPNsense, import your settings from its config.xml file.", a: "Download page", u: "/download/", a2: "Migrating from OPNsense", u2: "/manual/migrating-from-opnsense/" }
     - { h: "Leave the upkeep to us", d: "Write to us about installation, migration and monthly or yearly maintenance. We agree the scope with you.", a: "Contact us", u: "/company/contact/" }
-  ver: "The current version is 0.55.14. The installer is 0.39.5; you update it from the panel after installing."
   mail: "A question?"

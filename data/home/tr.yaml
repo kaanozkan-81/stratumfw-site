@@ -85,5 +85,4 @@ start:
     - { h: "Kurmadan bakın", d: "Canlı demo tarayıcınızda açılır, panelin gerçek ekranlarında gezersiniz.", a: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
     - { h: "Kurun veya geçiş yapın", d: "ISO ya da IMG ile kurun. OPNsense kullanıyorsanız ayarlarınızı config.xml dosyasından içe aktarın.", a: "İndirme sayfası", u: "/download/", a2: "OPNsense'ten geçiş", u2: "/manual/migrating-from-opnsense/" }
     - { h: "Bakımını bize bırakın", d: "Kurulum, geçiş ve aylık veya yıllık bakım için bize yazın. Kapsamı ağınıza göre birlikte belirleriz.", a: "İletişime geçin", u: "/company/contact/" }
-  ver: "Güncel sürüm 0.55.14. Kurulum dosyası 0.39.5 sürümüdür, kurulumdan sonra panelden güncellenir."
   mail: "Sorunuz mu var?"
