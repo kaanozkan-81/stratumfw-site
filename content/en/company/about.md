@@ -1,52 +1,29 @@
 ---
-title: "About the Founder"
-lead: "Built by an engineer who has spent two decades in the trenches of enterprise infrastructure."
+title: "About"
+h1: "A firewall by an engineer who ran networks for years"
+seo_title: "About: Kaan Özkan and Stratum FW"
+description: "Stratum FW is developed by Kaan Özkan, who has run networks and systems since 2004. Why he started and how we work."
+lead: "Stratum FW is developed by Kaan Özkan. Since 2004 he has built and run network and server infrastructure for hotels and in the cloud."
+actions:
+  - { t: "Contact us", u: "/company/contact/" }
+  - { t: "LinkedIn", u: "https://www.linkedin.com/in/kaan-özkan-462b03146" }
+sections:
+  - type: rows
+    h: "How did we get here?"
+    items:
+      - { h: "Systems engineering", d: "Large systems and hybrid networks at Fener Technology." }
+      - { h: "IT management in hotels", d: "Networks that have to work around the clock, at Maritim and Adalya Elite resorts." }
+      - { h: "Ethno Hotels", d: "A server room built from scratch, an 8-node Proxmox cluster and a 10G backbone carrying more than 1,500 Wi-Fi access points." }
+      - { h: "Stratum FW", d: "The idea of bringing security layers built with open source tools into one panel that is easier to manage." }
+  - type: text
+    tone: tint
+    h: "Why another firewall?"
+    body: "At Ethno Hotels, security was built with open source tools such as pfSense, pfBlockerNG and Suricata, and it did its job. Over time these tools grew heavier, licensing models changed and users were steered towards subscriptions.\n\nStratum FW began with the wish for something leaner: a firewall on the solid base of FreeBSD and pf that gathers every layer of protection in one panel and asks for no subscription."
+  - type: rows
+    h: "How do we work?"
+    items:
+      - { h: "Free to use", d: "No feature is unlocked by payment. We work separately with organisations that want installation, migration and maintenance." }
+      - { h: "Requests from the field", d: "High Availability, Traffic Log and Anti Virus came from customers and dealers who tried the product in the field." }
+      - { h: "We write down the limits", d: "If a feature is missing or has a condition, the manual and this site say so." }
+      - { h: "Infrastructure", d: "Our servers run on PlusClouds.", u: "/plusclouds/" }
 ---
-
-## The journey since 2004
-
-My name is **Kaan Özkan**, and I have been in the IT industry since 2004. Over the last 22 years, I have designed, built, and managed some of the most demanding network and infrastructure environments in the hospitality and cloud sectors.
-
-My career started in system engineering, managing large-scale systems and hybrid networks at Fener Technology. I then spent years as an IT Manager for major resort chains like Maritim and Adalya Elite, where I learned how to keep critical networks running flawlessly under immense pressure.
-
-## The "Zero-Cost Security" Revolution
-
-The turning point came at **Ethno Hotels**. As IT Manager, I built a 48RU Tier-3 data center from scratch, deployed an 8-node Proxmox cluster with 50TB of Ceph storage, and architected a 10G spine-leaf campus network with over 1,500 Wi-Fi access points.
-
-But my biggest challenge was security. Instead of paying hundreds of thousands of Turkish Liras to commercial vendors, I built a **zero-cost security stack** using pfSense, pfBlockerNG, and Suricata. We successfully blocked over 600,000 malicious domains and achieved deep packet inspection — saving the company a quarter of a million TL annually.
-
-This experience changed my perspective forever: **Enterprise-grade security shouldn't require an enterprise-grade budget.**
-
-## Why Stratum FW exists
-
-I realized that the open-source tools I relied on (like pfSense) were becoming bloated, licensing was changing, and the community was being pushed toward expensive cloud subscriptions. 
-
-I wanted to see if I could build something leaner. Something built on the rock-solid foundation of **FreeBSD and pf**, with a modern, API-driven panel. A system that could run on a 10-year-old Intel Atom processor and still deliver 10G of throughput without breaking a sweat.
-
-**Stratum FW is the result of that vision.** It is the platform I always wanted to use.
-
-## Let's connect
-
-If you share this passion for open-source infrastructure, or if you just want to talk about network engineering, Proxmox, or pfSense migrations, feel free to reach out.
-
-<div class="card-grid grid-2" style="margin-top:32px;">
-  <div class="card">
-    <h3>LinkedIn</h3>
-    <p>Let's connect professionally and discuss enterprise infrastructure.</p>
-    <a href="https://www.linkedin.com/in/kaan-özkan-462b03146" class="card-link" target="_blank" rel="noopener">Connect on LinkedIn →</a>
-  </div>
-  <div class="card">
-    <h3>Contact</h3>
-    <p>For support, feedback, or general inquiries.</p>
-    <p class="mono" style="font-size:13px; margin-bottom:12px;">k.ozkan@ethnohotels.com<br>support@stratumfw.com</p>
-  </div>
-</div>
-
-<div class="stats" style="margin-top:32px; border:1px solid var(--line); border-radius:14px;">
-  <div class="wrap">
-    <div class="stat"><b>2004</b><span>In the IT Industry</span></div>
-    <div class="stat"><b>22+</b><span>Years of Experience</span></div>
-    <div class="stat"><b>600K+</b><span>Domains Blocked (pfSense)</span></div>
-    <div class="stat"><b>100%</b><span>Open Source Passion</span></div>
-  </div>
-</div>

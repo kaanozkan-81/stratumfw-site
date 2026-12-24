@@ -1,0 +1,20 @@
+{{- $p := cond (eq .Site.Language.Lang "tr") "/tr" "" -}}
+{{- $l := (index .Site.Data.home .Site.Language.Lang).layers -}}
+<div class="layers" data-layers>
+  <div class="layers-list" role="tablist" aria-orientation="vertical" aria-label="{{ $l.title }}">
+    {{- range $i, $x := $l.items }}
+    <button type="button" role="tab" id="tab-{{ $x.id }}" aria-controls="pane-{{ $x.id }}" aria-selected="{{ if eq $i 1 }}true{{ else }}false{{ end }}"{{ if ne $i 1 }} tabindex="-1"{{ end }}>{{ $x.name }}</button>
+    {{- end }}
+  </div>
+  <div class="layers-panes">
+    {{- range $i, $x := $l.items }}
+    <div role="tabpanel" id="pane-{{ $x.id }}" aria-labelledby="tab-{{ $x.id }}"{{ if ne $i 1 }} hidden{{ end }}>
+      <div class="layers-text">
+        <h3>{{ $x.name }}</h3>
+        <p>{{ $x.d }} <a href="{{ $p }}{{ $x.url }}">{{ $l.more }}</a></p>
+      </div>
+      <img src="/images/home/{{ $x.id }}.webp" width="1520" height="1000" alt="Stratum FW: {{ $x.name }}" loading="lazy">
+    </div>
+    {{- end }}
+  </div>
+</div>

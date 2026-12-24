@@ -27,7 +27,7 @@ Yönetici ve operatör hesapları artık **Hesabım (`My Account`)** ekranından
 
 ### 3. İkinci ve Üçüncü WAN Hatlarında Dinamik DHCP
 
-Yedek hat olarak bağlanan 4G/5G LTE modemler, kablo internet veya uydu terminalleri artık statik IP gerektirmeden doğrudan **DHCP** ile adres alabilir ([Çoklu WAN Rehberi](https://stratumfw.com/tr/resources/documentation/multi-wan/)):
+Yedek hat olarak bağlanan 4G/5G LTE modemler, kablo internet veya uydu terminalleri artık statik IP gerektirmeden doğrudan **DHCP** ile adres alabilir ([Çoklu WAN Rehberi](https://stratumfw.com/tr/manual/interfaces-gateways/)):
 
 * **Ana Rota Koruması:** Ek DHCP WAN hattı varsayılan rotayı veya sistem DNS ayarlarını kendiliğinden değiştirmez; hat geçiş kararı her zaman 1 saniyelik Ağ Geçidi İzleyicisi'nde kalır.
 * **Uygula Gerektirmeyen Dinamik Ağ Geçidi Takibi:** Operatör yeni bir DHCP ağ geçidi atadığında yedekleme (`failover`), dönüş trafiği (`reply-to`) ve kural bazlı politika yönlendirmesi saniyeler içinde otomatik güncellenir.

@@ -1,0 +1,2 @@
+{{- /* {{ partial "u.html" (dict "u" "/manual/" "p" $p) }}: adds the language prefix to site links */ -}}
+{{- if or (hasPrefix .u "http") (hasPrefix .u "mailto:") (hasPrefix .u "tel:") (hasPrefix .u "#") (hasPrefix .u "/docs/") -}}{{ .u }}{{- else -}}{{ .p }}{{ .u }}{{- end -}}

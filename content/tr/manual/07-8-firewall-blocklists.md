@@ -6,6 +6,7 @@ weight: 240
 chapter_num: "07.8"
 url: "/tr/manual/firewall-blocklists/"
 aliases:
+  - "/tr/resources/documentation/blocklists/"
   - "/tr/manual/06-05-firewall-blocklists/"
 translationKey: "manual-06-05-firewall-blocklists"
 ---

@@ -1,0 +1,10 @@
+{{- $ha := (index .Site.Data.home .Site.Language.Lang).ha -}}
+<svg class="ha-draw" viewBox="0 0 560 420" role="img" aria-label="{{ $ha.aria }}">
+  <g class="ha-net"><rect x="180" y="8" width="200" height="52" rx="4"/><text x="280" y="40" text-anchor="middle">{{ $ha.net }}</text></g>
+  <g class="ha-net"><rect x="180" y="360" width="200" height="52" rx="4"/><text x="280" y="392" text-anchor="middle">{{ $ha.lan }}</text></g>
+  <path class="ha-live" d="M250 60 V100 H130 V150"/><path class="ha-live" d="M130 270 V320 H250 V360"/>
+  <path class="ha-idle" d="M310 60 V100 H430 V150"/><path class="ha-idle" d="M430 270 V320 H310 V360"/>
+  <path class="ha-sync" d="M236 210 H324"/><text class="ha-small" x="280" y="198" text-anchor="middle">{{ $ha.sync }}</text>
+  <g class="ha-dev is-live"><rect x="24" y="150" width="212" height="120" rx="6"/><text x="46" y="190">{{ $ha.a }}</text><circle cx="52" cy="232" r="6"/><text class="ha-state" x="68" y="238">{{ $ha.as }}</text></g>
+  <g class="ha-dev"><rect x="324" y="150" width="212" height="120" rx="6"/><text x="346" y="190">{{ $ha.b }}</text><circle cx="352" cy="232" r="6"/><text class="ha-state" x="368" y="238">{{ $ha.bs }}</text></g>
+</svg>

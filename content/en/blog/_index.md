@@ -1,4 +1,4 @@
 ---
 title: "Blog"
-lead: "Technical notes, release announcements, and writing on network security practice."
+lead: "Articles on new features, releases and network security."
 ---

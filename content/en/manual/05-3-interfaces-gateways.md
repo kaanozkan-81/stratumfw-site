@@ -6,6 +6,7 @@ weight: 70
 chapter_num: "05.3"
 url: "/manual/interfaces-gateways/"
 aliases:
+  - "/resources/documentation/multi-wan/"
   - "/manual/05-04-interfaces-gateways/"
 translationKey: "manual-05-04-interfaces-gateways"
 ---

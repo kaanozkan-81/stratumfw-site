@@ -1,82 +1,54 @@
 ---
-title: "Ürün Genel Bakış"
-lead: "Ağınız üzerinde mutlak kontrol sağlayan, gereksiz yüklerden arındırılmış, API odaklı modern bir güvenlik duvarı işletim sistemi."
-seo_title: "Ürün Özeti — Modern FreeBSD 15.1 ve pf Aboneliksiz Güvenlik Duvarı"
-description: "Stratum Firewall'ın FreeBSD 15.1 pf paket filtreleme, Suricata 8 IPS, Unbound DNSBL, WireGuard ve ZFS Önyükleme Ortamlarını Python 3.12 FastAPI kontrol katmanıyla nasıl birleştirdiğini inceleyin."
+title: "Ürün"
+h1: "Güvenlik duvarı, VPN ve tehdit koruması tek üründe"
+seo_title: "Stratum FW Nedir? Ücretsiz Güvenlik Duvarı (Firewall) ve VPN"
+description: "Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz güvenlik duvarıdır. Ne işe yaradığı, neler yaptığı ve altında ne çalıştığı."
+lead: "Stratum FW, ağınızla internet arasında durur. Ofisinizdeki her cihaz internete onun üzerinden çıkar, dışarıdan gelen her bağlantıyı önce o karşılar. Tamamı web panelinden yönetilir."
+actions:
+  - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
+  - { t: "Bütün özellikler", u: "/product/features/" }
+hero_img: "pages/overview.webp"
+hero_alt: "Traffic Log özet ekranı: bağlantılar, veri miktarı, engellenen denemeler ve en çok veri kullanan cihazlar"
+sections:
+  - type: rows
+    h: "Hangi iş için ne kullanırsınız?"
+    items:
+      - { h: "Ağları birbirinden ayırmak", d: "Misafir, kamera ve sunucu ağlarını VLAN'larla böler, aralarında neyin geçeceğine kural yazarsınız.", u: "/manual/interfaces-assignments/" }
+      - { h: "Zararlı siteleri durdurmak", d: "DNS Security, engelleme listeleri ve Web Filter zararlı adresi bağlantı kurulmadan keser.", u: "/product/security-guard/" }
+      - { h: "Zararlı dosyaları durdurmak", d: "Download Control, Anti Virus ve Zero-Day Protection indirilen dosyayı bilgisayara ulaşmadan inceler.", u: "/product/security-guard/" }
+      - { h: "Saldırıları görmek ve kesmek", d: "Intrusion Detection, trafiği bilinen saldırı kalıplarıyla karşılaştırır. Önce izler, sonra engellersiniz.", u: "/manual/services-intrusion-detection/" }
+      - { h: "Uzaktan çalışmak, şubeleri bağlamak", d: "Çalışanlar OpenVPN veya WireGuard ile bağlanır. Şubeler WireGuard veya IPsec ile birleşir.", u: "/product/features/#vpn" }
+      - { h: "Kesintisiz çalışmak", d: "İki internet hattı birbirini, iki güvenlik duvarı da birbirini yedekler.", u: "/product/features/#high-availability" }
+      - { h: "Misafirlere internet vermek", d: "Kendi logonuzla giriş sayfası, süre ve hız sınırı, 5651 için kayıt gönderimi.", u: "/manual/services-captive-portal/" }
+      - { h: "Ne olduğunu anlamak", d: "Traffic Log her bağlantıyı kaydeder, AI Assistant sorunuza cihazın canlı durumuna bakarak yanıt verir.", u: "/product/ai-assistant/" }
+  - type: split
+    tone: dark
+    h: "Birden fazla cihazınız varsa hepsi Stratum Central'da"
+    p: "Merkez ve şubelerdeki güvenlik duvarlarını tek ekrandan izlersiniz: çevrimiçi mi, sürümü ne, işlemcisi ve belleği ne durumda."
+    points:
+      - "Bağlantıyı güvenlik duvarı dışarı doğru açar, hiçbir port açmanız gerekmez."
+      - "İzin verirseniz Central'dan güncelleme yapar veya cihazı yeniden başlatırsınız. Vermezseniz yalnızca izler."
+    more: [{ t: "Stratum Central hakkında", u: "/manual/system-stratum-central/" }]
+    img: "pages/central.webp"
+    alt: "Panelde Stratum Central sayfası: cihazı onay koduyla kaydetme"
+  - type: table
+    h: "Altında ne çalışıyor?"
+    p: "Kendi icadımız kapalı motorlar yerine yıllardır kullanılan, bilinen bileşenler. Stratum FW bunları tek panelde birleştirir ve birlikte ayarlar."
+    th: ["Görev", "Bileşen"]
+    rows:
+      - ["İşletim sistemi ve dosya sistemi", "FreeBSD 15.1, ZFS"]
+      - ["Güvenlik duvarı ve NAT", "pf"]
+      - ["DNS ve DHCP", "Unbound, dnsmasq"]
+      - ["VPN", "OpenVPN, WireGuard, strongSwan (IPsec)"]
+      - ["Saldırı tespiti, virüs taraması", "Suricata, ClamAV"]
+      - ["Uygulama tanıma", "nDPI"]
+    more: [{ t: "Mimarinin ayrıntısı", u: "/product/architecture/" }]
+  - type: rows
+    tone: tint
+    h: "Ürün sayfaları"
+    items:
+      - { h: "Özellikler", d: "Ağ, VPN, koruma, misafir ağı ve yönetim özelliklerinin tamamı.", u: "/product/features/" }
+      - { h: "Security Guard", d: "Sekiz koruma katmanı, hangi sırayla açılacağı ve sınırları.", u: "/product/security-guard/" }
+      - { h: "Yapay zeka asistanı", d: "Neler sorabilirsiniz, neyi değiştirebilir, hangi veriyi göndermez.", u: "/product/ai-assistant/" }
+      - { h: "Donanım", d: "Hangi cihaz ve ne kadar bellek yeterli.", u: "/product/hardware/" }
 ---
-
-## Stratum Firewall Nedir?
-
-Stratum Firewall, **FreeBSD** üzerine inşa edilmiş kurumsal düzeyde bir **Ağ Güvenliği İşletim Sistemidir**. Şeffaflık, ham performans ve modern yönetilebilirlik talep eden mühendisler için tasarlanmıştır.
-
-Tescilli komut satırı arayüzleri (CLI) veya ağır, bulut bağımlı paneller arkasına saklanan geleneksel güvenlik duvarı cihazlarının aksine Stratum, sisteme doğrudan bir arayüz görevi gören **hafif bir FastAPI web paneli** sunar.
-
-Arayüzde yaptığınız her değişiklik doğrulanır, bildirimsel olarak tek bir `config.json` dosyasına yazılır ve anında yerel çekirdek yapılandırmalarına (örneğin `pf.conf` ve `wg0.conf`) dönüştürülür.
-
-## Stratum Felsefesi
-
-<div class="card-grid grid-3" style="margin-top:32px;">
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L3 6v6c0 4.4 3.3 6.5 7 8c3.7-1.5 7-3.6 7-8V6l-7-3z"/></svg></div>
-    <h3>Sıfır Satıcı Bağımlılığı</h3>
-    <p>Tamamen açık standartlar üzerine inşa edilmiştir. Abonelik yok, gizli telemetri yok, tescilli bulut bağımlılığı yok. Donanım da yazılım da size ait.</p>
-  </div>
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M12 16h4v-4M4 16l5-5M16 4l-5 5"/></svg></div>
-    <h3>Önce API Mimarisi</h3>
-    <p>Tüm sistem bir REST API tarafından yönetilir. Web paneli sadece bir istemcidir. Güvenlik duvarınızı Ansible, Terraform veya özel Python betikleriyle otomatikleştirin.</p>
-  </div>
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l-8 8 8 8 8-8-8-8z"/><path d="M8 12l4-4"/></svg></div>
-    <h3>Çekirdek Düzeyinde Güvenlik</h3>
-    <p>Kullanıcı alanında (userspace) filtreleme yapmıyoruz. Stratum, hat hızında (wire speed) durum bilgili denetim için FreeBSD'nin yerel <strong>pf paket filtresini</strong> kullanır.</p>
-  </div>
-</div>
-
-## Temel Yetenekler
-
-Stratum, gelişigüzel entegre edilmiş 30 betik koleksiyonu değildir. Derin entegrasyonlara sahip, uyumlu ve amaca yönelik inşa edilmiş bir platformdur.
-
-<div class="card-grid grid-2" style="margin-top:32px;">
-  <div class="card">
-    <h3>pf ve Yönlendirme Motoru</h3>
-    <p>Doğrudan FreeBSD'nin pf'i ile desteklenen tam durum bilgili paket denetimi (SPI), Ağ Adresi Çevirisi (NAT), port yönlendirme ve VLAN desteği.</p>
-    <a href="/tr/product/features/" class="card-link">Daha fazla bilgi →</a>
-  </div>
-  <div class="card">
-    <h3>WireGuard VPN</h3>
-    <p>Yerel, yüksek performanslı uzaktan erişim. Yerleşik QR kod oluşturma ve sıfır harici bağımlılık (kriptografi dahili olarak yönetilir).</p>
-    <a href="/tr/product/features/" class="card-link">Daha fazla bilgi →</a>
-  </div>
-  <div class="card">
-    <h3>Tehdit İstihbaratı ve Karalisteler</h3>
-    <p>Tüm katmanlarda koruma. Kötü amaçlı IP'leri güvenlik duvarı düzeyinde (IPv4) engelleyin ve otomatik akış güncellemeleriyle kötü amaçlı alan adlarını DNS düzeyinde (DNSBL) filtreleyin.</p>
-    <a href="/tr/product/features/" class="card-link">Daha fazla bilgi →</a>
-  </div>
-  <div class="card">
-    <h3>Güvenli Uygulama İş Akışı</h3>
-    <p>Kendinizi bir daha asla kilitlemeyin. Her yapılandırma değişikliği uygulanmadan önce <code>pfctl -nf</code> ile test edilir. WAN'ı yanlış yapılandırırsanız sistem otomatik olarak geri alır.</p>
-    <a href="/tr/product/architecture/" class="card-link">Mimari hakkında bilgi edinin →</a>
-  </div>
-</div>
-
-## Neden FreeBSD?
-
-Linux'u değil, FreeBSD'yi seçtik. Çünkü FreeBSD, tek ve tutarlı, güvenli bir ağ cihazı olacak şekilde tasarlanmış bir işletim sistemidir.
-
-- **pf paket filtresi** güvenlik duvarı motorları için altın standarttır.
-- **ZFS**, yapılandırmalar ve günlükler için kurumsal düzeyde depolama bütünlüğü sunar.
-- **Öngörülebilir sürüm döngüleri**, güvenlik duvarınızın gece yarısı üst kaynak paketleme değişiklikleri nedeniyle bozulmayacağı anlamına gelir.
-
-## Modern Kurumsal İçin İnşa Edildi
-
-İster bir homelab, ister küçük bir işletme yönetin, ister dağıtık kurumsal altyapı, Stratum eski nesil kurumsal güvenlik duvarlarının yükü olmadan ihtiyacınız olan araçları sunar.
-
-<div class="stats" style="margin-top:32px; border:1px solid var(--line); border-radius:14px;">
-  <div class="wrap">
-    <div class="stat"><b>FreeBSD</b><span>İşletim Sistemi Temeli</span></div>
-    <div class="stat"><b>pf</b><span>Güvenlik Duvarı Motoru</span></div>
-    <div class="stat"><b>FastAPI</b><span>Yönetim Düzlemi</span></div>
-    <div class="stat"><b>JSON</b><span>Bildirimsel Yapılandırma</span></div>
-  </div>
-</div>

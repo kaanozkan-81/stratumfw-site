@@ -1,113 +1,51 @@
 ---
-title: "Education, Campus & Public Sector"
-description: "Network security for schools, universities, dormitories, and libraries — 55-category Web Filter, forced Safe Search, per-student bandwidth shaping, and zero headcount licensing."
-lead: "Deliver clientless 55-category content filtering, enforced Safe Search, per-student bandwidth fairness, and uninterrupted online exam connectivity—with zero per-student fees."
-full_width: true
+title: "Education"
+h1: "A place for everyone on the school network"
+seo_title: "School and Campus Firewall: Web Filter and Speed Limits"
+description: "Stratum FW for schools, dormitories and libraries: separate office, teacher and student networks, content filtering, Safe Search and a speed limit per device."
+lead: "A student's phone, a teacher's computer and the office server should not follow the same rule. With Stratum FW, each network gets its own filter and speed. The number of students does not change the price."
+actions:
+  - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
+  - { t: "Contact us", u: "/company/contact/" }
+sections:
+  - type: topo
+    h: "An example school network"
+    up:
+      - { n: "First line", d: "Office, teachers and classrooms" }
+      - { n: "Second line", d: "Student Wi-Fi and backup" }
+    fw: { n: "Stratum FW", d: "Every network from one panel" }
+    down:
+      - { n: "Office", d: "Cannot be reached from student networks." }
+      - { n: "Teachers", d: "Harmful sites and phishing blocked." }
+      - { n: "Computer lab", d: "Strict content filter, Safe Search on." }
+      - { n: "Student Wi-Fi", d: "Content filter and a speed limit per device." }
+  - type: split
+    tone: tint
+    h: "A content filter for each network"
+    p: "Choose categories such as gambling, adult content, social media, games and VPN services network by network. Nothing is installed on the students' devices."
+    points:
+      - "Safe Search is enforced: Google, Bing and DuckDuckGo hide explicit results, YouTube opens in restricted mode."
+      - "Attempts to get around the filter with another DNS server are closed off."
+      - "A site blocked by mistake becomes an exception with one line."
+    more: [{ t: "Web Filter", u: "/manual/firewall-web-filter/" }, { t: "DNS Security", u: "/manual/security-dns-security/" }]
+    img: "pages/policy.webp"
+    alt: "Web Filter policy: the networks it applies to and the Safe Search option"
+  - type: split
+    flip: true
+    h: "One student should not fill the whole line"
+    p: "Set the limit for the network as a whole or for each device separately, with different values for download and upload."
+    points:
+      - "With \"Each device\", every phone gets its own share."
+      - "Scheduled rules behave differently during lessons and in the evening."
+    more: [{ t: "Speed limits", u: "/manual/firewall-shaper/" }, { t: "Scheduled rules", u: "/manual/firewall-schedules/" }]
+    img: "pages/shaper.webp"
+    alt: "Bandwidth limits: 20 Mbit download and 10 Mbit upload for each device on the guest network"
+  - type: rows
+    tone: tint
+    h: "Records and personal data"
+    items:
+      - { h: "Which device looked up which site?", d: "Web Activity shows it. It records only the name of the site, not the content of the page.", u: "/manual/diagnostics-web-activity/" }
+      - { h: "Who had this address that day?", d: "The DHCP history keeps which device held an IP address on which date." }
+      - { h: "Tying Wi-Fi to a sign-in", d: "With the captive portal, signing in is required and connection records go to a separate log server.", u: "/manual/services-captive-portal/" }
+      - { h: "Informing people is up to you", d: "These records are personal data. Set the retention period and inform users according to the law that applies to you." }
 ---
-<div class="solutions-layout">
-
-<div class="sol-block">
-  <div class="sol-head">
-    <span class="eyebrow">Education &amp; Campus Architecture</span>
-    <h2>Built for thousands of BYOD student devices, lean IT teams, and tight budgets</h2>
-    <p>Schools, university campuses, dormitories, and public libraries manage some of the toughest networks anywhere: thousands of unmanaged personal phones and laptops, strict statutory child-safety filtering mandates, and zero tolerance for downtime during digital exams—all without per-student subscription budgets.</p>
-  </div>
-
-  <div class="card-grid grid-3">
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg></div>
-      <h3>Per-VLAN 55-Category Web Filter</h3>
-      <p>Enforce distinct DNS RPZ content policies per network across 55 categories powered by <em>Université Toulouse Capitole (UT1)</em> and <em>Block List Project</em> catalogs—applying strict student policies on Wi-Fi while giving faculty broader research access.</p>
-    </div>
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
-      <h3>Mandatory Safe Search &amp; Anti-Bypass</h3>
-      <p>Force <strong>Safe Search</strong> across Google (including regional country domains), Bing, and DuckDuckGo plus <strong>YouTube Restricted Mode</strong>, while redirecting hard-coded DNS (<code>8.8.8.8</code>) and blocking DoT (<code>853</code>) and DoH bypasses.</p>
-    </div>
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></svg></div>
-      <h3>Per-Student Fair Bandwidth (<code>dummynet</code>)</h3>
-      <p>Prevent a handful of game downloads or streams from saturating campus uplinks: configure shared VLAN caps or automatic <strong>per-device download/upload limits</strong> (e.g., <code>15 Mbit/s</code> per student device) directly in kernel <code>pf</code> + <code>dummynet</code>.</p>
-    </div>
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
-      <h3>Admin, Lab, Dorm &amp; Guest VLAN Segmentation</h3>
-      <p>Isolate administrative ERP servers, faculty offices, computer labs, smartboards, and student/guest Wi-Fi using 802.1Q VLANs and interface groups—ensuring student BYOD devices can never probe administrative subnets.</p>
-    </div>
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9M13 17V5M8 17v-3"/></svg></div>
-      <h3>Audited Block Reports &amp; DHCP History</h3>
-      <p>Meet institutional accountability requirements with administrator-only (audit-logged) <strong>Unified Blocklist Reports</strong>, per-device <strong>Web Activity</strong>, randomized mobile MAC indicators, Wake-on-LAN for computer labs, and CSV-exportable DHCP lease history.</p>
-    </div>
-    <div class="card">
-      <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-      <h3>Exam Uptime &amp; Unlimited Student Headcount</h3>
-      <p>Keep digital testing and LMS platforms on your primary fiber while steering student/dormitory Wi-Fi onto a secondary ISP via Policy Routing and 1-second Multi-WAN failover—with <strong>$0 per-student licensing</strong> whether you serve 200 or 20,000 learners.</p>
-    </div>
-  </div>
-</div>
-
-<div class="sol-block">
-  <div class="sol-head">
-    <span class="eyebrow">Reference Campus Blueprint</span>
-    <h2>Sample multi-VLAN policy &amp; bandwidth architecture</h2>
-  </div>
-
-  <div class="sol-table-wrap">
-    <table class="sol-table">
-      <thead>
-        <tr>
-          <th>Campus Segment (VLAN)</th>
-          <th>Web Filter &amp; Safe Search Policy</th>
-          <th>Bandwidth Shaper (<code>dummynet</code>)</th>
-          <th>WAN Uplink &amp; Access Control</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>VLAN 10 · Administration &amp; SIS</strong></td>
-          <td>Malware, Phishing &amp; C2 Threat Blocking</td>
-          <td>Unthrottled (Full Priority)</td>
-          <td>Primary Fiber (<code>WAN1</code>) · Strictly Isolated</td>
-        </tr>
-        <tr>
-          <td><strong>VLAN 20 · Faculty &amp; Staff</strong></td>
-          <td>Threat Feeds + Ad/Tracker DNSBL</td>
-          <td>High Shared Pool</td>
-          <td>Primary Fiber (<code>WAN1</code>) + Remote WireGuard/OpenVPN</td>
-        </tr>
-        <tr>
-          <td><strong>VLAN 30 · Computer Labs &amp; Exams</strong></td>
-          <td>Academic Policy + Enforced Safe Search</td>
-          <td><code>25 Mbit/s</code> per Workstation + Wake-on-LAN</td>
-          <td>Primary Fiber (<code>WAN1</code> with Instant Failover)</td>
-        </tr>
-        <tr>
-          <td><strong>VLAN 40 · Student &amp; Dorm Wi-Fi</strong></td>
-          <td>55-Category Student Policy + YouTube Restricted + Forced DNS</td>
-          <td><code>15 Mbit/s</code> per Device Fair Queue</td>
-          <td>Steered to Secondary ISP (<code>WAN2</code>) · Blocked from Admin</td>
-        </tr>
-        <tr>
-          <td><strong>VLAN 50 · Campus Visitors</strong></td>
-          <td>Adult, Malware &amp; Proxy-Bypass Blocked</td>
-          <td><code>10 Mbit/s</code> per Device</td>
-          <td><code>Services &gt; Captive Portal</code> + Secondary ISP (<code>WAN2</code>) · Isolated</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</div>
-
-<div class="sol-cta-box">
-  <div>
-    <h3>Test-drive Stratum FW for your school or campus</h3>
-    <p>Explore the 55-category Web Filter, DNSBL reports, and VLAN rules in our Live Demo, or deploy onto your own server.</p>
-  </div>
-  <div class="sol-cta-actions">
-    <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="btn btn-primary">Explore Live Demo</a>
-    <a href="/download/" class="btn btn-secondary" style="background:#FFFFFF;color:#0F172A;">Download ISO / IMG</a>
-  </div>
-</div>
-
-</div>

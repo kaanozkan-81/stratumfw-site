@@ -1,0 +1,15 @@
+{{- $r := site.Data.release -}}
+{{- $tr := eq .lang "tr" -}}
+<div class="files">
+  {{- range $k := slice "iso" "img" }}
+  {{- $f := index $r $k }}
+  {{- $n := printf "stratum-fw-%s-amd64.%s" $r.installer $k }}
+  <div>
+    <h3>{{ if eq $k "iso" }}{{ if $tr }}ISO: sanal makine ve sunucu{{ else }}ISO: virtual machine and server{{ end }}{{ else }}{{ if $tr }}IMG: USB bellek{{ else }}IMG: USB stick{{ end }}{{ end }}</h3>
+    <p>{{ if eq $k "iso" }}{{ if $tr }}Proxmox, KVM, VMware ESXi, Hyper-V, VirtualBox veya sunucunun iDRAC, iLO, IPMI ekranı için.{{ else }}For Proxmox, KVM, VMware ESXi, Hyper-V, VirtualBox, or a server's iDRAC, iLO or IPMI screen.{{ end }}{{ else }}{{ if $tr }}Mini PC ve ağ cihazları için. Rufus ile yazarken DD image seçin.{{ else }}For mini PCs and network appliances. In Rufus, choose DD image.{{ end }}{{ end }}</p>
+    <a class="btn-a" href="{{ $r.base }}{{ $n }}">{{ if $tr }}{{ upper $k }} indirin ({{ $f.size }}){{ else }}Download {{ upper $k }} ({{ $f.size_en }}){{ end }}</a>
+    <dl><dt>{{ if $tr }}Dosya{{ else }}File{{ end }}</dt><dd>{{ $n }}</dd><dt>SHA-256</dt><dd class="hash">{{ $f.sha256 }}</dd></dl>
+  </div>
+  {{- end }}
+</div>
+<p class="sec-note">{{ if $tr }}Güncel sürüm <b>{{ $r.current }}</b>. Kurulum dosyaları {{ $r.installer }} sürümüdür, kurulumdan sonra <b>System &gt; Update</b> sayfasından güncellersiniz.{{ else }}The current version is <b>{{ $r.current }}</b>. The installation files are version {{ $r.installer }}; after installing, update from the <b>System &gt; Update</b> page.{{ end }} <a href="{{ $r.base }}SHA256SUMS-{{ $r.installer }}">SHA256SUMS-{{ $r.installer }}</a></p>

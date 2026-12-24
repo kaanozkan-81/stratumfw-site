@@ -27,7 +27,7 @@ Under **Services -> DNS Resolver -> Force DNS through the firewall**, administra
 
 ### 3. Dynamic DHCP on Secondary & Tertiary WANs
 
-Connecting a secondary cable modem, Starlink dish, or 4G/5G LTE cellular router no longer requires static bridge IPs ([Multi-WAN Guide](https://stratumfw.com/resources/documentation/multi-wan/)):
+Connecting a secondary cable modem, Starlink dish, or 4G/5G LTE cellular router no longer requires static bridge IPs ([Multi-WAN Guide](https://stratumfw.com/manual/interfaces-gateways/)):
 
 * **Clean Default-Route Discipline:** Additional DHCP WANs never hijack the system default route or DNS servers on their own—failover priority stays strictly governed by the 1-second Gateway Monitor.
 * **Live Lease Tracking Without Apply:** Whenever an ISP changes the DHCP lease gateway, `reply-to` return routing, failover targets, and per-rule Policy Routing update automatically within seconds.

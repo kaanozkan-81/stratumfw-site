@@ -1,68 +1,31 @@
 ---
 title: "Contact"
-lead: "Whether you're evaluating Stratum Firewall, need support, or want to partner with us — here's how to reach the right people."
+h1: "Contact us"
+seo_title: "Contact Stratum FW: Phone and E-mail"
+description: "Stratum FW phone: +90 553 640 42 02, e-mail: info@stratumfw.com. Installation, migration, maintenance, reselling and technical support."
+lead: "Call or write about installation, migration, maintenance or reselling. We aim to answer e-mails within one business day."
+no_cta: true
+sections:
+  - type: rows
+    h: "Phone and e-mail"
+    cols: "contact"
+    items:
+      - { h: "+90 553 640 42 02", d: "Phone", u: "tel:+905536404202" }
+      - { h: "info@stratumfw.com", d: "Sales, support and everything else", u: "mailto:info@stratumfw.com" }
+      - { h: "security@stratumfw.com", d: "Vulnerability reports", u: "mailto:security@stratumfw.com" }
+  - type: rows
+    tone: tint
+    h: "Include this and we can answer faster"
+    items:
+      - { h: "New installation or migration", d: "The number of users and sites, your internet lines and the firewall you use now." }
+      - { h: "Maintenance", d: "How many firewalls you have, their version and how often you need support." }
+      - { h: "Technical problem", d: "The version shown on the dashboard, what you wanted to do, what happened, and a screenshot if you have one. Do not send passwords or keys." }
+      - { h: "Reselling and partnership", d: "The region you work in and who your customers are." }
+  - type: rows
+    h: "The answer may already be here"
+    cols: 3
+    items:
+      - { h: "User manual", d: "Every menu, from installation to the AI Assistant.", u: "/manual/" }
+      - { h: "Troubleshooting", d: "No internet, a site will not open, the VPN does not connect.", u: "/manual/troubleshooting/" }
+      - { h: "FAQ", d: "Price, hardware, migration and support.", u: "/resources/faq/" }
 ---
-
-## General inquiries
-
-For anything related to evaluation, deployment questions, pricing (there is none — it's free), or a general introduction:
-
-<div class="contact-card">
-  <div class="contact-card-label">Email</div>
-  <a href="mailto:info@stratumfw.com" class="contact-card-value">info@stratumfw.com</a>
-  <p class="contact-card-note">We aim to respond within one business day.</p>
-</div>
-
-## What to reach out about
-
-<div class="card-grid grid-2" style="margin-top:32px;">
-
-  <div class="card">
-    <h3>Evaluation &amp; pilot</h3>
-    <p>Considering Stratum Firewall for your organization? Tell us about your environment — number of sites, users, and current setup — and we'll help you plan a pilot.</p>
-    <a href="mailto:info@stratumfw.com?subject=Stratum%20Evaluation" class="card-link">Start an evaluation →</a>
-  </div>
-
-  <div class="card">
-    <h3>Technical support</h3>
-    <p>Already running Stratum Firewall? Send us your version (visible in the panel under <em>System → About</em>) and a description of what you're seeing.</p>
-    <a href="mailto:support@stratumfw.com?subject=Stratum%20Support" class="card-link">Request support →</a>
-  </div>
-
-  <div class="card">
-    <h3>Partnership</h3>
-    <p>MSPs, resellers, integrators, and anyone who wants to build a service around Stratum Firewall — we're interested in hearing how you'd use it.</p>
-    <a href="mailto:info@stratumfw.com?subject=Stratum%20Partnership" class="card-link">Discuss partnership →</a>
-  </div>
-
-  <div class="card">
-    <h3>Security disclosures</h3>
-    <p>If you've found a vulnerability in Stratum Firewall, please disclose responsibly. Include reproduction steps and affected version. We take these seriously.</p>
-    <a href="mailto:support@stratumfw.com?subject=Security%20Disclosure" class="card-link">Report a vulnerability →</a>
-  </div>
-
-</div>
-
-## Documentation
-
-For technical documentation, installation guides, and API reference, see the documentation site:
-
-<div class="contact-card">
-  <div class="contact-card-label">Documentation</div>
-  <a href="https://update.stratumfw.com" class="contact-card-value">update.stratumfw.com</a>
-  <p class="contact-card-note">Always up to date with the current release.</p>
-</div>
-
-## Try before you contact
-
-You don't have to talk to us to see what Stratum Firewall does. The live dashboard runs a fully functional instance — every module, every feature, no signup required.
-
-<div style="margin-top:32px;">
-</div>
-
----
-
-<p style="margin-top:48px; color:var(--ash); font-size:14px; text-align:center;">
-  <strong>Stratum Security</strong><br>
-  Building network security tools for the people who run the network.
-</p>

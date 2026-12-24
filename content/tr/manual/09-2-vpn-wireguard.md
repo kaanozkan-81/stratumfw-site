@@ -6,6 +6,7 @@ weight: 330
 chapter_num: "09.2"
 url: "/tr/manual/vpn-wireguard/"
 aliases:
+  - "/tr/resources/documentation/wireguard-vpn/"
   - "/tr/manual/08-02-vpn-wireguard/"
 translationKey: "manual-08-02-vpn-wireguard"
 ---

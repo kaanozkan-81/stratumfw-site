@@ -44,24 +44,7 @@
         <h2>{{ $d.layers.title }}</h2>
         <p>{{ $d.layers.lead }}</p>
       </div>
-      <div class="layers" data-layers>
-        <div class="layers-list" role="tablist" aria-orientation="vertical" aria-label="{{ $d.layers.title }}">
-          {{- range $i, $x := $d.layers.items }}
-          <button type="button" role="tab" id="tab-{{ $x.id }}" aria-controls="pane-{{ $x.id }}" aria-selected="{{ if eq $i 1 }}true{{ else }}false{{ end }}"{{ if ne $i 1 }} tabindex="-1"{{ end }}>{{ $x.name }}</button>
-          {{- end }}
-        </div>
-        <div class="layers-panes">
-          {{- range $i, $x := $d.layers.items }}
-          <div role="tabpanel" id="pane-{{ $x.id }}" aria-labelledby="tab-{{ $x.id }}"{{ if ne $i 1 }} hidden{{ end }}>
-            <div class="layers-text">
-              <h3>{{ $x.name }}</h3>
-              <p>{{ $x.d }} <a href="{{ $p }}{{ $x.url }}">{{ $d.layers.more }}</a></p>
-            </div>
-            <img src="/images/home/{{ $x.id }}.webp" width="1520" height="1000" alt="Stratum FW: {{ $x.name }}" loading="lazy">
-          </div>
-          {{- end }}
-        </div>
-      </div>
+      {{ partial "layers.html" . }}
     </div>
   </section>
 
@@ -74,15 +57,7 @@
           <ul class="home-points">{{ range $d.ha.points }}<li>{{ . }}</li>{{ end }}</ul>
           <a class="home-link" href="{{ $p }}/manual/system-high-availability/">{{ $d.ha.more }}</a>
         </div>
-        <svg class="ha-draw" viewBox="0 0 560 420" role="img" aria-label="{{ $d.ha.aria }}">
-          <g class="ha-net"><rect x="180" y="8" width="200" height="52" rx="4"/><text x="280" y="40" text-anchor="middle">{{ $d.ha.net }}</text></g>
-          <g class="ha-net"><rect x="180" y="360" width="200" height="52" rx="4"/><text x="280" y="392" text-anchor="middle">{{ $d.ha.lan }}</text></g>
-          <path class="ha-live" d="M250 60 V100 H130 V150"/><path class="ha-live" d="M130 270 V320 H250 V360"/>
-          <path class="ha-idle" d="M310 60 V100 H430 V150"/><path class="ha-idle" d="M430 270 V320 H310 V360"/>
-          <path class="ha-sync" d="M236 210 H324"/><text class="ha-small" x="280" y="198" text-anchor="middle">{{ $d.ha.sync }}</text>
-          <g class="ha-dev is-live"><rect x="24" y="150" width="212" height="120" rx="6"/><text x="46" y="190">{{ $d.ha.a }}</text><circle cx="52" cy="232" r="6"/><text class="ha-state" x="68" y="238">{{ $d.ha.as }}</text></g>
-          <g class="ha-dev"><rect x="324" y="150" width="212" height="120" rx="6"/><text x="346" y="190">{{ $d.ha.b }}</text><circle cx="352" cy="232" r="6"/><text class="ha-state" x="368" y="238">{{ $d.ha.bs }}</text></g>
-        </svg>
+        {{ partial "ha-draw.html" . }}
       </div>
       <img class="ha-shot" src="/images/home/dashboard-ha.webp" width="1600" height="331" alt="{{ $d.ha.shot }}" loading="lazy">
     </div>
@@ -161,7 +136,7 @@
         </li>
         {{- end }}
       </ol>
-      <p class="start-foot"><span>{{ $d.start.ver }}</span> <span>{{ $d.start.mail }} <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
+      <p class="start-foot"><span>{{ $d.start.ver }}</span> <span>{{ $d.start.mail }} <a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a>, <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
     </div>
   </section>
 

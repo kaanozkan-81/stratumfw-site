@@ -1,83 +1,54 @@
 ---
-title: "Product Overview"
-lead: "A modern, API-driven firewall OS that strips away bloat and gives you absolute control over your network."
-seo_title: "Product Overview — Modern FreeBSD 15.1 & pf Subscription-Free Firewall Appliance"
-description: "Discover how Stratum Firewall pairs FreeBSD 15.1 pf packet filtering, Suricata 8 IPS, Unbound DNSBL, WireGuard, and ZFS Boot Environments with a Python 3.12 FastAPI control plane."
+title: "Product"
+h1: "Firewall, VPN and threat protection in one product"
+seo_title: "What Is Stratum FW? A Free Firewall with VPN"
+description: "Stratum FW is a firewall you install on your own hardware or virtual machine. What it is for, what it does and what runs underneath."
+lead: "Stratum FW sits between your network and the internet. Every device in your office goes out through it, and it is the first to receive every connection from outside. All of it is managed from a web panel."
+actions:
+  - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
+  - { t: "All features", u: "/product/features/" }
+hero_img: "pages/overview.webp"
+hero_alt: "Traffic Log overview: connections, data, blocked attempts and the devices that use the most data"
+sections:
+  - type: rows
+    h: "Which part does which job?"
+    items:
+      - { h: "Keep networks apart", d: "Split guests, cameras and servers with VLANs, then write rules for what may pass between them.", u: "/manual/interfaces-assignments/" }
+      - { h: "Stop harmful sites", d: "DNS Security, blocklists and Web Filter cut off a harmful address before a connection is made.", u: "/product/security-guard/" }
+      - { h: "Stop harmful files", d: "Download Control, Anti Virus and Zero-Day Protection examine a download before it reaches the computer.", u: "/product/security-guard/" }
+      - { h: "See and stop attacks", d: "Intrusion Detection compares traffic with known attack patterns. Watch first, block later.", u: "/manual/services-intrusion-detection/" }
+      - { h: "Work remotely, connect branches", d: "Staff connect with OpenVPN or WireGuard. Branches join over WireGuard or IPsec.", u: "/product/features/#vpn" }
+      - { h: "Keep running", d: "Two internet lines back each other up, and so can two firewalls.", u: "/product/features/#high-availability" }
+      - { h: "Give guests internet", d: "A sign-in page with your own logo, plus time and speed limits.", u: "/manual/services-captive-portal/" }
+      - { h: "Understand what happened", d: "Traffic Log records every connection. AI Assistant answers questions from the firewall's live state.", u: "/product/ai-assistant/" }
+  - type: split
+    tone: dark
+    h: "More than one firewall? See them all in Stratum Central"
+    p: "Watch the firewalls at head office and in the branches on one screen: whether they are online, their version, CPU and memory."
+    points:
+      - "The firewall opens the connection outwards, so you never open a port."
+      - "If you allow it, Central can install updates and restart the firewall. If not, it only watches."
+    more: [{ t: "About Stratum Central", u: "/manual/system-stratum-central/" }]
+    img: "pages/central.webp"
+    alt: "The Stratum Central page in the panel: registering the firewall with an approval code"
+  - type: table
+    h: "What runs underneath?"
+    p: "Well-known components that have been in use for years, rather than closed engines of our own. Stratum FW brings them together in one panel and configures them together."
+    th: ["Job", "Component"]
+    rows:
+      - ["Operating system and file system", "FreeBSD 15.1, ZFS"]
+      - ["Firewall and NAT", "pf"]
+      - ["DNS and DHCP", "Unbound, dnsmasq"]
+      - ["VPN", "OpenVPN, WireGuard, strongSwan (IPsec)"]
+      - ["Intrusion detection, virus scanning", "Suricata, ClamAV"]
+      - ["Application recognition", "nDPI"]
+    more: [{ t: "The architecture in detail", u: "/product/architecture/" }]
+  - type: rows
+    tone: tint
+    h: "Product pages"
+    items:
+      - { h: "Features", d: "Networking, VPN, protection, guest network and management in full.", u: "/product/features/" }
+      - { h: "Security Guard", d: "Eight layers of protection, the order to switch them on, and their limits.", u: "/product/security-guard/" }
+      - { h: "AI Assistant", d: "What you can ask, what it may change and what it never sends.", u: "/product/ai-assistant/" }
+      - { h: "Hardware", d: "Which device and how much memory is enough.", u: "/product/hardware/" }
 ---
-
-## What Stratum Firewall is
-
-Stratum Firewall is an enterprise-grade **Network Security Operating System** built on **FreeBSD**. It is designed for engineers who demand transparency, raw performance, and modern manageability.
-
-Unlike traditional firewall appliances that hide behind proprietary CLIs or heavy, cloud-dependent dashboards, Stratum provides a **lightweight FastAPI web panel** that acts as a direct interface to the system. 
-
-Every change you make in the UI is validated, declaratively written to a single `config.json` file, and instantly rendered into native kernel configurations (like `pf.conf` and `wg0.conf`).
-
-## The Stratum Philosophy
-
-<div class="card-grid grid-3" style="margin-top:32px;">
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L3 6v6c0 4.4 3.3 6.5 7 8c3.7-1.5 7-3.6 7-8V6l-7-3z"/></svg></div>
-    <h3>Zero Vendor Lock-in</h3>
-    <p>Built entirely on open standards. No subscriptions, no hidden telemetry, and no proprietary cloud dependencies. You own the hardware and the software.</p>
-  </div>
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H4v4M12 16h4v-4M4 16l5-5M16 4l-5 5"/></svg></div>
-    <h3>API-First Architecture</h3>
-    <p>The entire system is driven by a REST API. The web panel is just a client. Automate your firewall using Ansible, Terraform, or custom Python scripts.</p>
-  </div>
-  <div class="card">
-    <div class="card-icon"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l-8 8 8 8 8-8-8-8z"/><path d="M8 12l4-4"/></svg></div>
-    <h3>Kernel-Level Security</h3>
-    <p>We don't do userspace filtering. Stratum leverages FreeBSD's native <strong>pf packet filter</strong> and dummynet for stateful inspection and traffic shaping at wire speed.</p>
-  </div>
-</div>
-
-## Core Capabilities
-
-Stratum is not a collection of 30 loosely integrated scripts. It is a cohesive, purpose-built platform with deep integrations.
-
-<div class="card-grid grid-2" style="margin-top:32px;">
-  <div class="card">
-    <h3>pf &amp; Routing Engine</h3>
-    <p>Full stateful packet inspection (SPI), Network Address Translation (NAT), port forwarding, and VLAN support powered directly by FreeBSD's pf.</p>
-    <a href="/product/features/" class="card-link">Learn more →</a>
-  </div>
-  <div class="card">
-    <h3>WireGuard VPN</h3>
-    <p>Native, high-performance remote access. Features built-in QR code generation and zero external dependencies (cryptography is handled internally).</p>
-    <a href="/product/features/" class="card-link">Learn more →</a>
-  </div>
-  <div class="card">
-    <h3>Threat Intelligence &amp; Blocklists</h3>
-    <p>Protect at all layers. Block malicious IPs at the firewall level (IPv4) and filter malicious domains at the DNS level (DNSBL) with automated feed updates.</p>
-    <a href="/product/features/" class="card-link">Learn more →</a>
-  </div>
-  <div class="card">
-    <h3>Safe-Apply Workflow</h3>
-    <p>Never lock yourself out. Every configuration change is tested against <code>pfctl -nf</code> before applying. If you misconfigure the WAN, the system rolls back automatically.</p>
-    <a href="/product/architecture/" class="card-link">Read about the architecture →</a>
-  </div>
-</div>
-
-## Why FreeBSD?
-
-We didn't choose Linux. We chose FreeBSD because it is an operating system designed to be a single, cohesive, and secure network appliance. 
-
-- **The pf packet filter** is the gold standard for firewall engines (originating from OpenBSD, but deeply integrated into FreeBSD).
-- **ZFS** offers enterprise-grade storage integrity for configurations and logs.
-- **Jails** allow for secure isolation of services if needed.
-- **Predictable release cycles** mean your firewall won't break due to upstream packaging changes overnight.
-
-## Built for the Modern Enterprise
-
-Whether you are running a homelab, a small business, or managing distributed enterprise infrastructure, Stratum provides the tools you need without the baggage of legacy enterprise firewalls.
-
-<div class="stats" style="margin-top:32px; border:1px solid var(--line); border-radius:14px;">
-  <div class="wrap">
-    <div class="stat"><b>FreeBSD</b><span>OS Foundation</span></div>
-    <div class="stat"><b>pf</b><span>Firewall Engine</span></div>
-    <div class="stat"><b>FastAPI</b><span>Management Plane</span></div>
-    <div class="stat"><b>JSON</b><span>Declarative Config</span></div>
-  </div>
-</div>

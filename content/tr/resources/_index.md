@@ -1,9 +1,18 @@
 ---
 title: "Kaynaklar"
-lead: "Stratum Firewall'ı değerlendiren veya çalıştıran ekipler için dokümantasyon, yanıtlar ve makaleler."
+h1: "Kurarken ve kullanırken lazım olanlar"
+seo_title: "Stratum FW Kaynakları: Kılavuz, SSS, Sürüm Notları"
+description: "Stratum FW kullanım kılavuzu, PDF, sık sorulan sorular, sürüm notları, canlı demo ve blog."
+lead: "Aradığınızı bulamazsanız bize yazın, yanıtını kılavuza da ekleyelim."
+hide_pages: true
+sections:
+  - type: rows
+    h: "Buradan başlayın"
+    items:
+      - { h: "Kullanım kılavuzu", d: "Panelin menü sırasıyla, ekran görüntüleriyle bütün sayfalar.", u: "/manual/" }
+      - { h: "Dokümantasyon", d: "Ne yapmak istediğinize göre doğru kılavuz sayfası ve PDF.", u: "/resources/documentation/" }
+      - { h: "Sık sorulanlar", d: "Ücret, donanım, geçiş, güncelleme ve destek.", u: "/resources/faq/" }
+      - { h: "Sürüm notları", d: "Hangi sürümde ne değişti.", u: "/download/#changelog" }
+      - { h: "Blog", d: "Yeni özellikler ve ağ güvenliği üzerine yazılar.", u: "/blog/" }
+      - { h: "Canlı demo", d: "Panelin gerçek ekranları, kurulum gerekmez.", u: "https://demo.stratumfw.com" }
 ---
-<div class="card-grid grid-3" style="margin-top:24px;">
-  <div class="card"><h3>Dokümantasyon</h3><p>Kurulum kılavuzları, yapılandırma referansı ve API detayları.</p><a href="/tr/resources/documentation/" class="card-link">Dokümantasyonu Aç →</a></div>
-  <div class="card"><h3>SSS</h3><p>En sık sorulan sorular — dağıtım, yetenekler, lisanslama ve destek.</p><a href="/tr/resources/faq/" class="card-link">SSS'yi Oku →</a></div>
-  <div class="card"><h3>Blog</h3><p>Teknik notlar, sürüm duyuruları ve ağ güvenliği pratiği üzerine yazılar.</p><a href="/tr/blog/" class="card-link">Blogu Oku →</a></div>
-</div>

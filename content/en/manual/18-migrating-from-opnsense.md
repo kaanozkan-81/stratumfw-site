@@ -6,6 +6,7 @@ weight: 580
 chapter_num: "18"
 url: "/manual/migrating-from-opnsense/"
 aliases:
+  - "/resources/documentation/opnsense-migration/"
   - "/manual/12-01-migrating-from-opnsense/"
   - "/manual/opnsense-migration/"
 translationKey: "manual-12-01-migrating-from-opnsense"
