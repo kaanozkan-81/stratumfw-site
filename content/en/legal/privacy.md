@@ -15,7 +15,7 @@ Stratum Firewall is self-hosted software. We do not operate a cloud service, we 
 
 ### Website visits
 
-The **stratumfw.com** website is a static site. We use **Google Analytics 4 (GA4)** to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device information, and the pages you visit. This data is processed by Google and is used solely for analytical purposes to improve our website. We do not build user profiles, and we do not sell, rent, or share visitor data.
+The **stratumfw.com** website is a static site. We use **Google Analytics 4 (GA4)** to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device information, and the pages you visit. This data is processed by Google and is used solely for analytical purposes to improve our website. Analytics cookies are set only if you choose **Accept** in the cookie notice; if you choose **Reject**, no analytics cookies are stored. We do not build user profiles, and we do not sell, rent, or share visitor data.
 
 Server access logs are maintained by our hosting infrastructure for security and operational purposes. These logs may include:
 
@@ -41,8 +41,7 @@ If you contact us by email, we retain the correspondence for as long as needed t
 
 To be explicit:
 
-- We do **not** use cookies for tracking or advertising.
-- We do **not** use Google Analytics, Matomo, Plausible, or any similar analytics platform.
+- We do **not** use advertising cookies.
 - We do **not** use social media tracking pixels.
 - We do **not** require an account or login to access any part of this website.
 - We do **not** collect personal data from users of the software itself. Your deployment is yours; we have no visibility into it.
@@ -57,7 +56,7 @@ This website uses fonts served by Google Fonts. When you load a page, your brows
 
 TLS certificates for this site are issued by Let's Encrypt. Their issuance process is governed by Let's Encrypt's own privacy policy.
 
-We do not use any other third-party services on this website.
+Apart from Google Analytics, described above, we do not use any other third-party services on this website.
 
 ## Your rights
 

@@ -1,0 +1,1 @@
+{{- $s := "" -}}{{- range slice "static/css/main.css" "static/css/stratum.css" "static/js/stratum.js" -}}{{- $s = print $s (readFile .) -}}{{- end -}}{{- substr (md5 $s) 0 10 -}}

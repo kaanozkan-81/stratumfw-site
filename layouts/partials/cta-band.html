@@ -1,4 +1,4 @@
-<section class="cta-band">
+{{ if not .IsHome }}<section class="cta-band">
   <div class="wrap">
     {{ if eq .Site.Language.Lang "tr" }}
     <h2>İş başında görmeye hazır mısınız?</h2>
@@ -12,4 +12,4 @@
     <a href="/resources/documentation/" class="btn btn-secondary">Read the Docs</a>
     {{ end }}
   </div>
-</section>
+</section>{{ end }}

@@ -1,0 +1,89 @@
+hero:
+  title: "Ağınızın güvenliği tek üründe, tek panelde"
+  lead: "Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz bir güvenlik duvarıdır. Tehdit koruması, VPN, trafik kayıtları ve yedekli çalışma birlikte gelir. Özellik başına lisans yoktur."
+  demo: "Canlı demoyu açın"
+  download: "Kurulum dosyasını indirin"
+  shot: "Stratum FW 0.55.14 Control center: işlemci, bellek, servisler, tehdit koruması ve trafik özeti"
+facts:
+  - { k: "Kullanımı ücretsiz", v: "Abonelik, lisans anahtarı veya ücretle açılan özellik yok" }
+  - { k: "FreeBSD 15.1 ve pf", v: "Sistem ZFS üzerine kurulur, her güncellemeden önce kopyası alınır" }
+  - { k: "Kayıtlar sizde", v: "Trafik kayıtları kendi cihazınızın diskinde tutulur" }
+  - { k: "Türkçe destek", v: "Türkçe kılavuz, ürünü geliştirenlerden destek" }
+layers:
+  title: "Sekiz koruma katmanı, her birini ayrı ayrı açarsınız"
+  lead: "İhtiyacınız olanı açar, birkaç gün sonuçlarını izler, sonra engellemeye geçersiniz. Ekranlar gerçek panelden, içindeki cihazlar örnektir."
+  more: "Kılavuzda okuyun"
+  items:
+    - { id: blocklists, name: "Blocklists", url: "/manual/firewall-blocklists/", d: "Bilinen saldırgan adresleri ve zararlı alan adlarını hazır listelerle engeller. Rapor, neyin kaç kez engellendiğini gösterir." }
+    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "Cihaz bir siteye bağlanmadan önce adını denetler, zararlıysa bağlantı hiç kurulmaz. Virüslü görünen cihazları da bildirir." }
+    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Siteleri kategoriye göre engeller. İlkeyi ağa, kişiye veya gruba verirsiniz. Sürekli ad değiştiren siteleri anahtar kelimeyle yakalar." }
+    - { id: appctl, name: "Application Control", url: "/manual/firewall-application-control/", d: "WhatsApp, YouTube, VPN ve uzak masaüstü gibi uygulamaları tanır. Kuralı önce yalnızca izleme modunda deneyebilirsiniz." }
+    - { id: ids, name: "Intrusion Detection", url: "/manual/services-intrusion-detection/", d: "Suricata, trafiği bilinen saldırı kalıplarıyla karşılaştırır. Her arayüzü ayrı ayrı izletir veya engelletirsiniz." }
+    - { id: dlctl, name: "Download Control", url: "/manual/firewall-download-control/", d: "İndirilen dosyanın adına değil içeriğine bakar. Resim veya PDF gibi görünen programları yakalar." }
+    - { id: antivirus, name: "Anti Virus", url: "/manual/security-anti-virus/", d: "Dosyaları bilgisayara ulaşmadan ClamAV ile tarar. İmzalar günde 12 kez güncellenir." }
+    - { id: zeroday, name: "Zero-Day Protection", url: "/manual/security-zero-day-protection/", d: "Henüz imzası olmayan zararlı dosyaları yapısından tanır: makrolar, gizli komutlar, yanıltıcı dosya adları." }
+ha:
+  title: "Bir cihaz durursa öbürü devralır"
+  lead: "High Availability ile iki Stratum FW tek güvenlik duvarı gibi çalışır. Çalışan cihaz kapanırsa veya kablosu çıkarsa yedek birkaç saniye içinde görevi alır. Açık bağlantılar ve indirmeler sürer."
+  points:
+    - "Ayarları yalnızca birinci cihazda değiştirirsiniz, ikinciye kendiliğinden gider."
+    - "Dashboard yedeğin hazır olup olmadığını ve hangi kablonun çıktığını söyler."
+    - "Uzaktan erişim VPN'i bu sürümde devralmaya dahil değildir."
+  more: "Nasıl kurulur?"
+  net: "İnternet"
+  lan: "İç ağınız"
+  a: "Birinci cihaz"
+  b: "İkinci cihaz"
+  as: "Trafiği taşıyor"
+  bs: "Hazır bekliyor"
+  sync: "Eşitleme"
+  aria: "İki güvenlik duvarı internet ile iç ağ arasında yan yana durur. Birinci cihaz trafiği taşır, ikinci hazır bekler, aralarında eşitleme kablosu vardır."
+  shot: "Dashboard'daki High Availability kartı: iki cihazın durumu"
+log:
+  title: "Kim, nereye, ne kadar veri gönderdi?"
+  lead: "Traffic Log, güvenlik duvarından geçen her bağlantıyı kaydeder. Engellenen her satırda, onu engelleyen kural yazar."
+  shot: "Traffic Log canlı bağlantı listesi, sağda seçilen bağlantının ayrıntısı"
+  map: "Dünya haritası: trafiğin ve engellenen denemelerin ülkeleri"
+  flows: "Interface flows: her ağın trafiğinin nereye gittiği"
+  mapc: "Trafiğin ve engellenen denemelerin geldiği ülkeler"
+  flowsc: "Her ağın trafiği nereye gidiyor"
+  more: "Traffic Log hakkında"
+ai:
+  title: "Sorunuzu yazın, değişikliği onaylayın"
+  lead: "AI Assistant güvenlik duvarınızın canlı durumuna bakarak yanıt verir. İsterseniz kural, port yönlendirme veya takma ad hazırlar. Kaydetmek ve uygulamak her zaman sizdedir."
+  points:
+    - "Parolalar, anahtarlar ve VPN ayarları hiçbir zaman gönderilmez."
+    - "Genel IP adresleriniz gönderilmeden önce takma adla değiştirilir."
+    - "Claude, OpenAI, Gemini, DeepSeek, PlusClouds AI veya kendi ağınızdaki Ollama ile çalışır."
+  shot: "AI Assistant bir kural hazırladı, neyin değişeceğini gösteriyor ve kaydetmeyi yöneticiye bırakıyor"
+  more: "AI Assistant hakkında"
+inc:
+  title: "Hepsi aynı kurulumun içinde"
+  cols:
+    - { h: "Ağ", l: ["VLAN ve arayüz grupları", "Birden fazla internet hattı, otomatik geçiş", "DHCP, DNS ve NTP", "Ağ veya cihaz başına hız sınırı", "NAT, 1:1 NAT ve zamanlı kurallar"] }
+    - { h: "Uzaktan erişim ve şubeler", l: ["OpenVPN: kullanıcı adı, parola ve sertifika", "WireGuard: telefon ve dizüstü için QR kod", "Şubeler arası WireGuard", "IPsec: FortiGate, MikroTik, Cisco ve diğerleri"] }
+    - { h: "Misafir ağı", l: ["Captive portal: kendi logonuz ve metinleriniz", "Yerel hesap veya RADIUS ile giriş", "Süre ve hız sınırı", "5651 için bağlantı kaydı gönderimi"] }
+    - { h: "Yönetim", l: ["Yönetici, operatör ve salt okunur roller", "İki aşamalı giriş", "SMB veya SFTP ile şifreli otomatik yedek", "Telegram ve e-posta bildirimleri", "Birden fazla cihaz için Stratum Central"] }
+  more: "Kullanım kılavuzunun tamamı"
+run:
+  title: "Elinizdeki donanımda veya sanal ortamda çalışır"
+  lead: "64 bit x86 bir cihaz yeterlidir. Hangi özellikleri açacağınıza göre belleği seçin."
+  th: ["Kullanım", "Bellek", "Disk"]
+  rows:
+    - ["Temel güvenlik duvarı ve VPN", "2 GB", "8 GB"]
+    - ["DNS listeleri ve Web Filter", "4 GB", "32 GB SSD"]
+    - ["Intrusion Detection ile birlikte", "8 GB ve üzeri", "32 GB SSD ve üzeri"]
+  note: "AES-NI destekli bir işlemci VPN'i hızlandırır. En az iki ağ portu önerilir."
+  env:
+    - { h: "Fiziksel cihaz", d: "Mini PC, ağ cihazı veya sunucu. Ekransız cihazlar konsol portundan kurulur." }
+    - { h: "Sanal makine", d: "Proxmox, KVM, VMware ESXi, Hyper-V ve VirtualBox." }
+    - { h: "PlusClouds", d: "Stratum FW Cloud Edition, PlusClouds bulutunda hazır olarak çalışır.", url: "/plusclouds/" }
+  more: "Donanım seçenekleri"
+start:
+  title: "Denemeden destek almaya"
+  steps:
+    - { h: "Kurmadan bakın", d: "Canlı demo tarayıcınızda açılır, panelin gerçek ekranlarında gezersiniz.", a: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
+    - { h: "Kurun veya geçiş yapın", d: "ISO ya da IMG ile kurun. OPNsense kullanıyorsanız ayarlarınızı config.xml dosyasından içe aktarın.", a: "İndirme sayfası", u: "/download/", a2: "OPNsense'ten geçiş", u2: "/manual/migrating-from-opnsense/" }
+    - { h: "Bakımını bize bırakın", d: "Kurulum, geçiş ve aylık veya yıllık bakım için bize yazın. Kapsamı ağınıza göre birlikte belirleriz.", a: "İletişime geçin", u: "/company/contact/" }
+  ver: "Güncel sürüm 0.55.14. Kurulum dosyası 0.39.5 sürümüdür, kurulumdan sonra panelden güncellenir."
+  mail: "Sorunuz mu var?"

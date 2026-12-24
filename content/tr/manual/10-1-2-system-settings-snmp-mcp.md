@@ -1,7 +1,7 @@
 ---
 title: "System > Settings: SNMP and MCP"
 seo_title: "10.1.2 Sistem > Ayarlar: SNMP ve MCP — Stratum FW Kullanım Kılavuzu"
-description: "Güvenlik duvarını SNMP (LibreNMS, Zabbix, PRTG ...) ile izleme ve yapay zeka asistanlarının MCP sunucusu üzerinden sistem durumunu salt okunur sorgulaması: jetonlar, izinli adresler, 16 MCP aracı ve istemci kurulumu."
+description: "Güvenlik duvarını SNMP (LibreNMS, Zabbix, PRTG ...) ile izleme ve yapay zeka asistanlarının MCP sunucusu üzerinden sistem durumunu salt okunur sorgulaması: jetonlar, izinli adresler, MCP araçları ve istemci kurulumu."
 weight: 364
 chapter_num: "10.1.2"
 url: "/tr/manual/system-settings-snmp-mcp/"
@@ -57,7 +57,7 @@ Jetonlar yalnızca özet (hash) olarak saklanır; en fazla 20 jeton oluşturulab
 
 ### Araçlar (Tools)
 
-16 aracın her biri tek tek kapatılabilir - **bir aracın döndürdüğü her veri kullandığınız yapay zeka sağlayıcısına iletilir**, bu nedenle paylaşmak istemediğiniz veri türlerini kapatabilirsiniz.
+Araçların her biri tek tek kapatılabilir - **bir aracın döndürdüğü her veri kullandığınız yapay zeka sağlayıcısına iletilir**, bu nedenle paylaşmak istemediğiniz veri türlerini kapatabilirsiniz.
 
 | Araç | Döndürdüğü bilgi |
 | :--- | :--- |

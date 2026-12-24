@@ -1,507 +1,167 @@
 {{ define "main" }}
-<div class="sfw-home" data-lang="en">
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+{{- $p := cond $tr "/tr" "" -}}
+{{- $d := index .Site.Data.home .Site.Language.Lang -}}
+<div class="home">
 
-  <!-- 1. HERO & EIGHT PROTECTION LAYERS -->
-  <section class="sfw-stratum sfw-stratum--hero">
-    <div class="sfw-container">
-      <span class="sfw-depth-tag">Stratum &middot; FreeBSD 15.1 &middot; ZFS</span>
-      <h1>Eight protection layers above your network</h1>
-      <p class="sfw-lead">Stratum FW is a firewall you install on your own hardware or virtual machine. Threat protection, VPN, and traffic logs in a single panel. No annual license.</p>
-
-      <div class="sfw-cta-row">
-        <a href="/download/" class="sfw-btn-primary">Download</a>
-        <a href="https://demo.stratumfw.com" target="_blank" rel="noopener" class="sfw-btn-secondary">Open live demo</a>
-      </div>
-
-      <div class="sfw-threat-picker">
-        <span class="sfw-picker-label">Drop a threat:</span>
-        <div class="sfw-threat-chips" role="tablist" aria-label="Drop a threat">
-          <button type="button" class="sfw-threat-chip is-active" data-stop="6" data-label=".exe disguised as PDF" data-packet="invoice_dec.pdf · magic bytes: 4D 5A (MZ executable)"><code>.exe</code> disguised as PDF</button>
-          <button type="button" class="sfw-threat-chip" data-stop="1" data-label="Known malicious IP address" data-packet="185.220.101.42 -> WAN :443 · matched in kernel pf table">Malicious IP</button>
-          <button type="button" class="sfw-threat-chip" data-stop="2" data-label="Malware command domain" data-packet="DNS A? dga-91f0c2.top · HaGeZi threat feed">Threat domain</button>
-          <button type="button" class="sfw-threat-chip" data-stop="3" data-label="Blocked site on a new domain number" data-packet="TLS SNI · caught on first query by keyword">Rotated domain</button>
-          <button type="button" class="sfw-threat-chip" data-stop="4" data-label="Unauthorized remote desktop / tunnel app" data-packet="SNI server-name match · without decrypting traffic">Unauthorized app</button>
-          <button type="button" class="sfw-threat-chip" data-stop="5" data-label="Network exploit packet" data-packet="Suricata 8 IPS · per-interface inline drop">Exploit packet</button>
-          <button type="button" class="sfw-threat-chip" data-stop="7" data-label="Known malware inside archive" data-packet="quote.zip -> ClamAV in-stream scan">Infected archive</button>
-          <button type="button" class="sfw-threat-chip" data-stop="8" data-label="Unknown file with no signature yet" data-packet="patch_loader.bin · static analysis without execution">Zero-day file</button>
-          <button type="button" class="sfw-threat-chip" data-stop="9" data-label="Permitted everyday HTTPS traffic" data-packet="LAN -> 443 · allowed by explicit policy">Normal HTTPS traffic</button>
+  <section class="home-hero">
+    <div class="home-strata-box"><svg class="home-strata" viewBox="0 0 900 700" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+      <g>
+        <polygon class="s3" points="450,420 900,645 450,870 0,645"/>
+        <polygon class="s2" points="450,270 900,495 450,720 0,495"/>
+        <polygon class="s2e" points="0,495 450,720 450,770 0,545"/>
+        <polygon class="s1" points="450,90 900,315 450,540 0,315"/>
+        <polygon class="s1e" points="0,315 450,540 450,590 0,365"/>
+        <polyline class="edge" points="0,315 450,540 900,315"/>
+      </g>
+    </svg></div>
+    <div class="home-wrap home-hero-grid">
+      <div class="home-hero-text">
+        <h1>{{ $d.hero.title }}</h1>
+        <p class="home-lead">{{ $d.hero.lead }}</p>
+        <div class="home-actions">
+          <a class="btn-a" href="https://demo.stratumfw.com" target="_blank" rel="noopener">{{ $d.hero.demo }}</a>
+          <a class="btn-b" href="{{ $p }}/download/">{{ $d.hero.download }}</a>
         </div>
       </div>
-
-      <div class="sfw-layers-board">
-        <div class="sfw-verdict-bar">
-          <span id="sfw-verdict-text"><strong>.exe disguised as PDF</strong> &rarr; dropped at <strong>Layer 6 (Download Control)</strong> before reaching your network.</span>
-          <span class="sfw-verdict-packet" id="sfw-verdict-packet">invoice_dec.pdf · magic bytes: 4D 5A (MZ executable)</span>
-        </div>
-        <ol class="sfw-layer-list">
-          <li class="sfw-layer-row" data-layer="1">
-            <span class="sfw-layer-num">01</span>
-            <strong class="sfw-layer-name">Blocklists</strong>
-            <span class="sfw-layer-desc">Malicious IP addresses drop at the packet level inside the kernel.</span>
-            <span class="sfw-layer-status">Passed</span>
-          </li>
-          <li class="sfw-layer-row" data-layer="2">
-            <span class="sfw-layer-num">02</span>
-            <strong class="sfw-layer-name">DNS Security</strong>
-            <span class="sfw-layer-desc">Up to 850,000 threat domains. Also flags infected devices on your network.</span>
-            <span class="sfw-layer-status">Passed</span>
-          </li>
-          <li class="sfw-layer-row" data-layer="3">
-            <span class="sfw-layer-num">03</span>
-            <strong class="sfw-layer-name">Web Filter</strong>
-            <span class="sfw-layer-desc">Number rotated? Keyword matching catches it on the very first query.</span>
-            <span class="sfw-layer-status">Passed</span>
-          </li>
-          <li class="sfw-layer-row" data-layer="4">
-            <span class="sfw-layer-num">04</span>
-            <strong class="sfw-layer-name">Application Control</strong>
-            <span class="sfw-layer-desc">Identifies 430+ applications from the server name without decrypting traffic.</span>
-            <span class="sfw-layer-status">Passed</span>
-          </li>
-          <li class="sfw-layer-row" data-layer="5">
-            <span class="sfw-layer-num">05</span>
-            <strong class="sfw-layer-name">Intrusion Detection</strong>
-            <span class="sfw-layer-desc">Suricata 8; monitors or blocks independently on every interface.</span>
-            <span class="sfw-layer-status">Passed</span>
-          </li>
-          <li class="sfw-layer-row is-caught" data-layer="6">
-            <span class="sfw-layer-num">06</span>
-            <strong class="sfw-layer-name">Download Control</strong>
-            <span class="sfw-layer-desc">Inspects the first bytes of a file, not what its filename claims.</span>
-            <span class="sfw-layer-status">Stopped at Layer 6</span>
-          </li>
-          <li class="sfw-layer-row is-shielded" data-layer="7">
-            <span class="sfw-layer-num">07</span>
-            <strong class="sfw-layer-name">Anti Virus</strong>
-            <span class="sfw-layer-desc">ClamAV scans downloaded files before they reach the device. Signatures refresh 12 times a day.</span>
-            <span class="sfw-layer-status">Shielded</span>
-          </li>
-          <li class="sfw-layer-row is-shielded" data-layer="8">
-            <span class="sfw-layer-num">08</span>
-            <strong class="sfw-layer-name">Zero-Day Protection</strong>
-            <span class="sfw-layer-desc">Examines files without a known signature yet, without executing them.</span>
-            <span class="sfw-layer-status">Shielded</span>
-          </li>
-          <li class="sfw-layer-row is-shielded" data-layer="9">
-            <span class="sfw-layer-num">09</span>
-            <strong class="sfw-layer-name">Your Network</strong>
-            <span class="sfw-layer-desc">Every interface starts closed; no traffic crosses between networks until you allow it.</span>
-            <span class="sfw-layer-status">Shielded</span>
-          </li>
-        </ol>
-      </div>
+      <figure class="home-hero-shot">
+        <img src="/images/home/dashboard.webp" srcset="/images/home/dashboard-960.webp 960w, /images/home/dashboard.webp 1920w" sizes="(max-width: 1000px) 94vw, 860px" width="1920" height="1206" alt="{{ $d.hero.shot }}" fetchpriority="high">
+      </figure>
     </div>
   </section>
 
-  <!-- 2. TRAFFIC LOG -->
-  <section class="sfw-stratum">
-    <div class="sfw-container">
-      <span class="sfw-depth-tag">Log &amp; Monitor &middot; Traffic Log</span>
-      <h2>See every connection crossing your network</h2>
-      <p class="sfw-lead">From the moment it is enabled, Traffic Log records allowed and blocked connections: who, where, with which application, and how much data.</p>
+  <section class="home-facts" aria-label="Stratum FW">
+    <dl class="home-wrap">
+      {{- range $d.facts }}
+      <div><dt>{{ .k }}</dt><dd>{{ .v }}</dd></div>
+      {{- end }}
+    </dl>
+  </section>
 
-      <div class="sfw-tlog-panel">
-        <div class="sfw-tlog-toolbar">
-          <div class="sfw-tab-group" role="tablist">
-            <button type="button" class="sfw-tab-btn is-active" data-map-mode="blocked">Blocked attacks</button>
-            <button type="button" class="sfw-tab-btn" data-map-mode="outbound">Outbound traffic</button>
-          </div>
-          <span class="sfw-sample-note">Map and flow diagram are drawn with sample data.</span>
+  <section class="home-sec" id="layers">
+    <div class="home-wrap">
+      <div class="home-head">
+        <h2>{{ $d.layers.title }}</h2>
+        <p>{{ $d.layers.lead }}</p>
+      </div>
+      <div class="layers" data-layers>
+        <div class="layers-list" role="tablist" aria-orientation="vertical" aria-label="{{ $d.layers.title }}">
+          {{- range $i, $x := $d.layers.items }}
+          <button type="button" role="tab" id="tab-{{ $x.id }}" aria-controls="pane-{{ $x.id }}" aria-selected="{{ if eq $i 1 }}true{{ else }}false{{ end }}"{{ if ne $i 1 }} tabindex="-1"{{ end }}>{{ $x.name }}</button>
+          {{- end }}
         </div>
-
-        <div class="sfw-tlog-visuals">
-          <div class="sfw-map-box">
-            <div class="sfw-vis-caption">
-              <span>SAMPLE WORLD MAP</span>
-              <span>pflow &middot; GeoIP</span>
+        <div class="layers-panes">
+          {{- range $i, $x := $d.layers.items }}
+          <div role="tabpanel" id="pane-{{ $x.id }}" aria-labelledby="tab-{{ $x.id }}"{{ if ne $i 1 }} hidden{{ end }}>
+            <div class="layers-text">
+              <h3>{{ $x.name }}</h3>
+              <p>{{ $x.d }} <a href="{{ $p }}{{ $x.url }}">{{ $d.layers.more }}</a></p>
             </div>
-            <svg class="sfw-svg-fluid" viewBox="0 0 540 230" role="img" aria-label="Traffic Log World Map">
-              <rect width="540" height="230" rx="6" fill="#0E0A1B"/>
-              <!-- Subtle graticule -->
-              <g stroke="rgba(250,247,242,0.06)" stroke-width="1">
-                <line x1="0" y1="58" x2="540" y2="58"/>
-                <line x1="0" y1="115" x2="540" y2="115"/>
-                <line x1="0" y1="172" x2="540" y2="172"/>
-                <line x1="135" y1="0" x2="135" y2="230"/>
-                <line x1="270" y1="0" x2="270" y2="230"/>
-                <line x1="405" y1="0" x2="405" y2="230"/>
-              </g>
-              <!-- Simplified continental silhouettes -->
-              <g fill="rgba(250,247,242,0.11)" stroke="rgba(250,247,242,0.18)" stroke-width="0.7">
-                <path d="M52,48 L138,42 L162,76 L132,114 L96,120 L62,92 Z"/>
-                <path d="M132,132 L172,138 L184,186 L154,214 L136,178 Z"/>
-                <path d="M236,46 L312,40 L330,72 L302,96 L252,94 L232,70 Z"/>
-                <path d="M248,104 L308,104 L322,154 L292,198 L258,172 Z"/>
-                <path d="M332,48 L456,44 L478,96 L432,126 L356,114 L334,82 Z"/>
-                <path d="M418,154 L476,152 L486,192 L434,198 Z"/>
-              </g>
-              <!-- Blocked attacks mode -->
-              <g id="sfw-map-blocked">
-                <path d="M98,74 Q198,22 298,86" fill="none" stroke="#FB7185" stroke-width="1.7" stroke-dasharray="4 3"/>
-                <path d="M424,78 Q362,30 298,86" fill="none" stroke="#FB7185" stroke-width="1.9" stroke-dasharray="4 3"/>
-                <path d="M372,58 Q336,42 298,86" fill="none" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
-                <path d="M162,162 Q226,118 298,86" fill="none" stroke="#FB7185" stroke-width="1.5" stroke-dasharray="4 3"/>
-                <circle cx="98" cy="74" r="3.5" fill="#FB7185"/>
-                <circle cx="424" cy="78" r="4" fill="#FB7185"/>
-                <circle cx="372" cy="58" r="3.5" fill="#F59E0B"/>
-                <circle cx="162" cy="162" r="3.5" fill="#FB7185"/>
-              </g>
-              <!-- Outbound allowed traffic mode -->
-              <g id="sfw-map-outbound" style="display:none;">
-                <path d="M298,86 Q276,58 258,66" fill="none" stroke="#34D399" stroke-width="2"/>
-                <path d="M298,86 Q210,36 122,72" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-                <path d="M298,86 Q370,56 442,88" fill="none" stroke="#34D399" stroke-width="1.6"/>
-                <circle cx="258" cy="66" r="3.5" fill="#34D399"/>
-                <circle cx="122" cy="72" r="3.5" fill="#38BDF8"/>
-                <circle cx="442" cy="88" r="3.5" fill="#34D399"/>
-              </g>
-              <!-- Firewall appliance node -->
-              <circle cx="298" cy="86" r="9" fill="rgba(245,158,11,0.25)"/>
-              <circle cx="298" cy="86" r="4.5" fill="#FBBF24"/>
-              <text x="311" y="90" fill="#FAF7F2" font-family="JetBrains Mono, monospace" font-size="10.5">Your firewall</text>
-            </svg>
+            <img src="/images/home/{{ $x.id }}.webp" width="1520" height="1000" alt="Stratum FW: {{ $x.name }}" loading="lazy">
           </div>
-
-          <div class="sfw-sankey-box">
-            <div class="sfw-vis-caption">
-              <span>INTERFACE FLOWS</span>
-              <span>LAN &middot; VLAN 20 &middot; VLAN 30</span>
-            </div>
-            <svg class="sfw-svg-fluid" viewBox="0 0 380 230" role="img" aria-label="Interface flows diagram">
-              <rect width="380" height="230" rx="6" fill="#0E0A1B"/>
-              <!-- Left source nodes -->
-              <rect x="16" y="26" width="10" height="54" rx="2" fill="#FBBF24"/>
-              <text x="34" y="49" fill="#FAF7F2" font-size="11.5" font-weight="600">Office (LAN)</text>
-              <text x="34" y="65" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">18.4 GB</text>
-
-              <rect x="16" y="98" width="10" height="44" rx="2" fill="#A78BFA"/>
-              <text x="34" y="117" fill="#FAF7F2" font-size="11.5" font-weight="600">Guest Wi-Fi</text>
-              <text x="34" y="133" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">6.1 GB</text>
-
-              <rect x="16" y="160" width="10" height="44" rx="2" fill="#FB7185"/>
-              <text x="34" y="179" fill="#FAF7F2" font-size="11.5" font-weight="600">Cameras</text>
-              <text x="34" y="195" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">0 B WAN</text>
-
-              <!-- Flow ribbons -->
-              <path d="M122,46 C195,46 195,44 258,44" fill="none" stroke="rgba(251,191,36,0.42)" stroke-width="22"/>
-              <path d="M122,66 C195,66 195,115 258,115" fill="none" stroke="rgba(52,211,153,0.34)" stroke-width="10"/>
-              <path d="M122,114 C195,114 195,62 258,62" fill="none" stroke="rgba(167,139,250,0.36)" stroke-width="14"/>
-              <path d="M122,128 C195,128 195,174 258,174" fill="none" stroke="rgba(251,113,133,0.38)" stroke-width="9"/>
-              <path d="M122,182 C195,182 195,188 258,188" fill="none" stroke="rgba(251,113,133,0.52)" stroke-width="14"/>
-
-              <!-- Right destination nodes -->
-              <rect x="258" y="28" width="10" height="52" rx="2" fill="#34D399"/>
-              <text x="276" y="51" fill="#FAF7F2" font-size="11.5" font-weight="600">HTTPS / Work</text>
-              <text x="276" y="67" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">:443 TLS</text>
-
-              <rect x="258" y="98" width="10" height="36" rx="2" fill="#38BDF8"/>
-              <text x="276" y="115" fill="#FAF7F2" font-size="11.5" font-weight="600">DNS / NTP</text>
-              <text x="276" y="129" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">DNSSEC</text>
-
-              <rect x="258" y="156" width="10" height="48" rx="2" fill="#FB7185"/>
-              <text x="276" y="177" fill="#FB7185" font-size="11.5" font-weight="600">Blocked</text>
-              <text x="276" y="193" fill="#9E958E" font-family="JetBrains Mono, monospace" font-size="10">Drop / Rule</text>
-            </svg>
-          </div>
-        </div>
-
-        <div class="sfw-tlog-cols">
-          <div class="sfw-tlog-col">
-            <h3>Where each network’s traffic goes</h3>
-            <p>Interface flows tracks office, guest, and camera networks separately — including what was blocked.</p>
-          </div>
-          <div class="sfw-tlog-col">
-            <h3>Connections open right now</h3>
-            <p>The Open now view lists active transfers live, naming the exact rule behind every blocked row.</p>
-          </div>
-          <div class="sfw-tlog-col">
-            <h3>Logs stay on your disk</h3>
-            <p>Detailed records stay on the appliance disk for 30 days by default. Only administrators can open them, and every access is written to the audit log.</p>
-          </div>
+          {{- end }}
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. 120-SECOND AUTO-REVERT -->
-  <section class="sfw-stratum">
-    <div class="sfw-container">
-      <div class="sfw-split-2">
-        <div class="sfw-prose-stack">
-          <span class="sfw-depth-tag">Smart Apply &middot; OpenZFS</span>
-          <h2>You cannot lock yourself out</h2>
-          <p>When you apply a change that could cut your management access, a 120-second timer starts. If you do not confirm, the firewall reverts to its previous working configuration automatically.</p>
-          <p>Ordinary rule edits have no waiting prompt — they take effect right away. System updates also install into a separate ZFS boot environment, keeping the previous release one reboot away.</p>
+  <section class="home-sec home-dark" id="ha">
+    <div class="home-wrap">
+      <div class="ha-grid">
+        <div class="home-head">
+          <h2>{{ $d.ha.title }}</h2>
+          <p>{{ $d.ha.lead }}</p>
+          <ul class="home-points">{{ range $d.ha.points }}<li>{{ . }}</li>{{ end }}</ul>
+          <a class="home-link" href="{{ $p }}/manual/system-high-availability/">{{ $d.ha.more }}</a>
         </div>
+        <svg class="ha-draw" viewBox="0 0 560 420" role="img" aria-label="{{ $d.ha.aria }}">
+          <g class="ha-net"><rect x="180" y="8" width="200" height="52" rx="4"/><text x="280" y="40" text-anchor="middle">{{ $d.ha.net }}</text></g>
+          <g class="ha-net"><rect x="180" y="360" width="200" height="52" rx="4"/><text x="280" y="392" text-anchor="middle">{{ $d.ha.lan }}</text></g>
+          <path class="ha-live" d="M250 60 V100 H130 V150"/><path class="ha-live" d="M130 270 V320 H250 V360"/>
+          <path class="ha-idle" d="M310 60 V100 H430 V150"/><path class="ha-idle" d="M430 270 V320 H310 V360"/>
+          <path class="ha-sync" d="M236 210 H324"/><text class="ha-small" x="280" y="198" text-anchor="middle">{{ $d.ha.sync }}</text>
+          <g class="ha-dev is-live"><rect x="24" y="150" width="212" height="120" rx="6"/><text x="46" y="190">{{ $d.ha.a }}</text><circle cx="52" cy="232" r="6"/><text class="ha-state" x="68" y="238">{{ $d.ha.as }}</text></g>
+          <g class="ha-dev"><rect x="324" y="150" width="212" height="120" rx="6"/><text x="346" y="190">{{ $d.ha.b }}</text><circle cx="352" cy="232" r="6"/><text class="ha-state" x="368" y="238">{{ $d.ha.bs }}</text></g>
+        </svg>
+      </div>
+      <img class="ha-shot" src="/images/home/dashboard-ha.webp" width="1600" height="331" alt="{{ $d.ha.shot }}" loading="lazy">
+    </div>
+  </section>
 
-        <div class="sfw-rollback-card">
-          <div class="sfw-rb-field" id="sfw-rb-field">
-            <span class="sfw-rb-label">LAN address</span>
-            <span><span class="sfw-rb-old">192.168.1.1/24</span> <span class="sfw-rb-new">10.20.0.1/24</span></span>
-          </div>
-          <div class="sfw-rb-timer-row">
-            <span class="sfw-rb-seconds" id="sfw-rb-sec">120 seconds</span>
-            <span class="sfw-rb-state" id="sfw-rb-state">Click Apply, then wait without touching anything.</span>
-          </div>
-          <div class="sfw-rb-bar-track">
-            <div class="sfw-rb-bar-fill" id="sfw-rb-bar"></div>
-          </div>
-          <div class="sfw-rb-actions">
-            <button type="button" class="sfw-rb-btn sfw-rb-btn--apply" id="sfw-rb-apply">Apply</button>
-            <button type="button" class="sfw-rb-btn sfw-rb-btn--keep" id="sfw-rb-keep" disabled>Keep</button>
-          </div>
-          <p class="sfw-rb-hint">This preview counts down ten times faster.</p>
-        </div>
+  <section class="home-sec" id="traffic-log">
+    <div class="home-wrap">
+      <div class="home-head">
+        <h2>{{ $d.log.title }}</h2>
+        <p>{{ $d.log.lead }} <a class="home-link" href="{{ $p }}/manual/log-monitor-traffic-log/">{{ $d.log.more }}</a></p>
+      </div>
+      <div class="log-grid">
+        <img class="shot log-main" src="/images/home/tl-live.webp" width="1700" height="1098" alt="{{ $d.log.shot }}" loading="lazy">
+        <figure><img class="shot" src="/images/home/tl-map.webp" width="1400" height="917" alt="{{ $d.log.map }}" loading="lazy"><figcaption>{{ $d.log.mapc }}</figcaption></figure>
+        <figure><img class="shot" src="/images/home/tl-flows.webp" width="1400" height="823" alt="{{ $d.log.flows }}" loading="lazy"><figcaption>{{ $d.log.flowsc }}</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <!-- 4. AI ASSISTANT -->
-  <section class="sfw-stratum sfw-stratum--violet">
-    <div class="sfw-container">
-      <div class="sfw-split-2">
-        <div>
-          <span class="sfw-depth-tag">Read-Only Diagnostics &middot; IP Masking</span>
-          <h2>Ask your firewall questions</h2>
-          <p class="sfw-lead">The built-in assistant reads live status and answers in plain language. It cannot change any setting.</p>
-          <ul class="sfw-bullet-list">
-            <li>Your public IP addresses are replaced with aliases before leaving for the cloud.</li>
-            <li>It never sees passwords, private keys, or VPN secrets.</li>
-            <li>Works with Claude, OpenAI, Gemini, DeepSeek, or Ollama on your own network.</li>
-          </ul>
-          <a href="/product/ai-assistant/" class="sfw-text-link">Meet the assistant &rarr;</a>
-        </div>
-
-        <div class="sfw-ai-card">
-          <div class="sfw-ai-head">
-            <div class="sfw-tab-group" role="tablist">
-              <button type="button" class="sfw-tab-btn is-active" data-ai-view="user">What you see</button>
-              <button type="button" class="sfw-tab-btn" data-ai-view="model">What the model sees</button>
-            </div>
-          </div>
-          <div class="sfw-ai-body">
-            <div class="sfw-chat-q">What was blocked in the last hour? Is WAN2 healthy?</div>
-            <div class="sfw-chat-a">
-              <p>312 packets were blocked in the last hour. The most persistent address was <span class="sfw-ip-token" id="sfw-ai-ip1">198.51.100.24</span>, probing closed ports 22 and 3389.</p>
-              <p>WAN2 is online: <span class="sfw-ip-token" id="sfw-ai-ip2">203.0.113.10</span>, latency 16 ms, 0% packet loss.</p>
-            </div>
-          </div>
-          <div class="sfw-ai-foot">
-            <span id="sfw-ai-note">Sample conversation</span>
-            <span>Read-Only &middot; MCP</span>
-          </div>
-        </div>
+  <section class="home-sec home-tint" id="ai">
+    <div class="home-wrap ai-grid">
+      <div class="home-head">
+        <h2>{{ $d.ai.title }}</h2>
+        <p>{{ $d.ai.lead }}</p>
+        <ul class="home-points">{{ range $d.ai.points }}<li>{{ . }}</li>{{ end }}</ul>
+        <a class="home-link" href="{{ $p }}/manual/diagnostics-ai-assistant/">{{ $d.ai.more }}</a>
       </div>
+      <img class="shot" src="/images/home/ai.webp" width="1240" height="972" alt="{{ $d.ai.shot }}" loading="lazy">
     </div>
   </section>
 
-  <!-- 5. WHAT CHANGED IN DECEMBER -->
-  <section class="sfw-stratum sfw-stratum--violet">
-    <div class="sfw-container">
-      <span class="sfw-depth-tag">Release Cadence &middot; December 2026</span>
-      <h2>What changed in December</h2>
-      <p class="sfw-lead">Most recent releases came directly from requests by customers and partners running appliances in the field.</p>
+  <section class="home-sec" id="included">
+    <div class="home-wrap">
+      <div class="home-head">
+        <h2>{{ $d.inc.title }}</h2>
+      </div>
+      <div class="inc-grid">
+        {{- range $d.inc.cols }}
+        <div><h3>{{ .h }}</h3><ul>{{ range .l }}<li>{{ . }}</li>{{ end }}</ul></div>
+        {{- end }}
+      </div>
+      <a class="home-link" href="{{ $p }}/manual/">{{ $d.inc.more }}</a>
+    </div>
+  </section>
 
-      <ol class="sfw-releases-grid">
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.49.0</span>
-            <span class="sfw-release-date">17 Dec 2026</span>
-          </div>
-          <h3>Trusted Devices</h3>
-          <p>Selected devices such as IPTV boxes or smart TVs can be excluded from filters by IP or MAC address.</p>
+  <section class="home-sec home-tint" id="requirements">
+    <div class="home-wrap run-grid">
+      <div class="home-head">
+        <h2>{{ $d.run.title }}</h2>
+        <p>{{ $d.run.lead }}</p>
+        <table class="run-table">
+          <thead><tr>{{ range $d.run.th }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+          <tbody>{{ range $d.run.rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c }}</th>{{ else }}<td>{{ $c }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
+        </table>
+        <p class="run-note">{{ $d.run.note }}</p>
+      </div>
+      <dl class="run-env">
+        {{- range $d.run.env }}
+        <div><dt>{{ if .url }}<a href="{{ $p }}{{ .url }}">{{ .h }}</a>{{ else }}{{ .h }}{{ end }}</dt><dd>{{ .d }}</dd></div>
+        {{- end }}
+        <a class="home-link" href="{{ $p }}/product/hardware/">{{ $d.run.more }}</a>
+      </dl>
+    </div>
+  </section>
+
+  <section class="home-sec home-dark home-start" id="start">
+    <div class="home-wrap">
+      <div class="home-head"><h2>{{ $d.start.title }}</h2></div>
+      <ol class="start-steps">
+        {{- range $d.start.steps }}
+        <li>
+          <h3>{{ .h }}</h3>
+          <p>{{ .d }}</p>
+          <a class="home-link" href="{{ if hasPrefix .u "http" }}{{ .u }}{{ else }}{{ $p }}{{ .u }}{{ end }}"{{ if hasPrefix .u "http" }} target="_blank" rel="noopener"{{ end }}>{{ .a }}</a>
+          {{- with .u2 }}<a class="home-link" href="{{ $p }}{{ . }}">{{ end }}{{ with .a2 }}{{ . }}</a>{{ end }}
         </li>
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.48</span>
-            <span class="sfw-release-date">17 Dec 2026</span>
-          </div>
-          <h3>Control Center</h3>
-          <p>Redesigned opening screen with Anti Virus and zero-day events upfront and update check right at the top.</p>
-        </li>
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.47.0</span>
-            <span class="sfw-release-date">15 Dec 2026</span>
-          </div>
-          <h3>Zero-Day Protection</h3>
-          <p>Files without a known signature undergo static analysis directly on the firewall without execution.</p>
-        </li>
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.46.0</span>
-            <span class="sfw-release-date">15 Dec 2026</span>
-          </div>
-          <h3>DNS Security, Anti Virus</h3>
-          <p>Protection engines unified under a single Security menu. Keep confirmation is now asked only when access could be cut.</p>
-        </li>
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.45.0</span>
-            <span class="sfw-release-date">15 Dec 2026</span>
-          </div>
-          <h3>Traffic Log, Network Users</h3>
-          <p>World-map traffic log, address objects, built-in service groups, and per-user web filtering.</p>
-        </li>
-        <li class="sfw-release-card">
-          <div class="sfw-release-meta">
-            <span class="sfw-release-ver">0.44.0</span>
-            <span class="sfw-release-date">14 Dec 2026</span>
-          </div>
-          <h3>Stratum Central</h3>
-          <p>Firewalls connect to a central management console and are monitored from one place.</p>
-        </li>
+        {{- end }}
       </ol>
-
-      <a href="/download/#changelog" class="sfw-text-link">All release notes &rarr;</a>
-    </div>
-  </section>
-
-  <!-- 6. EVERYTHING OUT OF THE BOX -->
-  <section class="sfw-stratum sfw-stratum--violet">
-    <div class="sfw-container">
-      <span class="sfw-depth-tag">Full Stack Included &middot; Zero Add-On Fees</span>
-      <h2>Everything out of the box</h2>
-
-      <div class="sfw-box-grid">
-        <div class="sfw-box-col">
-          <h3>Network</h3>
-          <ul>
-            <li>Multi-WAN with automatic failover</li>
-            <li>VLANs, Virtual IPs, and static routes</li>
-            <li>DHCP and DNSSEC-validating DNS</li>
-            <li>Per-network or per-device bandwidth limits</li>
-            <li>IPv6 on WAN, including PPPoE</li>
-            <li>Scheduled rules and 1:1 NAT</li>
-          </ul>
-        </div>
-        <div class="sfw-box-col">
-          <h3>VPN</h3>
-          <ul>
-            <li>OpenVPN</li>
-            <li>WireGuard</li>
-            <li>Site-to-site WireGuard</li>
-            <li>IPsec: FortiGate, MikroTik, Cisco, pfSense, OPNsense</li>
-            <li>Expose only selected networks per user</li>
-          </ul>
-        </div>
-        <div class="sfw-box-col">
-          <h3>Users &amp; guests</h3>
-          <ul>
-            <li>Per-user and per-group web filtering</li>
-            <li>Guest Wi-Fi captive portal, RADIUS</li>
-            <li>Law 5651 connection log export</li>
-            <li>Per-device site activity visibility</li>
-            <li>Active Directory sessions (preview)</li>
-          </ul>
-        </div>
-        <div class="sfw-box-col">
-          <h3>Management</h3>
-          <ul>
-            <li>Admin, Operator, and Read-Only roles</li>
-            <li>Two-factor sign-in</li>
-            <li>Encrypted automatic backups to SFTP or SMB</li>
-            <li>Signed updates, ZFS rollback to prior release</li>
-            <li>MCP server for Claude, ChatGPT, and Gemini</li>
-            <li>SNMP</li>
-          </ul>
-        </div>
-      </div>
-
-      <a href="/manual/" class="sfw-text-link">Explore full details in the User Manual &rarr;</a>
-    </div>
-  </section>
-
-  <!-- 7. MIGRATE FROM OPNSENSE WITH A SINGLE FILE -->
-  <section class="sfw-stratum sfw-stratum--violet">
-    <div class="sfw-container">
-      <div class="sfw-split-2">
-        <div>
-          <span class="sfw-depth-tag">Migration Wizard &middot; config.xml</span>
-          <h2>Switch from OPNsense with a single file</h2>
-          <ol class="sfw-opn-steps">
-            <li>Upload your OPNsense backup (config.xml) to the panel.</li>
-            <li>Map old interface ports to the ports on the new appliance.</li>
-            <li>Review the report: what moved, what changed, what was skipped, and why.</li>
-            <li>Apply when satisfied. Nothing is written until that moment.</li>
-          </ol>
-          <a href="/compare/" class="sfw-text-link">Compare with OPNsense, pfSense, and others &rarr;</a>
-        </div>
-
-        <div class="sfw-opn-table-card">
-          <h3>What comes over from your backup</h3>
-          <table class="sfw-table">
-            <tbody>
-              <tr><td>Ports, VLANs, gateways</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
-              <tr><td>Firewall rules, NAT, aliases</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
-              <tr><td>DHCP pools and reservations</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
-              <tr><td>DNS blocklists</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
-              <tr><td>OpenVPN users and certificates</td><td><span class="sfw-badge-ok">Migrated</span></td></tr>
-              <tr><td>IPsec, WireGuard, and plugins</td><td><span class="sfw-badge-manual">Set up manually</span></td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8. FROM OFFICE CORNER TO SERVER ROOM -->
-  <section class="sfw-stratum sfw-stratum--violet">
-    <div class="sfw-container">
-      <span class="sfw-depth-tag">Hardware &amp; Virtualization</span>
-      <h2>From office corner to server room</h2>
-
-      <div class="sfw-hw-layout">
-        <div class="sfw-hw-photo">
-          <img src="/images/hardware-stratum-family.jpg" alt="Stratum FW 4-port desktop, 8-port branch, and 12-port 1U rack appliances" loading="lazy">
-        </div>
-
-        <div>
-          <div class="sfw-hw-cards">
-            <div class="sfw-hw-card">
-              <strong>4-port, desktop</strong>
-              <span>Fanless and silent, 4 RJ45</span>
-            </div>
-            <div class="sfw-hw-card">
-              <strong>8-port, branch</strong>
-              <span>2 SFP+, 6 RJ45</span>
-            </div>
-            <div class="sfw-hw-card">
-              <strong>12-port, 1U rack</strong>
-              <span>4 SFP+, 8 RJ45</span>
-            </div>
-            <div class="sfw-hw-card">
-              <strong>Your own hardware</strong>
-              <span>64-bit x86 server or Proxmox, ESXi, KVM, Hyper-V virtual machine</span>
-            </div>
-          </div>
-          <a href="/product/hardware/" class="sfw-text-link">Explore hardware profiles &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 9. INSTALL AND TRY IT TONIGHT -->
-  <section class="sfw-stratum sfw-stratum--violet" style="border-bottom:none;">
-    <div class="sfw-container">
-      <div class="sfw-install-grid">
-        <div class="sfw-install-main">
-          <span class="sfw-depth-tag">Installer Media &middot; FreeBSD 15.1 amd64</span>
-          <h2>Install and try it tonight</h2>
-          <p class="sfw-lead" style="margin-bottom:0;">Start with the 0.39.5 installer image, then update to the latest release from the panel.</p>
-          <div class="sfw-install-btns">
-            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.iso" class="sfw-btn-primary">Download ISO (1.3 GB)</a>
-            <a href="https://update.stratumfw.com/packages/stratum-fw-0.39.5-amd64.img" class="sfw-btn-secondary">Serial console IMG (1.5 GB)</a>
-          </div>
-          <a href="/download/" class="sfw-text-link">SHA-256 checksums and installation steps &rarr;</a>
-        </div>
-
-        <div class="sfw-install-help">
-          <h3>Want to set it up together with us?</h3>
-          <p>For installation, migration, and ongoing maintenance, a short email describing your network is enough: <a href="mailto:info@stratumfw.com" class="sfw-mail">info@stratumfw.com</a></p>
-          <a href="/company/contact/" class="sfw-text-link">Contact page &rarr;</a>
-        </div>
-      </div>
+      <p class="start-foot"><span>{{ $d.start.ver }}</span> <span>{{ $d.start.mail }} <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
     </div>
   </section>
 

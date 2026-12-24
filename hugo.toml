@@ -13,7 +13,7 @@ disableKinds = ["taxonomy", "term"]
     title = 'Stratum Firewall (FW)'
     [languages.en.params]
       tagline = 'Free FreeBSD Network Firewall & pfSense Alternative'
-      description = 'Stratum Firewall is a free, subscription-free FreeBSD firewall OS. It combines pf packet filtering with a modern FastAPI management panel, kernel WireGuard and IPsec VPNs, layered threat blocking and a read-only AI assistant.'
+      description = 'Stratum FW is a free firewall for your own hardware or virtual machine. It brings threat protection, OpenVPN, WireGuard and IPsec, traffic records, High Availability and an AI assistant together in one web panel.'
       companyName = 'Stratum Security'
       contactEmail = 'info@stratumfw.com'
       docsURL = '/resources/documentation/'
@@ -140,7 +140,7 @@ disableKinds = ["taxonomy", "term"]
     title = 'Stratum Firewall (FW)'
     [languages.tr.params]
       tagline = 'ücretsiz ve aboneliksiz FreeBSD güvenlik duvarı (pfSense & OPNsense Alternatifi)'
-      description = 'Stratum Firewall, FreeBSD tabanlı kurumsal bir güvenlik duvarı işletim sistemidir. pf paket filtrelemenin saf gücünü, modern FastAPI yönetim paneli, rol tabanlı erişim kontrolü, çekirdek WireGuard ve IPsec VPN, katmanlı tehdit engelleme ve salt okunur bir yapay zeka asistanı ile birleştirir.'
+      description = 'Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz ücretsiz bir güvenlik duvarıdır. Tehdit koruması, OpenVPN, WireGuard ve IPsec, trafik kayıtları, High Availability ve yapay zeka asistanı tek web panelinde.'
       companyName = 'Stratum Security'
       contactEmail = 'info@stratumfw.com'
       docsURL = '/tr/resources/documentation/'

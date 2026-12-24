@@ -66,7 +66,7 @@ and block the address like the sign-in page does.
 
 ### Tools
 
-Each of the 16 tools can be switched off - **everything a tool returns is sent to the AI provider**, so switch off what you
+Each tool can be switched off - **everything a tool returns is sent to the AI provider**, so switch off what you
 do not want to share.
 
 | Tool | Returns |
