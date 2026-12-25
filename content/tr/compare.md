@@ -27,7 +27,7 @@ sections:
     tone: tint
     h: "Hangisi size uygun?"
     cols:
-      - { h: "Stratum FW'yi seçin", l: ["Abonelik istemiyorsanız", "Bütün koruma katmanlarını tek panelde, eklenti kurmadan istiyorsanız", "Türkçe kılavuz ve ürünü geliştirenlerden Türkçe destek istiyorsanız", "OPNsense ayarlarınızı taşıyacaksanız"] }
+      - { h: "Stratum FW'yi seçin", l: ["Abonelik istemiyorsanız", "Bütün koruma katmanlarını tek panelde, eklenti kurmadan istiyorsanız", "Türkçe kılavuz ve ürünü geliştirenlerden Türkçe destek istiyorsanız", "[OPNsense ayarlarınızı taşıyacaksanız](/tr/opnsense-gecisi/)"] }
       - { h: "OPNsense veya pfSense'i seçin", l: ["Kodu tamamen açık bir ürün arıyorsanız (OPNsense)", "Geniş eklenti seçeneğine ihtiyacınız varsa", "İç ağlarınızda IPv6 kullanıyorsanız"] }
       - { h: "FortiGate veya Sophos'u seçin", l: ["Üreticiden hazır cihaz ve küresel destek anlaşması istiyorsanız", "Active Directory gruplarına göre site filtresi şartsa", "Dosyaları bulutta çalıştırarak inceleyen bir sandbox gerekiyorsa"] }
   - type: rows
