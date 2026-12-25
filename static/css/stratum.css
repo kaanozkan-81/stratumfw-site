@@ -159,6 +159,7 @@ main:has(> .home) { max-width: none; padding: 0; margin: 0; }
 .start-steps p { color: #c6d5dc; }
 .start-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; margin-top: 56px !important; padding-top: 24px; border-top: 1px solid #2c4d5f; font-size: 16px; color: #c6d5dc !important; }
 
+@media (min-width: 1121px) and (max-width: 1260px) { .sfw-actions-desktop .sfw-btn-contact { display: none; } }
 @media (max-width: 1120px) {
   .sfw-burger { display: inline-flex; padding: 10px; background: none; border: 0; color: var(--st-ink); cursor: pointer; }
   .sfw-actions-desktop { margin-left: auto; }
@@ -374,3 +375,4 @@ body { font-family: var(--st-font); color: var(--st-ink); }
 @media (max-width: 1000px) {
   .guide-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 40px; } .guide-toc { position: static; max-height: none; } .guide-toc summary { cursor: pointer; padding-right: 32px; position: relative; } .guide-toc summary::after { content: "+"; position: absolute; right: 8px; top: 0; color: var(--st-rust); } .guide-toc details[open] summary::after { content: "–"; }
 }
+.home .home-head + .sec-wide { margin-top: 36px; }

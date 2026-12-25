@@ -15,6 +15,7 @@ sections:
       - { h: "Stratum FW Cloud Edition", d: "The version that runs in front of your cloud servers. It comes ready on the PlusClouds platform, with no ISO to download and install." }
       - { h: "Update server", d: "The server that delivers signed updates to Stratum FW firewalls runs on PlusClouds." }
       - { h: "Stratum Hotspot", d: "The hotspot panel and its RADIUS server are hosted on PlusClouds.", u: "/hotspot/" }
+      - { h: "Stratum SOC", d: "Watches sign-ins and attacks on your cloud servers, with explanations written by PlusClouds AI.", u: "/soc/" }
       - { h: "PlusClouds AI", d: "One of the providers you can choose for AI Assistant.", u: "/product/ai-assistant/" }
   - type: table
     tone: tint
