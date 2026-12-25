@@ -27,7 +27,7 @@ sections:
     tone: tint
     h: "Which one suits you?"
     cols:
-      - { h: "Choose Stratum FW", l: ["If you do not want a subscription", "If you want every layer of protection in one panel, without plugins", "If you want support from the people who build the product", "If you are bringing your OPNsense settings"] }
+      - { h: "Choose Stratum FW", l: ["If you do not want a subscription", "If you want every layer of protection in one panel, without plugins", "If you want support from the people who build the product", "[If you are bringing your OPNsense settings](/opnsense-migration/)"] }
       - { h: "Choose OPNsense or pfSense", l: ["If you need a product with fully open code (OPNsense)", "If you need a wide choice of plugins", "If you use IPv6 on your internal networks"] }
       - { h: "Choose FortiGate or Sophos", l: ["If you want a ready-made appliance and a global support contract from the vendor", "If web filtering by Active Directory group is a must", "If you need a sandbox that runs files in the cloud to examine them"] }
   - type: rows

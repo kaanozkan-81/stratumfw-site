@@ -7,12 +7,13 @@
     {{ partial "crumbs.html" . }}
     <h1>{{ .Title }}</h1>
     {{ with .Params.lead }}<p class="lead">{{ . }}</p>{{ end }}
-    {{ if not .Date.IsZero }}<p class="post-date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ if $tr }}{{ .Date.Day }} {{ index $ay (sub (int .Date.Month) 1) }} {{ .Date.Year }}{{ else }}{{ .Date.Format "2 January 2006" }}{{ end }}</time></p>{{ end }}
+    {{- $d := .Date }}{{ with .Params.updated }}{{ $d = time . }}{{ end }}
+    {{ if not .Date.IsZero }}<p class="post-date">{{ if .Params.updated }}{{ if $tr }}Güncellendi: {{ else }}Updated: {{ end }}{{ end }}<time datetime="{{ $d.Format "2006-01-02" }}">{{ if $tr }}{{ $d.Day }} {{ index $ay (sub (int $d.Month) 1) }} {{ $d.Year }}{{ else }}{{ $d.Format "2 January 2006" }}{{ end }}</time></p>{{ end }}
   </div>
 </section>
 <section class="section">
   <div class="wrap">
-    {{ if lt .Date.Unix (time "2026-12-20").Unix }}
+    {{ if and (lt .Date.Unix (time "2026-12-20").Unix) (not .Params.updated) }}
     <p class="post-note">{{ if $tr }}Bu yazı yayınlandığı günün sürümünü anlatır. Ürün o günden bu yana değişti, güncel bilgi <a href="/tr/manual/">kullanım kılavuzundadır</a>.{{ else }}This article describes the version of its day. The product has changed since then, and the <a href="/manual/">user manual</a> has the current information.{{ end }}</p>
     {{ end }}
     <div class="prose">{{ .Content }}</div>

@@ -17,7 +17,7 @@ sections:
     tone: tint
     h: "Çözmek istediğiniz soruna göre"
     items:
-      - { h: "OPNsense'ten geçmek istiyorum", d: "Ayarlarınızı config.xml dosyasından içe aktarın. OpenVPN kullanıcılarınızın profili değişmez.", u: "/manual/migrating-from-opnsense/" }
+      - { h: "OPNsense'ten geçmek istiyorum", d: "Ayarlarınızı config.xml dosyasından içe aktarın. OpenVPN kullanıcılarınızın profili değişmez.", u: "/opnsense-gecisi/" }
       - { h: "İnternet kesilince iş duruyor", d: "İkinci bir hat ekleyin. Birincisi düşünce trafik kendiliğinden öbürüne geçer.", u: "/manual/interfaces-gateways/" }
       - { h: "Güvenlik duvarı bozulursa ne olacak?", d: "İkinci bir cihazla High Availability kurun, yedek birkaç saniyede devralsın.", u: "/manual/system-high-availability/" }
       - { h: "Şubemde başka marka cihaz var", d: "FortiGate, MikroTik, Cisco ve diğerleriyle IPsec tüneli kurun.", u: "/manual/vpn-ipsec/" }

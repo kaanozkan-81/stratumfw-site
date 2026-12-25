@@ -1,0 +1,17 @@
+{{- /* Structured data. The free firewall is not described on the pages of the other products. */ -}}
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+{{- $base := "https://stratumfw.com/" -}}
+{{- $org := dict "@type" "Organization" "@id" "https://stratumfw.com/#organization" "name" "Stratum Security" "url" $base "logo" "https://stratumfw.com/images/logo.png" "email" .Site.Params.contactEmail "telephone" (replace .Site.Params.contactPhone " " "") "sameAs" (slice "https://github.com/kaanozkan-81/stratum-panel" "https://github.com/kaanozkan-81/stratumfw-site") -}}
+{{- $graph := slice $org -}}
+{{- if in .RelPermalink "/soc/" -}}
+{{- $graph = $graph | append (dict "@type" "SoftwareApplication" "@id" "https://stratumfw.com/#soc" "name" "Stratum SOC" "operatingSystem" "Debian 13" "applicationCategory" "SecurityApplication" "url" .Permalink "description" .Description "image" "https://stratumfw.com/images/soc/durum-en.webp" "author" (dict "@id" "https://stratumfw.com/#organization")) -}}
+{{- else if in .RelPermalink "/hotspot/" -}}
+{{- $graph = $graph | append (dict "@type" "WebApplication" "@id" "https://stratumfw.com/#hotspot" "name" "Stratum Hotspot" "operatingSystem" "All" "applicationCategory" "BusinessApplication" "url" "https://stratumfw.com/hotspot/" "author" (dict "@id" "https://stratumfw.com/#organization")) -}}
+{{- else -}}
+{{- $graph = $graph | append (dict "@type" "SoftwareApplication" "@id" "https://stratumfw.com/#software" "name" "Stratum FW" "alternateName" (slice "Stratum Firewall") "operatingSystem" "FreeBSD 15.1 (amd64)" "applicationCategory" "SecurityApplication" "softwareVersion" .Site.Data.release.current "url" $base "downloadUrl" "https://stratumfw.com/download/" "image" "https://stratumfw.com/images/home/dashboard.webp" "description" (cond $tr "Kendi donanımınıza veya sanal makinenize kurduğunuz ücretsiz güvenlik duvarı." "A free firewall for your own hardware or virtual machine.") "author" (dict "@id" "https://stratumfw.com/#organization") "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD")) -}}
+{{- end -}}
+{{- if and (eq .Section "blog") .IsPage -}}
+{{- $d := .Date -}}{{- with .Params.updated }}{{ $d = time . }}{{ end -}}
+{{- $graph = $graph | append (dict "@type" "Article" "headline" .Title "description" .Description "inLanguage" .Site.Language.Lang "datePublished" (.Date.Format "2006-01-02") "dateModified" ($d.Format "2006-01-02") "mainEntityOfPage" .Permalink "image" "https://stratumfw.com/images/og-stratum-firewall.jpg" "author" (dict "@id" "https://stratumfw.com/#organization") "publisher" (dict "@id" "https://stratumfw.com/#organization")) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

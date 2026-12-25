@@ -1,67 +1,67 @@
 ---
-title: "Çoklu WAN Yedekliliği (Multi-WAN Failover) Nedir ve İşletmeniz Neden Buna İhtiyaç Duyar?"
+title: "Yedek internet hattı: WAN failover nedir, nasıl kurulur?"
 date: 2026-09-16
-author: "Stratum Security Team"
-description: "Kesilen bir internet bağlantısı bir işletmeye üretkenlik ve gelir kaybı olarak binlerce dolara mal olabilir. Çoklu WAN yedekliliği, bağlantılar arasında otomatik olarak geçiş yaparak sizi çevrimiçi tutar."
-tags: ["multi-wan", "failover", "business-continuity", "networking", "is-surekliligi"]
+lastmod: 2026-12-25
+updated: 2026-12-25
+author: "Stratum Security"
+seo_title: "Yedek İnternet Hattı: WAN Failover Nedir, Nasıl Kurulur?"
+description: "İki internet hattıyla kesintide otomatik geçiş: failover nasıl çalışır, hangi hattı yedek almalı, eşikler ne olmalı ve Stratum FW'de nasıl kurulur?"
+lead: "Fiber hat koptuğunda trafik ikinci hatta kendiliğinden geçer. Doğru kurulması için bilmeniz gereken üç şey var."
+tags: ["multi-wan", "failover", "networking", "is-surekliligi"]
 ---
 
-İnternete bağlı olan her işletme — yani her işletme — o anı yaşamıştır. Bağlantı kopar. Satış noktası sistemi işlem yapmayı durdurur. Video görüşmesi cümlenin ortasında donar. Güvendiğiniz bulut uygulaması bir hata döndürür. Birisi "İnternet mi kesildi?" der ve herkes ekranlarından başını kaldırıp bakar.
+## WAN failover nedir?
 
-Küçük bir işletme için bu rahatsız edicidir. Çevrimiçi işlem yapan bir işletme için pahalıdır. Telefonda bir müşterisi olan bir işletme için utanç vericidir.
+WAN, ağınızı internete bağlayan hattır. Failover, asıl hat çalışmadığında trafiğin kendiliğinden yedek hatta geçmesidir. Asıl hat düzelince trafik geri döner.
 
-İyi haber şu ki, bu sorunun iyi bilinen bir çözümü var. Buna **çoklu WAN yedekliliği (multi-WAN failover)** denir ve bir işletmenin ağına yapabileceği en uygun maliyetli yatırımlardan biridir. Bu makale ne olduğunu, nasıl çalıştığını ve bir çözümü değerlendirirken nelere dikkat etmeniz gerektiğini açıklar.
+İşletmede kesinti yalnızca "internet yok" demek değildir. Kart cihazı, telefon santrali, bulut muhasebe ve uzaktan çalışanların VPN'i aynı anda durur.
 
-## Çoklu WAN yedekliliği nedir?
+## Yedek hat nasıl seçilir?
 
-"WAN", Geniş Alan Ağı (Wide Area Network) anlamına gelir — pratikte ağınız ile internet arasındaki bağlantı demektir. "Çoklu WAN" kurulumu, ağınızın birden fazla internet bağlantısına sahip olduğu anlamına gelir. "Yedeklilik" (failover), bir bağlantı başarısız olduğunda trafiğin otomatik olarak diğerine kaydığı anlamına gelir.
+İki hat aynı sağlayıcıdan ve aynı kablodan geliyorsa ikisi birlikte kopabilir. Yedeği farklı bir yoldan seçin:
 
-Bir araya getirildiğinde, çoklu WAN yedekliliği, iki veya daha fazla internet bağlantısı kullanma ve bağlantılardan biri kullanılamaz hale geldiğinde ağınızın otomatik olarak aralarında geçiş yapmasını sağlama uygulamasıdır.
+| Asıl hat | Uygun yedek | Neden? |
+| :--- | :--- | :--- |
+| Fiber | 4G/5G modem | Sokaktaki kablo kopsa da mobil hat çalışır, kurulum beklenmez. |
+| Fiber | Başka sağlayıcının DSL veya kablo hattı | Kota derdi olmaz. |
+| DSL | 4G/5G modem | Santral arızasından etkilenmez. |
 
-Kavram basittir. Uygulama, işlerin ilginçleştiği yerdir.
+Mobil hatta kota varsa yedekteyken büyük yedeklemeleri durdurmayı planlayın.
 
-## Tek bir internet bağlantısı neden bir işletme riskidir?
+## Hattın bozuk olduğu nasıl anlaşılır?
 
-İşletmenizin tek bir internet bağlantısı varsa (bir fiber hat, bir kablo modem veya bir kurumsal DSL devresi), ağınızın kullanılabilirliğinin tamamen o tek bağlantıya bağlı olduğunu kabul etmişsinizdir. Bu bağımlılığın sonuçları vardır:
+En sık yapılan hata yalnızca kabloya bakmaktır. Modemin ışığı yanarken internet gitmiş olabilir. Bu yüzden güvenlik duvarı hattın öbür ucuna düzenli olarak ping atar, kayıp ve gecikmeyi ölçer.
 
-- **ISS (İnternet Servis Sağlayıcı) kesintileri nadir değildir.** Fiber kesintileri olur. Yukarı akış yönlendirme sorunları olur. Planlı bakım olur.
-- **Donanım arızalanır.** Modemler arızalanır. Kablolar bozulur. Hava koşulları fiziksel altyapıyı etkiler.
-- **SLA'nız (Hizmet Seviyesi Anlaşması) kesintiyi önlemez.** Bir SLA size kredi kazandırır. Satış noktası sisteminizi çevrimiçi hale getirmez.
-- **Kurtarma zaman alır.** "Hızlı" bir ISS yanıtı bile saatlerle ölçülür, dakikalarla değil.
+- **Çok hassas ayar:** Kısa bir dalgalanmada hatlar arasında gidip gelirsiniz.
+- **Çok gevşek ayar:** Hat kullanılmazken bile değişmez.
+- **Yalnızca sağlayıcının modemini yoklamak:** Modem yanıt verir ama arkasında internet yoktur. İnternetteki bir adresi yoklayın.
 
-Kesinti süresinin her dakikasının bir maliyeti vardır. Bazı işletmeler için bu maliyetin ölçülmesi kolaydır — bir restoran kartları işleyemez, bir hukuk firması dava dosyalarına erişemez, bir perakendeci envanteri kontrol edemez. Diğerleri için daha dolaylıdır ama yine de gerçektir: kaybedilen üretkenlik, hayal kırıklığına uğramış müşteriler, çalışanların tıkanıp kalması.
+## Geçişte açık bağlantılara ne olur?
 
-## Yedeklilik (Failover) gerçekte nasıl çalışır?
+Yedek hattın genel IP adresi farklıdır, bu yüzden açık bağlantıların çoğu geçişte kopar. Web sayfaları ve çoğu uygulama kendiliğinden yeniden bağlanır, görüntülü görüşme kısa süre kesilebilir. Hiçbir ürün bunu tamamen gizleyemez.
 
-İyi tasarlanmış bir yedeklilik sisteminin dört bileşeni vardır: algılama, karar verme, geçiş ve kurtarma.
+## Stratum FW'de nasıl kurulur?
 
-### 1. Algılama
-Sistem bir bağlantının gerçekten çalışıp çalışmadığını belirlemelidir. Bu kulağa geldiğinden daha zordur. Bir arayüzün "açık" olması bağlantının işlevsel olduğu anlamına gelmez.
+1. İkinci hattı bir porta takın ve **Interfaces** sayfasında WAN olarak tanımlayın.
+2. **Interfaces > Gateways** sayfasında her hatta farklı bir **Monitor address** verin, örneğin birine `1.1.1.1`, öbürüne `8.8.8.8`.
+3. Asıl hattın **Priority** değerini düşük bırakın. Küçük sayı önceliklidir.
+4. **WAN failover** kartındaki geçiş ayarını açın ve **Apply** deyin. Bu ayar kurulumda kapalı gelir.
+5. Asıl hattın kablosunu çekip deneyin. Geçiş bildirimi Telegram veya e-postayla da gelebilir.
 
-İyi yedeklilik sistemleri birden fazla algılama yöntemi kullanır:
-- **Fiziksel bağlantı durumu:** Arayüz açık mı?
-- **ICMP (ping) kontrolleri:** Güvenilir uzak ana bilgisayarlara ulaşabiliyor muyuz?
-- **HTTP/HTTPS kontrolleri:** Bilinen bir uç noktaya ulaşıp geçerli bir yanıt alabiliyor muyuz?
-- **DNS kontrolleri:** Sabit olduğunu bildiğimiz bir adı çözümleyebiliyor muyuz?
+![Hatların durumu, gecikme ve kayıp](/images/manual/v055/gateways.png)
 
-### 2. Karar Verme
-Bir bağlantı sağlıksız kabul edildiğinde, sistemin ne yapacağına karar vermesi gerekir. İki yaygın mod:
-- **Aktif/Pasif yedeklilik:** Bir bağlantı birincil, diğeri yedektir.
-- **Yük Dengeleme (Aktif/Aktif):** Trafik mevcut tüm bağlantılara dağıtılır.
+Hatlar saniyede bir yoklanır, karar son 30 saniyeye göre verilir:
 
-### 3. Geçiş
-Yedeklilik kararı verildiğinde, trafik gerçekte nasıl hareket eder? Bu, doğru yapılması en zor kısımdır.
-İyi tasarlanmış sistemler bunu zarifçe yönetir:
-- **Durum bilgili izleme:** Sistem aktif oturumları izler ve mümkün olduğunda bunları korumaya çalışır.
-- **Hızlı geçiş:** Geçiş bir veya iki saniye içinde gerçekleşir.
+| Ayar | Varsayılan |
+| :--- | :--- |
+| Hat hangi kayıpta kapalı sayılır? | %20 |
+| Hangi gecikmede kapalı sayılır? | 500 ms |
+| Asıl hat düzelince kaç saniye beklenir? | 60 |
 
-### 4. Kurtarma
-Başarısız bağlantı geri geldiğinde ne olur? İki yaklaşım vardır: **otomatik olarak geri dönmek** veya **manuel geçişe kadar yedekte kalmak**.
+Uydu veya mobil hattın gecikmesi doğal olarak yüksekse gecikme sınırını yükseltin.
 
-## Çoklu WAN çözümünde nelere dikkat edilmeli?
+## İki hattı aynı anda kullanmak
 
-Değerlendirirken şunları arayın: Çoklu sağlık kontrolü yöntemleri, yapılandırılabilir eşikler, politikaya dayalı yönlendirme, yük dengeleme modları, oturum koruma ve görünürlük.
+Yedek hat boş durmak zorunda değil. Bir kuralın **Gateway** alanından ikinci hattı seçerek misafir ağını veya büyük yedeklemeleri oradan çıkarabilirsiniz. Aynı kuralda, o hat koptuğunda trafiğin öbür hatta mı geçeceğini yoksa duracağını mı belirlersiniz.
 
-## Sonuç
-
-Çoklu WAN yedekliliği, çoğu işletme için en etkili ağ yatırımlarından biridir. İkinci bir bağlantının maliyeti genellikle, kesintinin ilk saatinde kaybettiğiniz para ve itibar tarafından hızla amorti edilir. Bugün ağınızın tek bir kırılgan bağlantıya bağlı olup olmadığını kontrol edin. Cevap "evet" ise, çoklu WAN yedekliliği yapılacaklar listenizin en üstünde olmalıdır.
+Bütün ayarlar kılavuzun [Gateways bölümünde](/tr/manual/interfaces-gateways/). Örnek bir ofis düzeni için [küçük işletme sayfasına](/tr/solutions/smb/) bakın.

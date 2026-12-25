@@ -17,7 +17,7 @@ sections:
     tone: tint
     h: "By the problem you want to solve"
     items:
-      - { h: "I want to move from OPNsense", d: "Import your settings from config.xml. Your OpenVPN users keep their profile.", u: "/manual/migrating-from-opnsense/" }
+      - { h: "I want to move from OPNsense", d: "Import your settings from config.xml. Your OpenVPN users keep their profile.", u: "/opnsense-migration/" }
       - { h: "Work stops when the internet does", d: "Add a second line. When the first goes down, traffic moves to the other by itself.", u: "/manual/interfaces-gateways/" }
       - { h: "What if the firewall breaks down?", d: "Set up High Availability with a second device, and the standby takes over within seconds.", u: "/manual/system-high-availability/" }
       - { h: "My branch has another brand", d: "Build an IPsec tunnel with FortiGate, MikroTik, Cisco and others.", u: "/manual/vpn-ipsec/" }
