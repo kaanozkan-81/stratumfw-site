@@ -15,6 +15,7 @@ sections:
       - { h: "Stratum FW Cloud Edition", d: "Bulut sunucularınızın önünde çalışan sürüm. PlusClouds platformunda hazır gelir, bilgisayara ISO indirip kurmanız gerekmez." }
       - { h: "Güncelleme sunucusu", d: "Stratum FW cihazlarının imzalı güncellemeleri aldığı sunucu PlusClouds'ta çalışır." }
       - { h: "Stratum Hotspot", d: "Hotspot paneli ve RADIUS sunucusu PlusClouds'ta barındırılır.", u: "/hotspot/" }
+      - { h: "Stratum SOC", d: "Bulut sunucularınıza yapılan girişleri ve saldırıları izler, açıklamaları PlusClouds AI yazar.", u: "/soc/" }
       - { h: "PlusClouds AI", d: "AI Assistant için seçebileceğiniz sağlayıcılardan biridir.", u: "/product/ai-assistant/" }
   - type: table
     tone: tint

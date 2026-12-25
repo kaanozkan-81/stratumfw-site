@@ -4,13 +4,13 @@
 <section class="end-band">
   <div class="home-wrap">
     <div>
-      <h2>{{ if $tr }}Kendi ağınızda deneyin{{ else }}Try it on your own network{{ end }}</h2>
-      <p>{{ if $tr }}Demoya bakın, ücretsiz kurun. Kurulum, geçiş veya bakım için bize ulaşın.{{ else }}Look at the demo, install it for free. Contact us for installation, migration or maintenance.{{ end }}</p>
+      <h2>{{ with .Params.cta_h }}{{ . }}{{ else }}{{ if $tr }}Kendi ağınızda deneyin{{ else }}Try it on your own network{{ end }}{{ end }}</h2>
+      <p>{{ with .Params.cta_p }}{{ . }}{{ else }}{{ if $tr }}Demoya bakın, ücretsiz kurun. Kurulum, geçiş veya bakım için bize ulaşın.{{ else }}Look at the demo, install it for free. Contact us for installation, migration or maintenance.{{ end }}{{ end }}</p>
       <p class="end-contact"><a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a> <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></p>
     </div>
     <div class="home-actions">
-      <a class="btn-a" href="https://demo.stratumfw.com" target="_blank" rel="noopener">{{ if $tr }}Canlı demoyu açın{{ else }}Open the live demo{{ end }}</a>
-      <a class="btn-b" href="{{ $p }}/company/contact/">{{ if $tr }}Bize ulaşın{{ else }}Contact us{{ end }}</a>
+      {{ if not .Params.cta_h }}<a class="btn-a" href="https://demo.stratumfw.com" target="_blank" rel="noopener">{{ if $tr }}Canlı demoyu açın{{ else }}Open the live demo{{ end }}</a>{{ end }}
+      <a class="{{ if .Params.cta_h }}btn-a{{ else }}btn-b{{ end }}" href="{{ $p }}/company/contact/">{{ if $tr }}Bize ulaşın{{ else }}Contact us{{ end }}</a>
     </div>
   </div>
 </section>
