@@ -38,6 +38,21 @@
     </dl>
   </section>
 
+  <section class="home-sec home-tint" id="stratum-intel">
+    <div class="home-wrap intel-grid">
+      <div class="home-head">
+        <h2>{{ $d.intel.title }}</h2>
+        <p>{{ $d.intel.lead }}</p>
+        <a class="home-link" href="{{ $p }}/stratum-intel/">{{ $d.intel.more }}</a>
+      </div>
+      <dl class="intel-list">
+        {{- range $d.intel.items }}
+        <div><dt>{{ .h }}</dt><dd>{{ .d }}</dd></div>
+        {{- end }}
+      </dl>
+    </div>
+  </section>
+
   <section class="home-sec" id="layers">
     <div class="home-wrap">
       <div class="home-head">

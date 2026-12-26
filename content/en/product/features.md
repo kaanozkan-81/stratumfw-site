@@ -8,6 +8,16 @@ actions:
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
   - { t: "Download the manual (PDF)", u: "/docs/Stratum-FW-User-Manual-EN.pdf" }
 sections:
+  - type: rows
+    id: "stratum-intel"
+    tone: tint
+    h: "Stratum Intel: a daily site list for Türkiye"
+    cols: 3
+    items:
+      - { h: "Turkish betting sites", d: "Our own list adds the sites that foreign lists miss. It is renewed every day." }
+      - { h: "Copies that change their number", d: "The next numbers of a site on the list are blocked too." }
+      - { h: "Ready-made policies", d: "Office, Office strict, Basic and Guest Wi-Fi. Give them to a network, user or group." }
+    more: [{ t: "How does Stratum Intel work?", u: "/stratum-intel/" }]
   - type: split
     id: "networks"
     h: "Separate your networks, see every port on one screen"

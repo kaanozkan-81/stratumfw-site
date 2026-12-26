@@ -20,6 +20,7 @@
       <div class="sfw-footer-col">
         <h4>{{ if $isTR }}Ürün{{ else }}Product{{ end }}</h4>
         <ul>
+          <li><a href="{{ $p }}/stratum-intel/">Stratum Intel</a></li>
           <li><a href="{{ $p }}/product/features/">{{ if $isTR }}Özellikler{{ else }}Features{{ end }}</a></li>
           <li><a href="{{ $p }}/product/architecture/">{{ if $isTR }}Mimari{{ else }}Architecture{{ end }}</a></li>
           <li><a href="{{ $p }}/product/hardware/">{{ if $isTR }}Donanım{{ else }}Hardware{{ end }}</a></li>
@@ -37,7 +38,6 @@
           <li><a href="{{ if $isTR }}/tr/opnsense-gecisi/{{ else }}/opnsense-migration/{{ end }}">{{ if $isTR }}OPNsense'ten geçiş{{ else }}Move from OPNsense{{ end }}</a></li>
           <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
           <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
-          <li><a href="{{ $p }}/stratum-intel/">Stratum Intel</a></li>
         </ul>
       </div>
 

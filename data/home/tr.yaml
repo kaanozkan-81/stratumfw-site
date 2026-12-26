@@ -9,6 +9,14 @@ facts:
   - { k: "FreeBSD 15.1 ve pf", v: "Sistem ZFS üzerine kurulur, her güncellemeden önce kopyası alınır" }
   - { k: "Kayıtlar sizde", v: "Trafik kayıtları kendi cihazınızın diskinde tutulur" }
   - { k: "Türkçe destek", v: "Türkçe kılavuz, ürünü geliştirenlerden destek" }
+intel:
+  title: "Türkçe bahis siteleri için her gün yenilenen kendi listemiz"
+  lead: "Yabancı listelerin kaçırdığı Türkçe bahis sitelerini Stratum Intel ile engelleyin. Liste, Web Filter'a her gün kendiliğinden gelir."
+  more: "Stratum Intel nasıl çalışır?"
+  items:
+    - { h: "Hazır listelerde olmayanı bulur", d: "İncelediğimiz 7.340 bahis ve yetişkin sitesinin %69'u, kullandığımız hazır listelerde yoktu (26 Aralık 2026)." }
+    - { h: "Numara değiştireni yakalar", d: "Bir site listedeyse sıradaki numaraları da engellenir." }
+    - { h: "Gezinme bilgisi bize gelmez", d: "Güvenlik duvarınız listeyi yalnızca indirir." }
 layers:
   title: "Yedi koruma katmanı, her birini ayrı ayrı açarsınız"
   lead: "İhtiyacınız olanı açar, birkaç gün sonuçlarını izler, sonra engellemeye geçersiniz. Ekranlar 0.55.14 panelinden, içindeki cihazlar örnektir."

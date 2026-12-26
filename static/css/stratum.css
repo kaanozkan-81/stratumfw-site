@@ -377,3 +377,14 @@ body { font-family: var(--st-font); color: var(--st-ink); }
   .guide-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 40px; } .guide-toc { position: static; max-height: none; } .guide-toc summary { cursor: pointer; padding-right: 32px; position: relative; } .guide-toc summary::after { content: "+"; position: absolute; right: 8px; top: 0; color: var(--st-rust); } .guide-toc details[open] summary::after { content: "–"; }
 }
 .home .home-head + .sec-wide { margin-top: 36px; }
+
+/* home: Stratum Intel */
+.intel-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 72px; align-items: start; }
+.intel-grid .home-head { margin-bottom: 0; }
+.home .intel-list { margin: 0; }
+.home .intel-list div { padding: 18px 0; border-top: 1px solid var(--st-line, #c3d0d7); }
+.home .intel-list dt { font-weight: 600; font-size: 19px; }
+.home .intel-list dd { margin: 4px 0 0; color: var(--st-muted, #4a5f6b); }
+@media (max-width: 860px) { .intel-grid { grid-template-columns: minmax(0, 1fr); } }
+.home-facts:has(+ .home-tint) { padding-bottom: 64px; }
+.intel-grid .home-link { display: inline-block; margin-top: 22px; }

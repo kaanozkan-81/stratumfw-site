@@ -47,6 +47,7 @@ sections:
     tone: tint
     h: "Product pages"
     items:
+      - { h: "Stratum Intel", d: "A daily list for Turkish betting sites and the copies that change their number.", u: "/stratum-intel/" }
       - { h: "Features", d: "Networking, VPN, protection, guest network and management in full.", u: "/product/features/" }
       - { h: "Security Guard", d: "Seven layers of protection, the order to switch them on, and their limits.", u: "/product/security-guard/" }
       - { h: "AI Assistant", d: "What you can ask, what it may change and what it never sends.", u: "/product/ai-assistant/" }

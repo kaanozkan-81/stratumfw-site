@@ -8,6 +8,16 @@ actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
   - { t: "Kılavuzu PDF indirin", u: "/docs/Stratum-FW-Kullanim-Kilavuzu-TR.pdf" }
 sections:
+  - type: rows
+    id: "stratum-intel"
+    tone: tint
+    h: "Stratum Intel: Türkiye için günlük site listesi"
+    cols: 3
+    items:
+      - { h: "Türkçe bahis siteleri", d: "Yabancı listelerin kaçırdığı siteleri kendi listemiz tamamlar. Liste her gün yenilenir." }
+      - { h: "Numara değiştiren kopyalar", d: "Listedeki bir sitenin sıradaki numaraları da engellenir." }
+      - { h: "Hazır politikalar", d: "Office, Office strict, Basic ve Guest Wi-Fi. Ağa, kullanıcıya veya gruba verirsiniz." }
+    more: [{ t: "Stratum Intel nasıl çalışır?", u: "/stratum-intel/" }]
   - type: split
     id: "networks"
     h: "Ağlarınızı ayırın, portları tek ekranda görün"
