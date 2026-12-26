@@ -14,7 +14,7 @@ sections:
     h: "Stratum Intel: Türkiye için günlük site listesi"
     cols: 3
     items:
-      - { h: "Türkçe bahis siteleri", d: "Yabancı listelerin kaçırdığı siteleri kendi listemiz tamamlar. Liste her gün yenilenir." }
+      - { h: "Türkçe zararlı içerik siteleri", d: "Yabancı listelerin kaçırdığı bahis ve yetişkin siteleri kendi listemizde. Liste her gün yenilenir." }
       - { h: "Numara değiştiren kopyalar", d: "Listedeki bir sitenin sıradaki numaraları da engellenir." }
       - { h: "Hazır politikalar", d: "Office, Office strict, Basic ve Guest Wi-Fi. Ağa, kullanıcıya veya gruba verirsiniz." }
     more: [{ t: "Stratum Intel nasıl çalışır?", u: "/stratum-intel/" }]

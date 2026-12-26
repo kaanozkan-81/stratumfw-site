@@ -1,9 +1,9 @@
 ---
 title: "Stratum Intel"
-h1: "Block Turkish betting sites with a list renewed every day"
-seo_title: "Block Betting Sites: A Daily Site List for Türkiye"
+h1: "Block harmful Turkish content with a list renewed every day"
+seo_title: "Block Harmful Content and Betting Sites: Stratum Intel"
 description: "Stratum Intel reviews the sites visited in Türkiye and sorts them into categories. It blocks betting and adult sites together with the copies that change their number."
-lead: "Foreign lists often miss Turkish betting sites and the copies that keep changing their name. Stratum Intel is our own list that fills this gap, and Web Filter receives it by itself every day."
+lead: "Foreign lists often miss Turkish betting and adult sites, together with the copies that keep changing their name. Stratum Intel is our own list that fills this gap, and Web Filter receives it by itself every day."
 url: "/stratum-intel/"
 translationKey: "stratum-intel"
 actions:
@@ -57,5 +57,5 @@ sections:
       - { q: "Which version has it?", a: "Stratum FW 0.55.25 and later. Update an installed device under **System > Update**." }
       - { q: "Do I have to install anything on the computers?", a: "No. Blocking happens on the firewall, by the name of the site. A certificate on the devices is needed only if you want an explanation page in the browser." }
       - { q: "Does it work on a small device?", a: "We recommend 4 GB of memory for Web Filter. If a category does not fit, it is loaded without our additions instead of being left out." }
-      - { q: "What if someone uses a VPN?", a: "Web Filter looks at the name of a site and cannot see inside a VPN tunnel. You can block VPN sites with Web Filter and VPN applications with [Application Control](/manual/firewall-application-control/)." }
+      - { q: "What if someone opens a blocked site through a VPN?", a: "Web Filter looks at the name of a site and cannot see inside a VPN tunnel. You can block VPN sites with Web Filter and VPN applications with [Application Control](/manual/firewall-application-control/)." }
 ---

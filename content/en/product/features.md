@@ -14,7 +14,7 @@ sections:
     h: "Stratum Intel: a daily site list for Türkiye"
     cols: 3
     items:
-      - { h: "Turkish betting sites", d: "Our own list adds the sites that foreign lists miss. It is renewed every day." }
+      - { h: "Harmful Turkish content", d: "Our own list adds the betting and adult sites that foreign lists miss. It is renewed every day." }
       - { h: "Copies that change their number", d: "The next numbers of a site on the list are blocked too." }
       - { h: "Ready-made policies", d: "Office, Office strict, Basic and Guest Wi-Fi. Give them to a network, user or group." }
     more: [{ t: "How does Stratum Intel work?", u: "/stratum-intel/" }]

@@ -1,9 +1,9 @@
 ---
 title: "Stratum Intel"
-h1: "Türkçe bahis sitelerini her gün yenilenen listeyle engelleyin"
-seo_title: "Bahis Sitelerini Engelleme: Türkiye için Günlük Site Listesi"
+h1: "Türkçe zararlı içerik sitelerini her gün yenilenen listeyle engelleyin"
+seo_title: "Zararlı İçerik ve Bahis Sitelerini Engelleme: Stratum Intel"
 description: "Stratum Intel, Türkiye'de ziyaret edilen siteleri inceleyip kategorilere ayırır. Bahis ve yetişkin sitelerini, numara değiştiren kopyalarıyla birlikte engeller."
-lead: "Yabancı listeler Türkçe bahis sitelerini ve sürekli ad değiştiren kopyalarını çoğu zaman kaçırır. Stratum Intel bu boşluğu dolduran kendi listemizdir ve Web Filter'a her gün kendiliğinden gelir."
+lead: "Yabancı listeler Türkçe bahis ve yetişkin sitelerini, sürekli ad değiştiren kopyalarıyla birlikte çoğu zaman kaçırır. Stratum Intel bu boşluğu dolduran kendi listemizdir ve Web Filter'a her gün kendiliğinden gelir."
 url: "/tr/stratum-intel/"
 translationKey: "stratum-intel"
 actions:
@@ -57,5 +57,5 @@ sections:
       - { q: "Hangi sürümde var?", a: "Stratum FW 0.55.25 ve sonrasında. Kurulu cihazınızda **System > Update** sayfasından güncelleyin." }
       - { q: "Bilgisayarlara bir şey kurmam gerekir mi?", a: "Hayır. Engelleme güvenlik duvarında, site adına bakılarak yapılır. Yalnızca tarayıcıda açıklama sayfası görünsün isterseniz cihazlara sertifika yüklersiniz." }
       - { q: "Küçük cihazda çalışır mı?", a: "Web Filter için 4 GB bellek öneririz. Bir kategori belleğe sığmazsa eklerimiz olmadan yüklenir, tamamen bırakılmaz." }
-      - { q: "Bahis sitesine VPN ile girilirse?", a: "Web Filter site adına bakar, VPN tünelinin içini görmez. VPN sitelerini Web Filter, VPN uygulamalarını [Application Control](/tr/manual/firewall-application-control/) ile engelleyebilirsiniz." }
+      - { q: "Engellenen siteye VPN ile girilirse?", a: "Web Filter site adına bakar, VPN tünelinin içini görmez. VPN sitelerini Web Filter, VPN uygulamalarını [Application Control](/tr/manual/firewall-application-control/) ile engelleyebilirsiniz." }
 ---

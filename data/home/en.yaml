@@ -10,8 +10,8 @@ facts:
   - { k: "Records stay with you", v: "Traffic records are kept on your own device's disk" }
   - { k: "Direct support", v: "Help from the people who build the product, in English or Turkish" }
 intel:
-  title: "Our own list of Turkish betting sites, renewed every day"
-  lead: "Block the Turkish betting sites that foreign lists miss with Stratum Intel. Web Filter receives the list by itself every day."
+  title: "Our own list of harmful Turkish content, renewed every day"
+  lead: "Block the Turkish betting and adult sites that foreign lists miss with Stratum Intel. Web Filter receives the list by itself every day."
   more: "How does Stratum Intel work?"
   items:
     - { h: "Finds what the ready-made lists lack", d: "69% of the 7,340 betting and adult sites we checked were missing from the ready-made lists we use (26 December 2026)." }
