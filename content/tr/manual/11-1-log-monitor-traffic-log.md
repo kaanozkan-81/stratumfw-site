@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-10-08-log-monitor-traffic-log"
 ---
 
+> **0.55.15 ve sonrası:** Traffic Log, açık bağlantıya hangi kuralın izin verdiğini de gösterir.
+
 Güvenlik duvarından geçen her bağlantının kaydıdır: kim, nereye, ne zaman, ne kadar veri. **System > Settings > Logging** sayfasından açılır ve açıldığı günden itibaren kaydeder.
 
 ![Traffic Log özeti](/images/manual/v055/tl-overview.png)

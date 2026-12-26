@@ -35,7 +35,7 @@ sections:
     cols: 3
     items:
       - { h: "Koruma katmanları", d: "Hangisini, hangi sırayla açmalı.", u: "/manual/security/" }
-      - { h: "Engelleme listeleri", d: "IP ve alan adı listeleri.", u: "/manual/firewall-blocklists/" }
+      - { h: "Web Filter", d: "Kategoriler ve politikalar.", u: "/manual/firewall-web-filter/" }
       - { h: "Captive Portal", d: "Misafir giriş sayfası ve 5651 kayıtları.", u: "/manual/services-captive-portal/" }
       - { h: "OpenVPN", d: "Uzaktan çalışanlar.", u: "/manual/vpn-openvpn/" }
       - { h: "WireGuard", d: "Telefon ve dizüstü için QR kod.", u: "/manual/vpn-wireguard/" }

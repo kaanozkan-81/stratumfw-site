@@ -14,7 +14,7 @@ sections:
     h: "Hangi iş için ne kullanırsınız?"
     items:
       - { h: "Ağları birbirinden ayırmak", d: "Misafir, kamera ve sunucu ağlarını VLAN'larla böler, aralarında neyin geçeceğine kural yazarsınız.", u: "/manual/interfaces-assignments/" }
-      - { h: "Zararlı siteleri durdurmak", d: "DNS Security, engelleme listeleri ve Web Filter zararlı adresi bağlantı kurulmadan keser.", u: "/product/security-guard/" }
+      - { h: "Zararlı siteleri durdurmak", d: "DNS Security ve Web Filter zararlı adresi bağlantı kurulmadan keser.", u: "/product/security-guard/" }
       - { h: "Zararlı dosyaları durdurmak", d: "Download Control, Anti Virus ve Zero-Day Protection indirilen dosyayı bilgisayara ulaşmadan inceler.", u: "/product/security-guard/" }
       - { h: "Saldırıları görmek ve kesmek", d: "Intrusion Detection, trafiği bilinen saldırı kalıplarıyla karşılaştırır. Önce izler, sonra engellersiniz.", u: "/manual/services-intrusion-detection/" }
       - { h: "Uzaktan çalışmak, şubeleri bağlamak", d: "Çalışanlar OpenVPN veya WireGuard ile bağlanır. Şubeler WireGuard veya IPsec ile birleşir.", u: "/product/features/#vpn" }

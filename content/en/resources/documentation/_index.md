@@ -35,7 +35,7 @@ sections:
     cols: 3
     items:
       - { h: "Layers of protection", d: "Which to switch on, and in what order.", u: "/manual/security/" }
-      - { h: "Blocklists", d: "Lists of IP addresses and domain names.", u: "/manual/firewall-blocklists/" }
+      - { h: "Web Filter", d: "Categories and policies.", u: "/manual/firewall-web-filter/" }
       - { h: "Captive Portal", d: "Guest sign-in page and connection records.", u: "/manual/services-captive-portal/" }
       - { h: "OpenVPN", d: "For people who work remotely.", u: "/manual/vpn-openvpn/" }
       - { h: "WireGuard", d: "A QR code for phones and laptops.", u: "/manual/vpn-wireguard/" }

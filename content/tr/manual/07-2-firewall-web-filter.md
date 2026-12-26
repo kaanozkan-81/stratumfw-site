@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-06-06-firewall-web-filter"
 ---
 
+> **0.55.19 ve sonrası:** Web Filter hazır politikalarla gelir (Office, Office strict, Basic, Guest Wi-Fi) ve her ağın politikası tek sayfadan seçilir. 0.55.24 ile [Türkiye için günlük site listesi](/tr/stratum-intel/) eklendi. Aşağıdaki ekranlar 0.55.14 sürümündendir.
+
 Siteleri kategoriye göre engeller: kumar, yetişkin içerik, sosyal medya, oyun, VPN servisleri ve diğerleri.
 
 ![Web Filter sayfası](/images/manual/v055/webfilter.png)

@@ -12,6 +12,8 @@ aliases:
 translationKey: "manual-06-01-firewall-rules"
 ---
 
+> **0.55.15 ve sonrası:** Arayüz kural formunda seçilir, ülke doğrudan seçilebilir ve varsayılan kurallar bu sayfadan değiştirilir. Aşağıdaki ekranlar 0.55.14 sürümündendir.
+
 Kurallar hangi trafiğin geçeceğine karar verir. Her ağın kendi sekmesi vardır. Kural, trafiğin **geldiği** ağın sekmesine yazılır: misafirlerin internete çıkışı **GUESTS** sekmesinde, internetten içeri gelen trafik **WAN** sekmesinde yönetilir.
 
 ![Misafir ağının kuralları](/images/manual/v055/rules.png)

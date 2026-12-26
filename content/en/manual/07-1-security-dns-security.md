@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-06-11-security-dns-security"
 ---
 
+> **From 0.55.21:** the Blocklists page has been merged into this one. There is one switch each for dangerous sites, attacker addresses and ads, and the firewall chooses the lists. The screens below are from version 0.55.14.
+
 Before a device connects to a site, it asks for the site's address. DNS Security compares the name with threat lists and stops the connection before it starts if the site is harmful. Nothing is installed on the devices.
 
 ![DNS Security overview](/images/manual/v055/dnssec.png)

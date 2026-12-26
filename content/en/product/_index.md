@@ -14,7 +14,7 @@ sections:
     h: "Which part does which job?"
     items:
       - { h: "Keep networks apart", d: "Split guests, cameras and servers with VLANs, then write rules for what may pass between them.", u: "/manual/interfaces-assignments/" }
-      - { h: "Stop harmful sites", d: "DNS Security, blocklists and Web Filter cut off a harmful address before a connection is made.", u: "/product/security-guard/" }
+      - { h: "Stop harmful sites", d: "DNS Security and Web Filter cut off a harmful address before a connection is made.", u: "/product/security-guard/" }
       - { h: "Stop harmful files", d: "Download Control, Anti Virus and Zero-Day Protection examine a download before it reaches the computer.", u: "/product/security-guard/" }
       - { h: "See and stop attacks", d: "Intrusion Detection compares traffic with known attack patterns. Watch first, block later.", u: "/manual/services-intrusion-detection/" }
       - { h: "Work remotely, connect branches", d: "Staff connect with OpenVPN or WireGuard. Branches join over WireGuard or IPsec.", u: "/product/features/#vpn" }
@@ -48,7 +48,7 @@ sections:
     h: "Product pages"
     items:
       - { h: "Features", d: "Networking, VPN, protection, guest network and management in full.", u: "/product/features/" }
-      - { h: "Security Guard", d: "Eight layers of protection, the order to switch them on, and their limits.", u: "/product/security-guard/" }
+      - { h: "Security Guard", d: "Seven layers of protection, the order to switch them on, and their limits.", u: "/product/security-guard/" }
       - { h: "AI Assistant", d: "What you can ask, what it may change and what it never sends.", u: "/product/ai-assistant/" }
       - { h: "Hardware", d: "Which device and how much memory is enough.", u: "/product/hardware/" }
 ---

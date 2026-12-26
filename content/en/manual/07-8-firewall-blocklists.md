@@ -11,6 +11,8 @@ aliases:
 translationKey: "manual-06-05-firewall-blocklists"
 ---
 
+> **From 0.55.21:** this page has been removed and merged into [DNS Security](/manual/security-dns-security/). Your entries are taken over during the update. The chapter below is for earlier versions.
+
 Blocklists block domain names (**DNSBL**) and IP addresses (**IP**) with ready-made lists. DNS Security focuses on threats; Blocklists offers a wider choice for ads, trackers and lists of your own.
 
 ![The blocking report](/images/manual/v055/blocklists.png)

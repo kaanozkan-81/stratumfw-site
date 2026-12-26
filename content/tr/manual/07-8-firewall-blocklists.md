@@ -11,6 +11,8 @@ aliases:
 translationKey: "manual-06-05-firewall-blocklists"
 ---
 
+> **0.55.21 ve sonrası:** Bu sayfa kaldırıldı, [DNS Security](/tr/manual/security-dns-security/) ile birleşti. Kayıtlarınız güncellemede oraya taşınır. Aşağıdaki bölüm önceki sürümler içindir.
+
 Hazır listelerle alan adlarını (**DNSBL**) ve IP adreslerini (**IP**) engeller. DNS Security tehditlere odaklanır; Blocklists reklam ve izleyici engelleme veya kendi listeleriniz için daha geniş bir seçim sunar.
 
 ![Engelleme raporu](/images/manual/v055/blocklists.png)

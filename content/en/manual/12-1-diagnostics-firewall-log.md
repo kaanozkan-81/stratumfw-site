@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-10-01-diagnostics-firewall-log"
 ---
 
+> **From 0.55.15:** the log names the rule in words. Click a line to see why a packet was blocked or allowed.
+
 This is the first place to look when something cannot connect. It shows live which packet was blocked by which rule.
 
 ![The live firewall log](/images/manual/v055/fwlog.png)

@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-10-01-diagnostics-firewall-log"
 ---
 
+> **0.55.15 ve sonrası:** Günlük, kuralı adıyla gösterir. Bir satıra tıklayınca paketin neden engellendiğini veya geçtiğini görürsünüz.
+
 "Neden bağlanamıyorum?" sorusunun ilk yanıtı buradadır. Hangi paketin hangi kuralla engellendiğini canlı gösterir.
 
 ![Canlı güvenlik duvarı günlüğü](/images/manual/v055/fwlog.png)

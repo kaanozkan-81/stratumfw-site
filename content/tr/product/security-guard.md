@@ -1,9 +1,9 @@
 ---
 title: "Security Guard"
-h1: "Sekiz koruma katmanı ve bunları açmanın doğru sırası"
+h1: "Yedi koruma katmanı ve bunları açmanın doğru sırası"
 seo_title: "Security Guard: DNS Security, Web Filter, IPS, Anti Virus"
-description: "Blocklists, DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus ve Zero-Day Protection: ne yapar, hangi sırayla açılır, ne kadar bellek ister."
-lead: "Security Guard, Stratum FW'nin tehdit koruması bölümüdür. Sekiz katman birbirinden bağımsız çalışır ve hepsi üründe hazırdır. Ayrı bir abonelik yoktur."
+description: "DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus ve Zero-Day Protection: ne yapar, hangi sırayla açılır, ne kadar bellek ister."
+lead: "Security Guard, Stratum FW'nin tehdit koruması bölümüdür. Yedi katman birbirinden bağımsız çalışır ve hepsi üründe hazırdır. Ayrı bir abonelik yoktur."
 date: 2026-11-18
 translationKey: "product-security-guard"
 aliases: ["/tr/security-guard/"]
@@ -13,14 +13,14 @@ actions:
 sections:
   - type: layers
     h: "Her katman başka bir tehdidi yakalar"
-    p: "Ekranlar gerçek panelden alındı, içindeki cihazlar ve adresler örnektir."
+    p: "Ekranlar 0.55.14 panelinden alındı, içindeki cihazlar ve adresler örnektir."
   - type: steps
     tone: dark
     h: "Çoğu ofis için iyi bir başlangıç"
     p: "Hepsini aynı gün açmayın. Daha çok liste daha çok koruma demek değildir: çalışması gereken siteler açılmaz olur, bellek dolar."
     steps:
       - { h: "DNS Security", d: "Bütün ağlar için, varsayılan kategorilerle açın. Cihazlara bir şey kurulmaz.", a: "Nasıl açılır?", u: "/manual/security-dns-security/" }
-      - { h: "Web Filter", d: "Önce misafir ağında, birkaç kategoriyle deneyin. Engellenenleri raporda görürsünüz.", a: "Nasıl açılır?", u: "/manual/firewall-web-filter/" }
+      - { h: "Web Filter", d: "Hazır politikalardan biriyle başlayın, önce misafir ağında deneyin. Engellenenleri raporda görürsünüz.", a: "Nasıl açılır?", u: "/manual/firewall-web-filter/" }
       - { h: "Intrusion Detection", d: "Watch modunda başlayın. Birkaç gün uyarıları izledikten sonra Block moduna geçin.", a: "Nasıl açılır?", u: "/manual/services-intrusion-detection/" }
       - { h: "Application Control", d: "Önce yalnızca tanıma, sonra Monitor only kurallar, en son engelleme.", a: "Nasıl açılır?", u: "/manual/firewall-application-control/" }
   - type: table
@@ -30,7 +30,7 @@ sections:
       - ["DNS Security", "HaGeZi ve NoCoin listeleri", "6 saatte bir"]
       - ["Anti Virus", "ClamAV resmi veritabanı (Cisco Talos)", "Günde 12 kez"]
       - ["Intrusion Detection", "Suricata için 52 kural kategorisi", "Zamanlanmış, otomatik"]
-      - ["Blocklists", "Panelde seçtiğiniz hazır IP ve DNS listeleri veya kendi adresiniz", "Otomatik"]
+      - ["Web Filter", "Uluslararası listeler ve Türkiye için [Stratum Intel](/tr/stratum-intel/)", "Stratum Intel listesi her gün"]
       - ["Zero-Day Protection", "İmza kullanmaz, dosyanın yapısını inceler", "Gerekmez"]
   - type: split
     tone: tint
@@ -48,6 +48,6 @@ sections:
     items:
       - { h: "Dosya taraması vekil sunucudan geçer", d: "Anti Virus ve Zero-Day Protection, Download Control kurulu bilgisayarların indirmelerini tarar. 25 MB'tan büyük dosyalar varsayılan ayarda taranmadan geçer." }
       - { h: "Bilgisayardaki antivirüsün yerine geçmez", d: "Ağ geçidindeki tarama ikinci bir katmandır. İkisini birlikte kullanın." }
-      - { h: "Bellek seçiminizi belirler", d: "DNS listeleri ve Web Filter için 4 GB, Intrusion Detection için 8 GB ve üzeri önerilir. Panel seçiminizin ne kadar bellek kullanacağını gösterir." }
+      - { h: "Bellek seçiminizi belirler", d: "DNS listeleri ve Web Filter için 4 GB, Intrusion Detection için 8 GB ve üzeri önerilir. Listeler belleğin en fazla %40'ını kullanır, sığmayan liste yüklenmez ve sayfada yazar." }
       - { h: "\"Engellendi\" sayfası sertifika ister", d: "Tarayıcıda açıklama sayfasının görünmesi için güvenlik duvarının sertifikasını cihazlara yüklemeniz gerekir. Yüklemezseniz site yalnızca açılmaz." }
 ---

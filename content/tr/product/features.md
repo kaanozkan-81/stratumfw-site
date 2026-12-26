@@ -46,12 +46,11 @@ sections:
   - type: rows
     id: "protection"
     tone: tint
-    h: "Sekiz koruma katmanı"
+    h: "Yedi koruma katmanı"
     p: "Hepsi kapalı gelir. İhtiyacınız olanı açar, sonuçları izler, sonra bir sonrakine geçersiniz."
     items:
-      - { h: "Blocklists", d: "Bilinen saldırgan adresleri ve zararlı alan adları", u: "/manual/firewall-blocklists/" }
-      - { h: "DNS Security", d: "Zararlı siteyi bağlantı kurulmadan durdurma, virüslü cihazı bildirme", u: "/manual/security-dns-security/" }
-      - { h: "Web Filter", d: "Kategoriye göre site engelleme: ağa, kişiye veya gruba", u: "/manual/firewall-web-filter/" }
+      - { h: "DNS Security", d: "Tehlikeli siteler, saldırgan adresleri ve reklamlar için birer anahtar", u: "/manual/security-dns-security/" }
+      - { h: "Web Filter", d: "Kategoriye göre engelleme ve Türkiye için günlük liste", u: "/stratum-intel/" }
       - { h: "Application Control", d: "WhatsApp, YouTube, VPN ve uzak masaüstünü tanıma ve engelleme", u: "/manual/firewall-application-control/" }
       - { h: "Intrusion Detection", d: "Suricata ile saldırı tespiti ve engelleme", u: "/manual/services-intrusion-detection/" }
       - { h: "Download Control", d: "İndirilen dosyanın türünü içeriğinden anlama", u: "/manual/firewall-download-control/" }

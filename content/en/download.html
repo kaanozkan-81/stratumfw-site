@@ -19,6 +19,7 @@ sections:
   - type: rows
     h: "Recent additions"
     items:
+      - { h: "A daily site list for Türkiye", d: "With a list renewed every day by Stratum Intel, Web Filter also blocks Turkish betting sites and the copies that change their number.", u: "/stratum-intel/" }
       - { h: "High Availability", d: "Two devices work as one firewall, with settings and connections kept in sync.", u: "/manual/system-high-availability/" }
       - { h: "AI Assistant that prepares changes", d: "It prepares rules, port forwards and aliases, and you approve them.", u: "/product/ai-assistant/" }
       - { h: "Zero-Day Protection", d: "Recognises harmful files without a signature by their structure.", u: "/manual/security-zero-day-protection/" }
@@ -28,6 +29,64 @@ sections:
 <div id="changelog" class="changelog">
 <h2>Release notes</h2>
 <p>The newest version comes first. When a new version is out, the panel shows its release notes on the Update page as well.</p>
+<style>
+.changelog .si-hero{margin:30px 0 40px;padding:clamp(22px,4vw,42px);border-radius:8px;border-top:4px solid var(--st-amber);background:var(--st-petrol);color:#e3ecf1}
+.changelog .si-hero h3{margin:0 0 14px;padding:0;border:0;color:#fff;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;text-wrap:balance}
+.changelog .si-hero p{margin:0;color:#c6d5dd}
+.changelog .si-hero strong{color:#fff}
+.changelog .si-hero a{color:var(--st-amber)}
+.changelog .si-hero dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;margin:28px 0;padding:24px 0;border-top:1px solid var(--st-petrol-3);border-bottom:1px solid var(--st-petrol-3)}
+.changelog .si-hero dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.changelog .si-hero dt{color:#b3c5ce;font-size:15.5px;font-weight:400;line-height:1.45}
+.changelog .si-hero dd{margin:0;color:var(--st-amber);font-size:clamp(1.7rem,3.4vw,2.2rem);font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.changelog .si-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 40px}
+.changelog .si-two h4{margin:0 0 8px;color:#fff;font-size:19px;line-height:1.3}
+.changelog .si-hero ul{margin:14px 0 0;padding-left:20px;color:#e3ecf1}
+.changelog .si-hero li::marker{color:var(--st-amber)}
+.changelog .si-hero .si-note{margin-top:28px;font-size:14px;color:#a5b9c3}
+</style>
+<section class="si-hero" aria-labelledby="si-h">
+<h3 id="si-h">Our own web filter for Türkiye, and our own threat hunter</h3>
+<p>Ready-made foreign lists often miss Turkish betting sites, the copies that change their name every week, and fraud aimed at people in Türkiye. So we built our own system for Stratum FW, which reads the sites people in Türkiye really visit, one by one: <strong>Stratum Intel</strong>. <a href="/stratum-intel/">Read how it works</a></p>
+<dl><div><dt>sites on Stratum Intel’s list to review, still in progress</dt><dd>350,000</dd></div><div><dt>of the 7,340 betting and adult sites we checked were missing from the ready-made lists we use</dt><dd>69%</dd></div><div><dt>names that can be blocked, including the next numbers of those sites</dt><dd>61,443</dd></div><div><dt>a new list, without waiting for a new version</dt><dd>Every day</dd></div></dl>
+<div class="si-two"><div><h4>Web Filter: worldwide lists, with a layer for Türkiye on top</h4><p>International lists with hundreds of thousands of addresses work together with the daily list we make for Türkiye.</p><ul><li>Two separate AI models read the page of a site. Both must reach the same result.</li><li>Betting sites that change their number are blocked together with their next addresses. About 450 betting families are recognised by name.</li><li>Public bodies and the best-known clean sites cannot get into a dangerous category.</li><li>The list is signed. A list with a wrong signature is not used.</li></ul></div><div><h4>Threat hunter: watches sites as they open</h4><p>Fraud sites often live for only a few days. By the time they reach the ready-made lists, the damage may be done. The hunter looks for them as soon as they open.</p><ul><li>Watches new site certificates and newly registered domain names all day.</li><li>Picks out names that imitate banks, public services, carriers and shops.</li><li>Opens the page and reads it. A suspicious name alone is not enough.</li><li><strong>Now in its observation phase:</strong> we are verifying what it finds, and it does not block yet. Today, harmful sites are blocked by DNS Security.</li></ul></div></div>
+<p class="si-note">Figures as of 26 December 2026. The sites to review are chosen from Google’s Chrome UX Report (CC BY 4.0). Your firewall only downloads the list: visited sites and user data are never sent to us.</p>
+</section>
+<h3 class="dl-cl-ver">0.55.24 – 0.55.25 — 26 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Our own site list for Türkiye:</strong> betting, adult, piracy, games, dating, shopping and more. It completes the ready-made lists.</li>
+<li>The list is renewed every day and the firewall takes it by itself. A list with a wrong signature or checksum is not used, and the last good one stays when there is no connection.</li>
+<li>Betting and adult sites that change their number (name1234.com) are blocked together with their next numbers.</li>
+<li>With <strong>Catch new betting addresses by their name</strong>, new addresses of known betting families are recognised by name. The first visit may open, the site is blocked a few seconds later.</li>
+<li>Sites that the ready-made lists put in the wrong category were corrected: Donanım Arşivi, Google Play, Downdetector, MEGA, Meetup and others.</li>
+<li>On a device with little memory, a category that does not fit is loaded without our additions instead of being left out.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.21 – 0.55.23 — 25 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>DNS Security and Blocklists on one page:</strong> one switch each for dangerous sites, attacker addresses and ads. The firewall chooses the lists.</li>
+<li>A memory limit for lists: 40% of the device’s memory. A list that does not fit is not loaded, and the page says which one.</li>
+<li>One list of exceptions for DNS Security and attacker addresses. Entries of the former Blocklists page are taken over.</li>
+<li>Large lists are loaded in the background. DNS no longer stops during Apply and list updates.</li>
+<li>List downloads wait for the DNS resolver and try again after a failure. Web Filter shows which categories are not blocked yet, and why.</li>
+<li>A browser with encrypted DNS can no longer go around the Web Filter (with <strong>Devices cannot go around the filter</strong> on).</li>
+<li>Older policies use the new list with Turkish betting sites too. Horse racing and betting tip sites were added.</li>
+<li>Saving a policy starts the download of its lists at once, with the progress at the top of the page.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.19 – 0.55.20 — 25 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Web Filter comes with ready-made policies:</strong> Office, Office strict, Basic and Guest Wi-Fi. Nothing is blocked until you switch it on.</li>
+<li>One page chooses the policy of every network, user and group. A policy is a short list of site types with Allow or Block.</li>
+<li>Better lists for adult, betting, piracy and VPN sites.</li>
+<li>Games no longer blocks Google Play, Social networks no longer WhatsApp, Chat no longer Microsoft Teams, Webmail no longer company mail.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.15 – 0.55.18 — 25 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Firewall &gt; Countries:</strong> country lists have a page of their own. A country can be chosen directly in rules, port forwards and outbound NAT.</li>
+<li>Default rules can be changed on Firewall &gt; Rules. A change that would lock you out of the panel is refused, with the reason.</li>
+<li>The interface is chosen in the rule form. Rules created by a port forward carry a NAT label.</li>
+<li><strong>Logs name the rule in words.</strong> Click a line of the Firewall Log to see why a packet was blocked or allowed.</li>
+<li>The Traffic Log shows which rule allowed an open connection.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.14 — 24 December 2026</h3>
 <ul class="dl-cl-list">
 <li>The High Availability card on the dashboard names the interface whose cable was pulled.</li>

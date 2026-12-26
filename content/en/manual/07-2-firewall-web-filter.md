@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-06-06-firewall-web-filter"
 ---
 
+> **From 0.55.19:** Web Filter comes with ready-made policies (Office, Office strict, Basic, Guest Wi-Fi), and one page chooses the policy of every network. 0.55.24 added a [daily site list for Türkiye](/stratum-intel/). The screens below are from version 0.55.14.
+
 The Web Filter blocks sites by category: gambling, adult content, social media, games, VPN services and more.
 
 ![The Web Filter page](/images/manual/v055/webfilter.png)

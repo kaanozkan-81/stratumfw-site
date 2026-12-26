@@ -10,13 +10,12 @@ facts:
   - { k: "Records stay with you", v: "Traffic records are kept on your own device's disk" }
   - { k: "Direct support", v: "Help from the people who build the product, in English or Turkish" }
 layers:
-  title: "Eight layers of protection, each one switched on by itself"
-  lead: "Turn on what you need, watch the results for a few days, then start blocking. The screens come from the real panel; the devices in them are examples."
+  title: "Seven layers of protection, each one switched on by itself"
+  lead: "Turn on what you need, watch the results for a few days, then start blocking. The screens come from the 0.55.14 panel; the devices in them are examples."
   more: "Read in the manual"
   items:
-    - { id: blocklists, name: "Blocklists", url: "/manual/firewall-blocklists/", d: "Blocks known attacker addresses and harmful domain names with ready-made lists. The report shows what was blocked and how often." }
-    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "Checks a site's name before a device connects. If it is harmful, the connection never starts. It also reports devices that look infected." }
-    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Blocks sites by category, per network, person or group. Keywords catch sites that keep changing their name." }
+    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "One switch each for dangerous sites, known attacker addresses and, if you like, ads. The connection to a harmful site never starts." }
+    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Blocks sites by category, per network, person or group. Our own list for Türkiye, renewed every day, also catches betting sites that change their number." }
     - { id: appctl, name: "Application Control", url: "/manual/firewall-application-control/", d: "Recognises applications such as WhatsApp, YouTube, VPNs and remote desktop. Try a rule in monitor mode first." }
     - { id: ids, name: "Intrusion Detection", url: "/manual/services-intrusion-detection/", d: "Suricata compares traffic with known attack patterns. Set each interface to watch or to block." }
     - { id: dlctl, name: "Download Control", url: "/manual/firewall-download-control/", d: "Looks at what a download contains, not at its name. It catches programs that pretend to be a picture or a PDF." }

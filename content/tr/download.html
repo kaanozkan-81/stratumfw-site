@@ -19,6 +19,7 @@ sections:
   - type: rows
     h: "Son yenilikler"
     items:
+      - { h: "Türkiye için günlük site listesi", d: "Web Filter, Stratum Intel'in her gün yenilenen listesiyle Türkçe bahis sitelerini ve numara değiştiren kopyalarını da engeller.", u: "/stratum-intel/" }
       - { h: "High Availability", d: "İki cihaz tek güvenlik duvarı gibi çalışır, ayarlar ve bağlantılar eşitlenir.", u: "/manual/system-high-availability/" }
       - { h: "Değişiklik hazırlayan AI Assistant", d: "Kural, port yönlendirme ve takma ad hazırlar, siz onaylarsınız.", u: "/product/ai-assistant/" }
       - { h: "Zero-Day Protection", d: "İmzası olmayan zararlı dosyaları yapısından tanır.", u: "/manual/security-zero-day-protection/" }
@@ -28,6 +29,64 @@ sections:
 <div id="changelog" class="changelog">
 <h2>Sürüm notları</h2>
 <p>En yeni sürüm en üsttedir. Panel, yeni sürüm çıktığında sürüm notunu Update sayfasında da gösterir.</p>
+<style>
+.changelog .si-hero{margin:30px 0 40px;padding:clamp(22px,4vw,42px);border-radius:8px;border-top:4px solid var(--st-amber);background:var(--st-petrol);color:#e3ecf1}
+.changelog .si-hero h3{margin:0 0 14px;padding:0;border:0;color:#fff;font-size:clamp(1.5rem,3.4vw,2.2rem);line-height:1.2;text-wrap:balance}
+.changelog .si-hero p{margin:0;color:#c6d5dd}
+.changelog .si-hero strong{color:#fff}
+.changelog .si-hero a{color:var(--st-amber)}
+.changelog .si-hero dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;margin:28px 0;padding:24px 0;border-top:1px solid var(--st-petrol-3);border-bottom:1px solid var(--st-petrol-3)}
+.changelog .si-hero dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.changelog .si-hero dt{color:#b3c5ce;font-size:15.5px;font-weight:400;line-height:1.45}
+.changelog .si-hero dd{margin:0;color:var(--st-amber);font-size:clamp(1.7rem,3.4vw,2.2rem);font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.changelog .si-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 40px}
+.changelog .si-two h4{margin:0 0 8px;color:#fff;font-size:19px;line-height:1.3}
+.changelog .si-hero ul{margin:14px 0 0;padding-left:20px;color:#e3ecf1}
+.changelog .si-hero li::marker{color:var(--st-amber)}
+.changelog .si-hero .si-note{margin-top:28px;font-size:14px;color:#a5b9c3}
+</style>
+<section class="si-hero" aria-labelledby="si-h">
+<h3 id="si-h">Türkiye için kendi web filtremiz ve kendi zararlı içerik avcımız var</h3>
+<p>Hazır yabancı listeler Türkçe bahis sitelerini, adını her hafta değiştiren kopyaları ve Türkiye’ye özel dolandırıcılıkları çoğu zaman kaçırır. Bu yüzden Stratum FW’ye, Türkiye’de gerçekten ziyaret edilen siteleri tek tek inceleyen kendi sistemimizi kurduk: <strong>Stratum Intel</strong>. <a href="/tr/stratum-intel/">Nasıl çalıştığını okuyun</a></p>
+<dl><div><dt>site Stratum Intel’in inceleme sırasında, inceleme sürüyor</dt><dd>350.000</dd></div><div><dt>incelediğimiz 7.340 bahis ve yetişkin sitesinden, kullandığımız hazır listelerde bulunmayanların oranı</dt><dd>%69</dd></div><div><dt>engellenebilir ad, sitelerin sıradaki numaraları dahil</dt><dd>61.443</dd></div><div><dt>yeni liste, sürüm güncellemesi beklemeden</dt><dd>Her gün</dd></div></dl>
+<div class="si-two"><div><h4>Web Filter: dünya listeleri, üstüne Türkiye katmanı</h4><p>Yüz binlerce adres içeren uluslararası listeler, Türkiye için hazırladığımız günlük listeyle birlikte çalışır.</p><ul><li>Sitenin sayfasını iki ayrı yapay zekâ modeli okur. Karar için ikisinin de aynı sonuca varması gerekir.</li><li>Numara değiştiren bahis siteleri, sıradaki adresleriyle birlikte engellenir. Yaklaşık 450 bahis ailesi adından tanınır.</li><li>Kamu kurumları ve en çok bilinen temiz siteler tehlikeli bir kategoriye giremez.</li><li>Liste imzalıdır. İmzası tutmayan liste kullanılmaz.</li></ul></div><div><h4>Zararlı içerik avcısı: yeni açılan siteleri izler</h4><p>Dolandırıcılık siteleri çoğu zaman birkaç gün yaşar. Hazır listelere girdiklerinde iş işten geçmiş olabilir. Avcı onları açıldıkları anda arar.</p><ul><li>Yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını gün boyu izler.</li><li>Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit eden adları ayırır.</li><li>Sayfayı açıp okur. Şüpheli bir ad tek başına yeterli sayılmaz.</li><li><strong>Şu an gözlem aşamasında:</strong> bulduklarını doğruluyoruz, henüz engellemiyor. Zararlı siteleri bugün DNS Security engeller.</li></ul></div></div>
+<p class="si-note">Rakamlar 26 Aralık 2026 tarihlidir. İncelenecek siteler Google’ın Chrome UX Report verisinden seçilir (CC BY 4.0). Güvenlik duvarınız listeyi yalnızca indirir: ziyaret edilen siteler ve kullanıcı bilgileri bize gönderilmez.</p>
+</section>
+<h3 class="dl-cl-ver">0.55.24 – 0.55.25 — 26 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Türkiye için kendi site listemiz:</strong> bahis, yetişkin, korsan yayın, oyun, arkadaşlık, alışveriş ve diğer kategoriler. Hazır listeleri tamamlar.</li>
+<li>Liste her gün yenilenir, güvenlik duvarı kendiliğinden alır. İmzası veya özeti yanlış olan liste kullanılmaz, bağlantı yoksa son sağlam liste çalışmayı sürdürür.</li>
+<li>Numara değiştiren bahis ve yetişkin siteleri (ad1234.com) sıradaki numaralarıyla birlikte engellenir.</li>
+<li><strong>Catch new betting addresses by their name</strong> açıkken bilinen bahis ailelerinin yeni adresleri adından tanınır. İlk ziyaret açılabilir, birkaç saniye sonra site engellenir.</li>
+<li>Hazır listelerin yanlış kategoriye koyduğu siteler düzeltildi: Donanım Arşivi, Google Play, Downdetector, MEGA, Meetup ve diğerleri.</li>
+<li>Belleği az olan cihazda bir kategori sığmazsa tamamen bırakılmaz, eklerimiz olmadan yüklenir.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.21 – 0.55.23 — 25 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>DNS Security ve Blocklists tek sayfada:</strong> tehlikeli siteler, saldırgan adresleri ve reklamlar için birer anahtar. Listeleri güvenlik duvarı seçer.</li>
+<li>Listeler için bellek sınırı: cihaz belleğinin %40’ı. Sığmayan liste yüklenmez, sayfa hangisi olduğunu yazar.</li>
+<li>DNS Security ve saldırgan adresleri için tek istisna listesi. Eski Blocklists sayfasındaki kayıtlar taşınır.</li>
+<li>Büyük listeler arka planda yüklenir. Apply ve liste güncellemesi sırasında DNS’in durması giderildi.</li>
+<li>Liste indirmesi DNS çözümleyicinin hazır olmasını bekler, başarısız olursa yeniden dener. Web Filter, henüz engellenmeyen kategorileri nedeniyle gösterir.</li>
+<li>Şifreli DNS kullanan tarayıcının Web Filter’ı aşması engellendi (<strong>Devices cannot go around the filter</strong> açıkken).</li>
+<li>Eski politikalar da Türkçe bahis sitelerini içeren yeni listeyi kullanır. At yarışı ve iddaa tahmin siteleri eklendi.</li>
+<li>Politika kaydedilince liste indirmesi hemen başlar, ilerleme sayfanın üstünde görünür.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.19 – 0.55.20 — 25 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Web Filter hazır politikalarla gelir:</strong> Office, Office strict, Basic ve Guest Wi-Fi. Siz açana kadar hiçbir şey engellenmez.</li>
+<li>Her ağ, kullanıcı ve grubun politikası tek sayfadan seçilir. Politika, site türlerinin yanında Allow veya Block’tan oluşan kısa bir listedir.</li>
+<li>Yetişkin, bahis, korsan yayın ve VPN siteleri için daha iyi listeler.</li>
+<li>Games artık Google Play’i, Social networks WhatsApp’ı, Chat Microsoft Teams’i, Webmail şirket postasını engellemez.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.15 – 0.55.18 — 25 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Firewall &gt; Countries:</strong> ülke listeleri kendi sayfasında. Kural, port yönlendirme ve çıkış NAT’ında ülke doğrudan seçilebilir.</li>
+<li>Varsayılan kurallar Firewall &gt; Rules sayfasından değiştirilir. Sizi panelin dışında bırakacak değişiklik, nedeni yazılarak reddedilir.</li>
+<li>Arayüz kural formunda seçilir. Port yönlendirmenin oluşturduğu kurallar NAT etiketi taşır.</li>
+<li><strong>Günlükler kuralı adıyla gösterir.</strong> Firewall Log’da bir satıra tıklayınca paketin neden engellendiğini veya geçtiğini görürsünüz.</li>
+<li>Traffic Log, açık bağlantıya hangi kuralın izin verdiğini gösterir.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.14 — 24 Aralık 2026</h3>
 <ul class="dl-cl-list">
 <li>Dashboard'daki High Availability kartı, kablosu çıkan arayüzü adıyla gösterir.</li>

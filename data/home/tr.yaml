@@ -10,13 +10,12 @@ facts:
   - { k: "Kayıtlar sizde", v: "Trafik kayıtları kendi cihazınızın diskinde tutulur" }
   - { k: "Türkçe destek", v: "Türkçe kılavuz, ürünü geliştirenlerden destek" }
 layers:
-  title: "Sekiz koruma katmanı, her birini ayrı ayrı açarsınız"
-  lead: "İhtiyacınız olanı açar, birkaç gün sonuçlarını izler, sonra engellemeye geçersiniz. Ekranlar gerçek panelden, içindeki cihazlar örnektir."
+  title: "Yedi koruma katmanı, her birini ayrı ayrı açarsınız"
+  lead: "İhtiyacınız olanı açar, birkaç gün sonuçlarını izler, sonra engellemeye geçersiniz. Ekranlar 0.55.14 panelinden, içindeki cihazlar örnektir."
   more: "Kılavuzda okuyun"
   items:
-    - { id: blocklists, name: "Blocklists", url: "/manual/firewall-blocklists/", d: "Bilinen saldırgan adresleri ve zararlı alan adlarını hazır listelerle engeller. Rapor, neyin kaç kez engellendiğini gösterir." }
-    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "Cihaz bir siteye bağlanmadan önce adını denetler, zararlıysa bağlantı hiç kurulmaz. Virüslü görünen cihazları da bildirir." }
-    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Siteleri kategoriye göre engeller. İlkeyi ağa, kişiye veya gruba verirsiniz. Sürekli ad değiştiren siteleri anahtar kelimeyle yakalar." }
+    - { id: dnssec, name: "DNS Security", url: "/manual/security-dns-security/", d: "Tehlikeli siteleri, bilinen saldırgan adreslerini ve isterseniz reklamları birer anahtarla engeller. Zararlı siteyle bağlantı hiç kurulmaz." }
+    - { id: webfilter, name: "Web Filter", url: "/manual/firewall-web-filter/", d: "Siteleri kategoriye göre engeller: ağa, kişiye veya gruba. Türkiye için her gün yenilenen kendi listemiz, numara değiştiren bahis sitelerini de yakalar." }
     - { id: appctl, name: "Application Control", url: "/manual/firewall-application-control/", d: "WhatsApp, YouTube, VPN ve uzak masaüstü gibi uygulamaları tanır. Kuralı önce yalnızca izleme modunda deneyebilirsiniz." }
     - { id: ids, name: "Intrusion Detection", url: "/manual/services-intrusion-detection/", d: "Suricata, trafiği bilinen saldırı kalıplarıyla karşılaştırır. Her arayüzü ayrı ayrı izletir veya engelletirsiniz." }
     - { id: dlctl, name: "Download Control", url: "/manual/firewall-download-control/", d: "İndirilen dosyanın adına değil içeriğine bakar. Resim veya PDF gibi görünen programları yakalar." }

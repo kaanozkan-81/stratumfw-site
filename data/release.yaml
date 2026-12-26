@@ -1,6 +1,6 @@
 # Download page and home page: change these lines when a new installer or version is published.
 # When current and installer are the same, the pages say so; otherwise they tell visitors to update after installing.
-current: "0.55.14"
+current: "0.55.25"
 installer: "0.55.14"
 installer_date: "2026-12-24"
 base: "https://update.stratumfw.com/packages/"

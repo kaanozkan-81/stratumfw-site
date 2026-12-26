@@ -2,7 +2,7 @@
 title: "Features"
 h1: "What can you do with Stratum FW?"
 seo_title: "Stratum FW Features: VLAN, Multi-WAN, VPN, Web Filter, HA"
-description: "VLANs, several internet lines, NAT, OpenVPN, WireGuard, IPsec, eight layers of protection, High Availability, captive portal, Traffic Log and migration from OPNsense."
+description: "VLANs, several internet lines, NAT, OpenVPN, WireGuard, IPsec, seven layers of protection, High Availability, captive portal, Traffic Log and migration from OPNsense."
 lead: "Everything below comes in the same installation. There is no licence key to enter and no charge per user."
 actions:
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
@@ -46,12 +46,11 @@ sections:
   - type: rows
     id: "protection"
     tone: tint
-    h: "Eight layers of protection"
+    h: "Seven layers of protection"
     p: "All of them come switched off. Turn on what you need, watch the results, then move on to the next."
     items:
-      - { h: "Blocklists", d: "Known attacker addresses and harmful domain names", u: "/manual/firewall-blocklists/" }
-      - { h: "DNS Security", d: "Stops a harmful site before the connection, reports infected devices", u: "/manual/security-dns-security/" }
-      - { h: "Web Filter", d: "Blocks sites by category: for a network, a person or a group", u: "/manual/firewall-web-filter/" }
+      - { h: "DNS Security", d: "One switch each for dangerous sites, attacker addresses and ads", u: "/manual/security-dns-security/" }
+      - { h: "Web Filter", d: "Blocking by category, with a daily list for Türkiye", u: "/stratum-intel/" }
       - { h: "Application Control", d: "Recognises and blocks WhatsApp, YouTube, VPNs and remote desktop", u: "/manual/firewall-application-control/" }
       - { h: "Intrusion Detection", d: "Attack detection and blocking with Suricata", u: "/manual/services-intrusion-detection/" }
       - { h: "Download Control", d: "Tells the type of a download from its content", u: "/manual/firewall-download-control/" }

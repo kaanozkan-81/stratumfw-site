@@ -12,6 +12,8 @@ aliases:
 translationKey: "manual-06-01-firewall-rules"
 ---
 
+> **From 0.55.15:** the interface is chosen in the rule form, a country can be chosen directly, and default rules can be changed on this page. The screens below are from version 0.55.14.
+
 Rules decide which traffic may pass. Every network has its own tab. A rule belongs on the tab of the network the traffic **comes from**: internet access for guests is on the **GUESTS** tab, traffic arriving from the internet on the **WAN** tab.
 
 ![Rules of a guest network](/images/manual/v055/rules.png)

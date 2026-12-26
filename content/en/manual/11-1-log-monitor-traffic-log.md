@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-10-08-log-monitor-traffic-log"
 ---
 
+> **From 0.55.15:** the Traffic Log also shows which rule allowed an open connection.
+
 The Traffic Log records every connection through the firewall: who, where to, when and how much data. Switch it on in **System > Settings > Logging**; it records from that day on.
 
 ![Traffic Log overview](/images/manual/v055/tl-overview.png)

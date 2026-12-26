@@ -1,9 +1,9 @@
 ---
 title: "Security Guard"
-h1: "Eight layers of protection, and the right order to switch them on"
+h1: "Seven layers of protection, and the right order to switch them on"
 seo_title: "Security Guard: DNS Security, Web Filter, IPS, Anti Virus"
-description: "Blocklists, DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus and Zero-Day Protection: what each does, the order to start and the memory they need."
-lead: "Security Guard is the threat protection part of Stratum FW. Its eight layers work independently of each other and are all included. There is no separate subscription."
+description: "DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus and Zero-Day Protection: what each does, the order to start and the memory they need."
+lead: "Security Guard is the threat protection part of Stratum FW. Its seven layers work independently of each other and are all included. There is no separate subscription."
 date: 2026-11-18
 translationKey: "product-security-guard"
 aliases: ["/security-guard/"]
@@ -13,14 +13,14 @@ actions:
 sections:
   - type: layers
     h: "Each layer catches a different threat"
-    p: "The screens come from the real panel. The devices and addresses in them are examples."
+    p: "The screens come from the 0.55.14 panel. The devices and addresses in them are examples."
   - type: steps
     tone: dark
     h: "A good start for most offices"
     p: "Do not switch everything on in one day. More lists do not mean more protection: sites that should work stop opening, and memory fills up."
     steps:
       - { h: "DNS Security", d: "Switch it on for every network with the default categories. Nothing is installed on the devices.", a: "How to set it up", u: "/manual/security-dns-security/" }
-      - { h: "Web Filter", d: "Try it on the guest network first, with a few categories. The report shows what was blocked.", a: "How to set it up", u: "/manual/firewall-web-filter/" }
+      - { h: "Web Filter", d: "Start with one of the ready-made policies, on the guest network first. The report shows what was blocked.", a: "How to set it up", u: "/manual/firewall-web-filter/" }
       - { h: "Intrusion Detection", d: "Start in Watch mode. Follow the alerts for a few days, then move to Block.", a: "How to set it up", u: "/manual/services-intrusion-detection/" }
       - { h: "Application Control", d: "Recognition only at first, then Monitor only rules, and blocking last.", a: "How to set it up", u: "/manual/firewall-application-control/" }
   - type: table
@@ -30,7 +30,7 @@ sections:
       - ["DNS Security", "HaGeZi and NoCoin lists", "Every 6 hours"]
       - ["Anti Virus", "Official ClamAV database (Cisco Talos)", "12 times a day"]
       - ["Intrusion Detection", "52 rule categories for Suricata", "Scheduled, automatic"]
-      - ["Blocklists", "Ready-made IP and DNS lists you pick in the panel, or your own address", "Automatic"]
+      - ["Web Filter", "International lists and [Stratum Intel](/stratum-intel/) for Türkiye", "The Stratum Intel list every day"]
       - ["Zero-Day Protection", "Uses no signatures, examines the structure of the file", "Not needed"]
   - type: split
     tone: tint
@@ -48,6 +48,6 @@ sections:
     items:
       - { h: "File scanning goes through the proxy", d: "Anti Virus and Zero-Day Protection scan the downloads of computers set up for Download Control. By default, files over 25 MB pass without a scan." }
       - { h: "It does not replace antivirus on the computer", d: "Scanning at the gateway is a second layer. Use both." }
-      - { h: "Memory decides what you can run", d: "We recommend 4 GB for DNS lists and Web Filter, and 8 GB or more for Intrusion Detection. The panel shows how much memory your selection will use." }
+      - { h: "Memory decides what you can run", d: "We recommend 4 GB for DNS lists and Web Filter, and 8 GB or more for Intrusion Detection. Lists use at most 40% of the memory. A list that does not fit is not loaded, and the page says so." }
       - { h: "The \"blocked\" page needs a certificate", d: "To show an explanation in the browser, the firewall's certificate has to be installed on the devices. Without it the site simply does not open." }
 ---
