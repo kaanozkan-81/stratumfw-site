@@ -48,7 +48,7 @@ sections:
     h: "Ürün sayfaları"
     items:
       - { h: "Özellikler", d: "Ağ, VPN, koruma, misafir ağı ve yönetim özelliklerinin tamamı.", u: "/product/features/" }
-      - { h: "Security Guard", d: "Sekiz koruma katmanı, hangi sırayla açılacağı ve sınırları.", u: "/product/security-guard/" }
+      - { h: "Security Guard", d: "Yedi koruma katmanı, hangi sırayla açılacağı ve sınırları.", u: "/product/security-guard/" }
       - { h: "Yapay zeka asistanı", d: "Neler sorabilirsiniz, neyi değiştirebilir, hangi veriyi göndermez.", u: "/product/ai-assistant/" }
       - { h: "Donanım", d: "Hangi cihaz ve ne kadar bellek yeterli.", u: "/product/hardware/" }
 ---

@@ -227,6 +227,7 @@ main:has(> .home) { max-width: none; padding: 0; margin: 0; }
 .home-dark .shot { border-color: #2c4d5f; }
 .split .home-link { margin-right: 22px; }
 .sec-more { margin-top: 32px !important; }
+.sec-more .home-link + .home-link { margin-left: 22px; }
 
 .rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; margin: 40px 0 0; }
 .rows-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 44px; }

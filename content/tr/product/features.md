@@ -2,7 +2,7 @@
 title: "Özellikler"
 h1: "Stratum FW ile neler yaparsınız?"
 seo_title: "Stratum FW Özellikleri: VLAN, Çift Hat, VPN, Web Filter, HA"
-description: "VLAN, birden fazla internet hattı, NAT, OpenVPN, WireGuard, IPsec, sekiz koruma katmanı, High Availability, captive portal, Traffic Log ve OPNsense'ten geçiş."
+description: "VLAN, birden fazla internet hattı, NAT, OpenVPN, WireGuard, IPsec, yedi koruma katmanı, High Availability, captive portal, Traffic Log ve OPNsense'ten geçiş."
 lead: "Aşağıdaki özelliklerin hepsi aynı kurulumun içinde gelir. Lisans anahtarı girmez, kullanıcı sayısı için ödeme yapmazsınız."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
