@@ -1,0 +1,22 @@
+{{- /* Interactive drawing for the Stratum Central page. Texts come from the section in the page's front matter. */ -}}
+{{- $s := .s -}}
+<div class="cx" data-central data-refused="{{ $s.refused }}">
+  <div class="cx-ops" role="group" aria-label="{{ $s.ops_label }}">
+    {{- range $s.ops }}<button type="button" data-op data-r1="{{ index .r 0 }}" data-r2="{{ index .r 1 }}" data-r3="{{ index .r 2 }}">{{ .t }}</button>{{ end -}}
+    <label class="cx-allow"><input type="checkbox" checked><span>{{ $s.allow }}</span></label>
+  </div>
+  <div class="cx-stage">
+    <div class="cx-top"><img src="/images/logo.svg" alt="" width="38" height="38"><div><b>Stratum Central</b><span>{{ $s.top }}</span></div></div>
+    <svg class="cx-lines" viewBox="0 0 1000 170" aria-hidden="true">
+      {{- range $i, $x := $s.sites }}{{ $c := add 100 (mul $i 200) }}{{ $d := printf "M%d 170 C%d 70 %d 100 %d 0" $c $c (add 500 (div (sub $c 500) 3)) (add 500 (div (sub $c 500) 8)) }}
+      <path class="cx-base{{ if $x.off }} is-off{{ end }}" d="{{ $d }}"/>{{ if not $x.off }}<path class="cx-pulse" pathLength="100" d="{{ $d }}" style="--d:{{ mul $i -0.7 }}s"/>{{ end }}{{ if $x.target }}<path class="cx-cmd" pathLength="100" d="{{ $d }}"/><path class="cx-res" pathLength="100" d="{{ $d }}"/>{{ end }}
+      {{- end }}
+    </svg>
+    <ul class="cx-sites">
+      {{- range $s.sites }}
+      <li class="{{ if .off }}is-off{{ end }}{{ if .target }}is-target{{ end }}"><b>{{ .n }}</b><span class="cx-st">{{ if .off }}{{ $s.offline }}{{ else }}{{ $s.online }}{{ end }}</span><span class="cx-v">Stratum FW <i>{{ .v }}</i></span></li>
+      {{- end }}
+    </ul>
+  </div>
+  <ol class="cx-log" aria-live="polite"><li>{{ $s.idle }}</li></ol>
+</div>

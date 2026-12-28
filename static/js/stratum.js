@@ -9,6 +9,38 @@
       if (e.key === "Escape" && header.classList.contains("is-open")) { burger.click(); burger.focus(); }
     });
   }
+  var cx = document.querySelector("[data-central]");
+  if (cx) {
+    var log = cx.querySelector(".cx-log"), allow = cx.querySelector(".cx-allow input"), ops = cx.querySelectorAll("[data-op]"), timers = [];
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var line = function (text, bad) {
+      var li = document.createElement("li");
+      li.textContent = text;
+      if (bad) li.className = "is-bad";
+      log.appendChild(li);
+    };
+    var run = function (btn) {
+      timers.forEach(clearTimeout); timers = [];
+      cx.classList.remove("is-cmd", "is-res", "is-done", "is-refused");
+      ops.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      log.textContent = "";
+      line(btn.dataset.r1);
+      void cx.offsetWidth;
+      cx.classList.add("is-cmd");
+      timers.push(setTimeout(function () {
+        var ok = allow.checked;
+        cx.classList.remove("is-cmd");
+        cx.classList.add("is-res", ok ? "is-done" : "is-refused");
+        if (ok) line(btn.dataset.r2); else line(cx.dataset.refused, true);
+        if (ok) timers.push(setTimeout(function () { line(btn.dataset.r3); }, calm ? 0 : 1300));
+      }, calm ? 0 : 1300));
+    };
+    ops.forEach(function (b) { b.addEventListener("click", function () { run(b); }); });
+    allow.addEventListener("change", function () {
+      var on = cx.querySelector('[data-op][aria-pressed="true"]');
+      if (on) run(on);
+    });
+  }
   var box = document.querySelector("[data-layers]");
   if (!box) return;
   var tabs = Array.prototype.slice.call(box.querySelectorAll('[role="tab"]'));

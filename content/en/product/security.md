@@ -21,7 +21,7 @@ sections:
       - { h: "Signed packages", d: "Online updates and .sfu files are signed. The signature and checksums are verified before installation.", u: "/manual/system-update/" }
       - { h: "Keys and passwords", d: "Kept in files only root can read, and never shown in the panel again after you save them." }
       - { h: "Backups", d: "Encrypted with AES-256 and your own password. Without it, we cannot open them either.", u: "/manual/system-backup/" }
-      - { h: "Stratum Central", d: "The firewall opens the connection outwards. Commands are signed, and shell commands are not accepted.", u: "/manual/system-stratum-central/" }
+      - { h: "Stratum Central", d: "The firewall opens the connection outwards. Commands are signed, and shell commands are not accepted.", u: "/central/" }
   - type: rows
     h: "Records are personal data"
     p: "Traffic Log and Web Activity show who connected where. Both come switched off."

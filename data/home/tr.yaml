@@ -95,7 +95,7 @@ family:
     - { n: "Stratum FW", u: "/product/", d: "Ağınızla internet arasında duran güvenlik duvarı. Tek bina için misafir girişi (captive portal) içindedir.", g: "Ücretsiz indirilir." }
     - { n: "Stratum Hotspot", u: "/hotspot/", d: "Birden fazla binanın misafir Wi-Fi girişlerini tek yerden yöneten bulut paneli.", g: "Bizimle iletişime geçin." }
     - { n: "Stratum SOC", u: "/soc/", d: "Sunuculara yapılan girişleri ve saldırıları izleyip uyaran yazılım.", g: "Bizimle iletişime geçin." }
-    - { n: "Stratum Central", u: "/manual/system-stratum-central/", d: "Birden fazla Stratum FW'nin durumunu tek listede gösteren merkezi izleme.", g: "Güvenlik duvarının panelinden bağlanır." }
+    - { n: "Stratum Central", u: "/central/", d: "Birden fazla Stratum FW'nin durumunu tek listede gösteren merkezi izleme.", g: "Güvenlik duvarının panelinden bağlanır." }
     - { n: "Cloud Edition", u: "/plusclouds/", d: "Bulut sunucularınızı koruyan ayrı sürüm. Özellikleri standart sürümden farklıdır.", g: "PlusClouds bulutunda sunulur." }
 plans:
   title: "Yardıma mı ihtiyacınız var?"

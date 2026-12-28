@@ -50,7 +50,7 @@ sections:
     points:
       - "If you allow remote management, updates and restarts are done from Central."
       - "That permission is given and withdrawn on each firewall's own panel."
-    more: [{ t: "Stratum Central", u: "/manual/system-stratum-central/" }]
+    more: [{ t: "Stratum Central", u: "/central/" }]
     img: "pages/central.webp"
     alt: "Registering with Stratum Central"
   - type: steps

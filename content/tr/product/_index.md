@@ -28,7 +28,7 @@ sections:
     points:
       - "Bağlantıyı güvenlik duvarı dışarı doğru açar, hiçbir port açmanız gerekmez."
       - "İzin verirseniz Central'dan güncelleme yapar veya cihazı yeniden başlatırsınız. Vermezseniz yalnızca izler."
-    more: [{ t: "Stratum Central hakkında", u: "/manual/system-stratum-central/" }]
+    more: [{ t: "Stratum Central hakkında", u: "/central/" }]
     img: "pages/central.webp"
     alt: "Panelde Stratum Central sayfası: cihazı onay koduyla kaydetme"
   - type: table

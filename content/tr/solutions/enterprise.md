@@ -50,7 +50,7 @@ sections:
     points:
       - "Uzaktan yönetime izin verirseniz güncelleme ve yeniden başlatma Central'dan yapılır."
       - "Bu izin her cihazın kendi panelinden verilir ve geri alınır."
-    more: [{ t: "Stratum Central", u: "/manual/system-stratum-central/" }]
+    more: [{ t: "Stratum Central", u: "/central/" }]
     img: "pages/central.webp"
     alt: "Stratum Central kaydı"
   - type: steps

@@ -28,7 +28,7 @@ sections:
     points:
       - "The firewall opens the connection outwards, so you never open a port."
       - "If you allow it, Central can install updates and restart the firewall. If not, it only watches."
-    more: [{ t: "About Stratum Central", u: "/manual/system-stratum-central/" }]
+    more: [{ t: "About Stratum Central", u: "/central/" }]
     img: "pages/central.webp"
     alt: "The Stratum Central page in the panel: registering the firewall with an approval code"
   - type: table

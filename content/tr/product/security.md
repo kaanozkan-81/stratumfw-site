@@ -21,7 +21,7 @@ sections:
       - { h: "İmzalı paketler", d: "Çevrimiçi güncellemeler ve .sfu dosyaları imzalıdır. İmza ve sağlama toplamı kurulumdan önce denetlenir.", u: "/manual/system-update/" }
       - { h: "Anahtarlar ve parolalar", d: "Yalnızca root kullanıcısının okuyabildiği dosyalarda durur, kaydettikten sonra panelde bir daha gösterilmez." }
       - { h: "Yedekler", d: "AES-256 ile sizin parolanızla şifrelenir. Parola olmadan biz de açamayız.", u: "/manual/system-backup/" }
-      - { h: "Stratum Central", d: "Bağlantıyı cihaz dışarı doğru açar. Komutlar imzalıdır, cihaz kabuk komutu kabul etmez.", u: "/manual/system-stratum-central/" }
+      - { h: "Stratum Central", d: "Bağlantıyı cihaz dışarı doğru açar. Komutlar imzalıdır, cihaz kabuk komutu kabul etmez.", u: "/central/" }
   - type: rows
     h: "Kayıtlar kişisel veridir"
     p: "Traffic Log ve Web Activity, kimin nereye bağlandığını gösterir. İkisi de kapalı gelir."
