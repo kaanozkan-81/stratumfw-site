@@ -3,7 +3,7 @@ title: "Özellikler"
 h1: "Stratum FW ile neler yaparsınız?"
 seo_title: "Stratum FW Özellikleri: VLAN, Çift Hat, VPN, Web Filter, HA"
 description: "VLAN, birden fazla internet hattı, NAT, OpenVPN, WireGuard, IPsec, yedi koruma katmanı, High Availability, captive portal, Traffic Log ve OPNsense'ten geçiş."
-lead: "Aşağıdaki özelliklerin hepsi aynı kurulumun içinde gelir. Lisans anahtarı girmez, kullanıcı sayısı için ödeme yapmazsınız."
+lead: "Aşağıdaki özelliklerin hepsi aynı kurulumun içinde gelir. Yazılım ücretsizdir: lisans anahtarı ve kullanıcı sınırı yoktur. Yardıma ihtiyacınız olursa [bizimle iletişime geçin](/tr/destek/)."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
   - { t: "Kılavuzu PDF indirin", u: "/docs/Stratum-FW-Kullanim-Kilavuzu-TR.pdf" }
@@ -44,7 +44,7 @@ sections:
     alt: "Misafir ağının güvenlik duvarı kuralları"
   - type: split
     id: "vpn"
-    h: "Evden çalışan da, şube de aynı ağda"
+    h: "Uzaktan çalışanlar ve şubeler için VPN"
     p: "Çalışanlar OpenVPN veya WireGuard ile bağlanır. Hangi ağlara erişebileceklerini siz işaretlersiniz, gerisi kapalıdır."
     points:
       - "WireGuard: telefona QR kod, bilgisayara dosya"
@@ -81,7 +81,7 @@ sections:
   - type: split
     id: "guest"
     h: "Misafir interneti kendi ağından çıksın"
-    p: "Otel, kafe ve ofis misafirleri önce sizin hazırladığınız sayfayı görür. Sayfa Türkçe, İngilizce, Rusça ve Almanca gösterilebilir."
+    p: "Misafirler önce sizin hazırladığınız sayfayı görür. Sayfa Türkçe, İngilizce, Rusça ve Almanca gösterilebilir. Birden fazla binayı tek yerden yönetmek için ayrı ürünümüz [Stratum Hotspot](/tr/hotspot/) vardır."
     points:
       - "Koşulları kabul ederek, yerel hesapla veya RADIUS sunucunuzla giriş"
       - "Süre sınırı ve cihaz başına hız sınırı"
@@ -93,7 +93,7 @@ sections:
     id: "visibility"
     flip: true
     tone: tint
-    h: "Ne olduğunu sonradan da görürsünüz"
+    h: "Geçmişe dönük trafik kaydı ve raporlama"
     p: "Traffic Log her bağlantıyı kaydeder: kim, nereye, ne zaman, ne kadar veri. Engellenen satırda hangi kuralın engellediği yazar."
     points:
       - "Ayrıntılı kayıtlar kendi diskinizde 30 gün tutulur, süreyi siz değiştirirsiniz."

@@ -1,0 +1,11 @@
+{{- if and (eq .Site.Language.Lang "en") .IsTranslated -}}
+{{- range .Translations }}{{ if eq .Language.Lang "tr" }}
+<div class="lang-hint" id="lang-hint" lang="tr" hidden>
+  <a href="{{ .RelPermalink }}">Bu sayfanın Türkçesi var. Türkçe sayfaya geçin</a>
+  <button type="button" aria-label="Kapat">&times;</button>
+</div>
+<script>(function(){var b=document.getElementById("lang-hint"),k="stratum_lang_hint",off=false;try{off=!!localStorage.getItem(k)}catch(e){}
+if(off||(navigator.language||"").toLowerCase().indexOf("tr")!==0)return;b.hidden=false;
+b.querySelector("button").onclick=function(){b.hidden=true;try{localStorage.setItem(k,"1")}catch(e){}}})();</script>
+{{ end }}{{ end }}
+{{- end -}}

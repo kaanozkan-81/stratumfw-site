@@ -69,7 +69,7 @@ Self-hosted doesn't mean the same thing it did fifteen years ago. The tooling ha
 
 - **Installable in minutes** from a standard image.
 - **Manageable through a clean web interface**, not just a cryptic CLI.
-- **Backed by an ecosystem** of mature open-source components (Suricata, CrowdSec, Unbound, WireGuard, nftables).
+- **Backed by an ecosystem** of mature open-source components (Suricata, Unbound, WireGuard, pf).
 - **Updated continuously** through signed update channels.
 
 The gap between "self-hosted" and "cloud-managed" in terms of operational convenience has narrowed a lot. What hasn't narrowed is the gap in terms of control, data residency, and long-term cost predictability.

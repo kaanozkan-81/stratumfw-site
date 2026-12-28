@@ -51,7 +51,7 @@ Ayrılmak önemsiz değildir. Karmaşık bir güvenlik duvarı yapılandırması
 
 Bulut tabanlı güvenlik duvarları tipik olarak cihaz, site veya verim katmanı başına fiyatlandırılır. Bu model, küçük olduğunuzda işe yarar. Ancak kuruluşunuz büyüdükçe, daha fazla ödersiniz. Bir site ekleyin: daha fazla ödeyin. Verim ekleyin: daha fazla ödeyin. Eskiden paket olan özellikleri ekleyin: daha fazla ödeyin. Tavan sürekli yükselir ve yıllık maliyet anlamlı bir gider kalemi haline gelir.
 
-Bunu, maliyetin çoğunlukla ön ödemeli olduğu kendi sunucunuzda barındırılan çözümle karşılaştırın. Donanımı bir kez satın alırsınız. Yazılım çalıştırmak sizin elinizdedir. Bir site eklemek, başka bir donanım parçası satın almak demektir — başka bir lisans ücreti ödemek değil. Beş yıllık bir ufukta, toplam sahip olma maliyeti matematiği genellikle çok küçük bir dağıtımın ötesinde her şey için kendi sunucunuzda barındırılan lehine geniş bir marjla sonuçlanır.
+Bunu, maliyetin çoğunlukla ön ödemeli olduğu kendi sunucunuzda barındırılan çözümle karşılaştırın. Donanımı bir kez satın alırsınız. Yazılım çalıştırmak sizin elinizdedir. Bir site eklemek, başka bir donanım parçası satın almak demektir — başka bir lisans almak değil. Beş yıllık bir ufukta, toplam sahip olma maliyeti matematiği genellikle çok küçük bir dağıtımın ötesinde her şey için kendi sunucunuzda barındırılan lehine geniş bir marjla sonuçlanır.
 
 ## Kendi sunucunuzda barındırma neden artan sayıda ekip için mantıklı?
 
@@ -59,13 +59,13 @@ Kendi sunucunuzda barındırma, on beş yıl öncekiyle aynı anlama gelmiyor. A
 
 - **Dakikalar içinde kurulabilir** (standart bir imajdan).
 - **Temiz bir web arayüzü ile yönetilebilir**, sadece şifreli bir CLI ile değil.
-- **Olgun açık kaynak bileşenlerden oluşan bir ekosistem** tarafından desteklenir (Suricata, CrowdSec, Unbound, WireGuard, nftables).
+- **Olgun açık kaynak bileşenlerden oluşan bir ekosistem** tarafından desteklenir (Suricata, Unbound, WireGuard, pf).
 - **İmzalı güncelleme kanalları aracılığıyla sürekli güncellenir**.
 
 ## Sonuç
 
-Güvenlik duvarınızı kendi donanımınızda çalıştırmak, bulutun sunduğu "sihir" olmadan da son derece pratik ve güvenli olabilir. Aslında, veri gizliliği, maliyet öngörülebilirliği ve satıcı bağımsızlığı sizin için önemliyse, kendi sunucunuzda barındırılan bir güvenlik duvarı sadece bir alternatif değil, **tek mantıklı seçim** haline gelir.
+Güvenlik duvarınızı kendi donanımınızda çalıştırmak, bulutun sunduğu "sihir" olmadan da son derece pratik ve güvenli olabilir. Aslında, veri gizliliği, maliyet öngörülebilirliği ve satıcı bağımsızlığı sizin için önemliyse, kendi donanımınızda çalışan bir güvenlik duvarı güçlü bir seçenektir. Sunucularınız zaten buluttaysa bulutta çalışan bir güvenlik duvarı daha uygundur, bunun için [Stratum FW Cloud Edition](/tr/plusclouds/) vardır.
 
 ---
 
-*Modern bir kendi sunucunuzda barındırılan güvenlik duvarının nasıl göründüğünü görmek istiyorsanız, canlı panel demomuz her modülü aktif olarak çalıştırır. [Göz atın →](/tr/download/)*
+*Modern bir kendi sunucunuzda barındırılan güvenlik duvarının nasıl göründüğünü görmek istiyorsanız, paneli [canlı demoda](https://demo.stratumfw.com) gezebilirsiniz.*

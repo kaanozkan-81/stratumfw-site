@@ -50,9 +50,9 @@
         {{- range .cols }}<div><h3>{{ .h }}</h3><ul>{{ range .l }}<li>{{ . | markdownify }}</li>{{ end }}</ul></div>{{ end }}
       </div>
       {{- else if eq .type "table" }}
-      <div class="table-scroll" tabindex="0" role="region" aria-label="{{ .h }}"><table class="run-table wide-table">
+      <div class="table-scroll" tabindex="0" role="region" aria-label="{{ .h }}"><table class="run-table wide-table{{ if .stack }} stack-table{{ end }}">
         <thead><tr>{{ range .th }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
-        <tbody>{{ range .rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c | markdownify }}</th>{{ else }}<td>{{ $c | markdownify }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
+        <tbody>{{ range .rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c | markdownify }}</th>{{ else }}<td{{ if $s.stack }} data-th="{{ index $s.th $i }}"{{ end }}>{{ $c | markdownify }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
       </table></div>
       {{ with .note }}<p class="sec-note">{{ . | markdownify }}</p>{{ end }}
       {{- else if eq .type "steps" }}

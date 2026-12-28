@@ -2,13 +2,14 @@
 translationKey: "stratum-vs-pfsense-mcp"
 title: "pfSense Alternatifi Stratum FW: Yapay Zeka Destekli Yeni Nesil Güvenlik"
 date: 2026-11-05
+updated: 2026-12-28
 description: "FreeBSD tabanlı pfSense alternatifi Stratum FW'yi keşfedin. Modern mimarisi, WireGuard desteği ve yapay zeka asistanlarıyla konuşan MCP (Model Context Protocol) entegrasyonu ile tanışın."
 tags: ["pfSense", "FreeBSD", "Güvenlik Duvarı", "Yapay Zeka", "MCP"]
 categories: ["Güvenlik", "Teknoloji"]
 author: "Stratum Security"
 ---
 
-Geleneksel güvenlik duvarları (pfSense, OPNsense vb.) on yıllardır ağlarımızı koruyor. Ancak teknoloji dünyası hızla değişirken, güvenlik duvarlarının yönetim şekli ve yetenekleri de aynı hızda evrimleşmiyor. İşte tam bu noktada, **FreeBSD tabanlı, modern ve açık kaynaklı** yeni nesil güvenlik duvarımız **Stratum FW**'yi geliştirdik.
+Geleneksel güvenlik duvarları (pfSense, OPNsense vb.) on yıllardır ağlarımızı koruyor. Ancak teknoloji dünyası hızla değişirken, güvenlik duvarlarının yönetim şekli ve yetenekleri de aynı hızda evrimleşmiyor. İşte tam bu noktada, **FreeBSD tabanlı, ücretsiz** güvenlik duvarımız **Stratum FW**'yi geliştirdik.
 
 Peki Stratum FW'yi diğerlerinden ayıran en büyük özellik ne? Cevap: **Yapay Zeka ve MCP (Model Context Protocol) entegrasyonu.**
 
@@ -33,6 +34,6 @@ Yapay zekanız bu sorulara saniyeler içinde, sizin adınıza güvenlik duvarın
 *   **DNS ve IP Engelleme Listeleri:** Otomatik güncellenen listelerle reklam, zararlı yazılım ve bilinen tehdit ağlarını ağınıza sokmazsınız.
 
 ## Sonuç
-Stratum FW, sadece bir pfSense alternatifi değil; aynı zamanda yapay zeka çağına uyum sağlamış ilk açık kaynaklı güvenlik duvarı işletim sistemlerinden biri. Hafif yapısı, modern arayüzü ve benzersiz MCP entegrasyonu ile ağınızı geleceğe taşımaya hazır.
+Stratum FW, sadece bir pfSense alternatifi değil; yapay zeka araçlarıyla salt okunur konuşabilen, ücretsiz bir güvenlik duvarıdır. Kurulumda veya bakımda yardıma ihtiyacınız olursa [bizimle iletişime geçin](/tr/destek/).
 
-**Hemen denemek ister misiniz?** [İndirme sayfasından](/tr/download/) en son sürümü inceleyebilir veya [GitHub sayfamızdan](https://github.com/kaanozkan-81/stratum-panel) projenin kaynak kodlarına göz atabilirsiniz. Tüm yenilikleri [Sürüm Notları](/tr/download/#changelog) sayfamızdan takip edebilirsiniz.
+**Hemen denemek ister misiniz?** [İndirme sayfasından](/tr/download/) en son sürümü inceleyebilir veya paneli [canlı demoda](https://demo.stratumfw.com) gezebilirsiniz. Tüm yenilikleri [Sürüm Notları](/tr/download/#changelog) sayfamızdan takip edebilirsiniz.

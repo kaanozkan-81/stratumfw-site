@@ -1,9 +1,9 @@
 ---
 title: "Hardware"
-h1: "Which device should you install it on?"
+h1: "Hardware requirements and choosing a device"
 seo_title: "Stratum FW Hardware Requirements: Mini PC, Server, VM"
 description: "Choosing the processor, memory, disk and network cards for Stratum FW. Mini PC, network appliance, server, Proxmox, KVM, VMware ESXi, Hyper-V and VirtualBox."
-lead: "Any 64-bit x86 device will do: a mini PC, an old firewall box, a server or a virtual machine. What decides the size is which protection you plan to switch on."
+lead: "Stratum FW is not tied to a hardware brand. It installs on a server, a network appliance, a virtual machine or a small device in a branch. What decides the size is which protection you plan to switch on."
 translationKey: "product-hardware"
 actions:
   - { t: "Download the installer", u: "/download/" }
@@ -22,10 +22,10 @@ sections:
     tone: tint
     h: "Where can it be installed?"
     items:
-      - { h: "Mini PC or network appliance", d: "Enough for a small office. Without a video output, install it over the console port (115200 baud, 8N1)." }
       - { h: "Server", d: "You can also attach the ISO through iDRAC, iLO or IPMI." }
       - { h: "Virtual machine", d: "Proxmox, KVM, VMware ESXi, Hyper-V and VirtualBox. Add at least two network cards before you start." }
-      - { h: "PlusClouds cloud", d: "Stratum FW Cloud Edition runs ready-made on PlusClouds.", u: "/plusclouds/" }
+      - { h: "Network appliance or mini PC", d: "Suitable for a branch or a small office. Without a video output, install it over the console port (115200 baud, 8N1)." }
+      - { h: "PlusClouds cloud", d: "Stratum FW Cloud Edition, the separate version for your cloud servers, comes ready on PlusClouds.", u: "/plusclouds/" }
   - type: split
     h: "Ports and VLANs"
     p: "The panel calls the ports Port0, Port1 and Port2, and you give each network its own name. With a managed switch, a single port can carry several networks."

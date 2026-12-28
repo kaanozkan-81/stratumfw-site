@@ -5,7 +5,7 @@
   <div class="home-wrap">
     <div>
       <h2>{{ with .Params.cta_h }}{{ . }}{{ else }}{{ if $tr }}Kendi ağınızda deneyin{{ else }}Try it on your own network{{ end }}{{ end }}</h2>
-      <p>{{ with .Params.cta_p }}{{ . }}{{ else }}{{ if $tr }}Demoya bakın, ücretsiz kurun. Kurulum, geçiş veya bakım için bize ulaşın.{{ else }}Look at the demo, install it for free. Contact us for installation, migration or maintenance.{{ end }}{{ end }}</p>
+      <p>{{ with .Params.cta_p }}{{ . }}{{ else }}{{ if $tr }}Demoyu inceleyin, ücretsiz indirip deneyin. Yardıma ihtiyacınız olursa bizimle iletişime geçin.{{ else }}Look at the demo, then download and try it for free. If you need help, get in touch with us.{{ end }}{{ end }}</p>
       <p class="end-contact"><a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a> <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></p>
     </div>
     <div class="home-actions">

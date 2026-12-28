@@ -1,31 +1,38 @@
 ---
 translationKey: "best-freebsd-firewalls-2026"
-title: "2026'da En İyi Açık Kaynak FreeBSD Güvenlik Duvarları"
+title: "2026'da FreeBSD Tabanlı Güvenlik Duvarları: Açık Kaynak ve Ücretsiz Seçenekler"
 date: 2026-11-05
-description: "Kurumsal ağınız veya ev laboratuvarınız için en iyi açık kaynak FreeBSD tabanlı güvenlik duvarını mı arıyorsunuz? pfSense, OPNsense ve modern alternatif Stratum FW'yi karşılaştırıyoruz."
+updated: 2026-12-28
+description: "Kurum ağınız için açık kaynak veya ücretsiz, FreeBSD tabanlı bir güvenlik duvarı mı arıyorsunuz? OPNsense, pfSense ve Stratum FW arasındaki temel farklar."
 tags: ["FreeBSD", "Açık Kaynak", "Firewall", "pfSense", "OPNsense", "Güvenlik"]
 categories: ["Güvenlik", "Rehber"]
 author: "Stratum Security"
 ---
 
-Ağ güvenliği söz konusu olduğunda, **FreeBSD** işletim sistemi, üstün ağ yığını (network stack) ve pf (packet filter) paketleme motoru sayesinde dünyanın en güvenilir temelini sunar. Ancak FreeBSD'yi sıfırdan bir güvenlik duvarına dönüştürmek karmaşıktır. İşte bu noktada **açık kaynak güvenlik duvarı** çözümleri devreye giriyor.
+FreeBSD ve paket filtresi pf, güvenlik duvarları için uzun süredir kullanılan sağlam bir temeldir. Bu temel üzerinde çalışan üç seçeneği, seçimi en çok etkileyen farklarıyla topladık.
 
-Peki 2026'da hangi FreeBSD firewall çözümünü seçmelisiniz? İşte en popüler 3 alternatif:
+> Bu yazıyı Stratum FW'yi geliştirenler olarak yazdık. Diğer ürünlerin lisans bilgileri değişebilir, karar vermeden önce kendi sayfalarına bakın.
 
-## 1. pfSense (Netgate)
-Muhtemelen en bilinen FreeBSD firewall çözümüdür. pfSense, kurumsal dünyada büyük bir pazar payına sahiptir. Ancak son yıllarda, açık kaynak topluluğu ile ticari şirket (Netgate) arasındaki lisans anlaşmazlıkları, bazı kullanıcıları alternatif arayışına itmiştir. Ayrıca arayüzü (GUI) ve yönetim şekli biraz eski kalmıştır.
+## OPNsense
 
-## 2. OPNsense
-pfSense'in çatallanmış (fork) bir sürümü olarak doğan OPNsense, daha modern bir arayüz ve daha sık güncelleme politikası sunar. pfSense'in bazı ticari kısıtlamalarına tepki olarak doğmuştur ve son derece başarılıdır. Ancak o da hala geleneksel PHP tabanlı bir mimari üzerine kuruludur.
+Kodunun tamamı açıktır ve geniş bir eklenti seçeneği vardır. Community Edition ücretsizdir, Business Edition lisanslıdır. **Bütün kodu açık bir ürün şartsa** ilk bakmanız gereken seçenektir.
 
-## 3. Stratum FW (Yeni Nesil Alternatif)
-Peki ya hem pfSense/OPNsense'in sunduğu kararlılığı hem de **modern bir yazılım mimarisini** (FastAPI, Python) bir arada sunan bir çözüm olsaydı? 
+## pfSense
 
-**Stratum FW**, FreeBSD'nin gücünü alıp, üzerine tamamen sıfırdan, modern bir web paneli ve **Yapay Zeka (MCP)** entegrasyonu inşa eden yeni nesil bir açık kaynak güvenlik duvarıdır. 
+Netgate tarafından geliştirilir. Uzun yıllardır kullanıldığı için bilgi kaynağı boldur ve üreticinin kendi donanımıyla birlikte alınabilir. Sürüm ve lisans modeli 2026'da değişti, güncel durum [karşılaştırma sayfamızda](/tr/compare/) kaynağıyla yazar.
 
-### Neden Stratum FW'yi Seçmelisiniz?
-*   **Hafif ve Modern Mimari:** PHP yerine modern bir API (FastAPI) paneli.
-*   **Yapay Zeka Desteği (MCP):** MCP (Model Context Protocol) sayesinde, güvenlik duvarınızı ChatGPT veya Claude gibi yapay zeka asistanlarına bağlayarak doğal dil ile yönetebilirsiniz. *(Örn: "Son 1 saatte neler engellendi?")*
-*   **Yerleşik WireGuard ve Suricata:** Ekstra paket kurmadan yüksek hızlı VPN ve IDS desteği.
+## Stratum FW
 
-Kendi ev laboratuvarınız veya kurumsal ağınız için bir **açık kaynak firewall** arıyorsanız, Stratum FW'nin sunduğu geleceğe bir göz atın. Hemen [indirme sayfamızdan](/tr/download/) en son sürümü deneyebilir ve [sürüm notlarımızdan](/tr/download/#changelog) tüm yenilikleri takip edebilirsiniz.
+Yazılımı ücretsizdir. Altındaki bileşenler açık kaynaktır, panelin kaynak kodu ise yayınlanmamıştır. Farkı, yedi koruma katmanının, High Availability'nin, trafik kayıtlarının ve AI Assistant'ın eklenti kurmadan tek panelde gelmesidir. Türkçe kılavuzu vardır, [kurulum ve bakımda](/tr/destek/) ürünü geliştirenlerden destek alabilirsiniz.
+
+## Hangisini seçmelisiniz?
+
+| İhtiyacınız | Uygun seçenek |
+| :--- | :--- |
+| Bütünüyle açık kaynak kod | OPNsense |
+| Üreticiden hazır cihaz | pfSense (Netgate donanımı) |
+| İç ağlarda IPv6 | OPNsense veya pfSense |
+| Korumaların tek panelde, eklentisiz gelmesi | Stratum FW |
+| Türkçe kılavuz ve Türkçe destek | Stratum FW |
+
+OPNsense kullanıyorsanız ayarlarınızı [Stratum FW'ye aktarabilir](/tr/opnsense-gecisi/), karar vermeden önce [canlı demoda](https://demo.stratumfw.com) paneli gezebilirsiniz.

@@ -14,10 +14,10 @@ aliases:
   - /watchguard-alternative/
 sections:
   - type: table
-    h: "What do you pay for, and what if the subscription ends?"
+    h: "How is it licensed, and what if the subscription ends?"
     th: ["Product", "Price model", "If the subscription ends"]
     rows:
-      - ["Stratum FW", "Free. Optional installation and maintenance contract.", "There is no subscription, so features keep working."]
+      - ["Stratum FW", "Free. A monthly or yearly maintenance agreement for those who want it.", "There is no subscription, so features keep working."]
       - ["OPNsense", "Community Edition is free and open source. Business Edition is licensed.", "It affects the extra features and update repository of Business Edition."]
       - ["pfSense", "CE and Plus merge with version 26.10, and almost every feature becomes free.", "Online upgrades to new major versions need a subscription or Netgate hardware."]
       - ["FortiGate", "The device plus FortiGuard subscriptions.", "The firewall works. Category-based web filtering stops, and IPS continues with the last downloaded signatures."]

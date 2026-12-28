@@ -1,91 +1,46 @@
 ---
 title: "Privacy Policy"
-lead: "How we handle information on stratumfw.com and its related services."
+lead: "Which information we process on stratumfw.com and in the Stratum products, and why."
 ---
+**Last updated: 28 December 2026**
 
-**Last updated: September 2026**
+This policy explains how Stratum Security ("we") handles information on the **stratumfw.com** website, in the Stratum FW software and in the related services.
 
-This Privacy Policy describes how Stratum Security ("we", "us", or "our") handles information in connection with the **stratumfw.com** website and related services. We have designed this site — and our software — to collect as little information as possible. The policy below explains what we do and, more importantly, what we do not do.
+## In short
 
-## Our approach
+- Stratum FW runs on your own device. Your traffic records, users and settings stay with you and are not sent to us.
+- You do not need an account to download or use the software.
+- Stratum Hotspot and Stratum Central are separate services with an account. Data is processed in them only if you use them.
 
-Stratum Firewall is self-hosted software. We do not operate a cloud service, we do not manage customer data, and we do not require any account to use our software. The website exists to describe the product and to distribute updates — nothing more.
+## Website
 
-## Information we collect
+**Google Analytics 4.** We use it to understand how the site is used. Analytics cookies are set only if you choose **Accept** in the cookie notice. The data is processed by Google.
 
-### Website visits
+**Our own visit counter.** It runs on our server. It records the page you open, the link you came from, the time you spend on the page, your IP address, browser type, language, time zone and screen size. To recognise your browser again it uses a random number that is valid for one year (`stratum_vid`) and, if you came through a campaign link, a `stratum_utm` cookie that is valid for 30 days. We do not share these records with third parties or use them for advertising.
 
-The **stratumfw.com** website is a static site. We use **Google Analytics 4 (GA4)** to understand how visitors interact with our website. Google Analytics collects information such as your IP address (anonymized), browser type, device information, and the pages you visit. This data is processed by Google and is used solely for analytical purposes to improve our website. Analytics cookies are set only if you choose **Accept** in the cookie notice; if you choose **Reject**, no analytics cookies are stored. We do not build user profiles, and we do not sell, rent, or share visitor data.
+**Server logs.** We keep access logs for security and operation: IP address, date and time, requested address and browser information.
 
-Server access logs are maintained by our hosting infrastructure for security and operational purposes. These logs may include:
+**Live demo.** It asks for no registration and is read-only. The demo pages are part of the counter and the server logs described above.
 
-- IP address
-- Date and time of the request
-- Requested URL
-- User agent string (browser identification)
+## Update server
 
-Logs are retained for a limited period and are used only for security monitoring, abuse prevention, and service reliability. They are not used for analytics or marketing.
+Stratum FW connects to `update.stratumfw.com` for new versions, protection lists and packages. Our server records the IP address and time of this connection and the file that was downloaded. We use this to operate the service, to see which versions are in use and to estimate the number of running installations. The device does not send us the users on your network, the sites they visit or your traffic records.
 
+## Services with an account
 
-The live dashboard demo runs against a demo instance. It does not require registration and does not collect personal information. Any data you enter into the demo is transient and used only to demonstrate functionality.
+- **Stratum Hotspot:** The accounts of panel users and the sign-in and session records of guests are kept in the cloud. The organisation using the service is responsible for guest data; we process it on its behalf.
+- **Stratum Central:** Information such as whether a connected device is online, its version, and its CPU and memory is kept.
+- **Stratum SOC:** Runs on the customer's own SOC server, and the records stay there.
+- **AI Assistant:** If you switch it on, your question and the data read for the answer go to the AI provider you chose. They do not pass through our servers.
 
-### The update server (`update.stratumfw.com`)
+## Correspondence and support
 
-The update server distributes software packages and a manifest describing the latest release. When a Stratum Firewall installation checks for updates, the server receives the HTTP request. We do not log which specific installation made the request, and we do not associate requests with any installation identifier.
-
-### Email correspondence
-
-If you contact us by email, we retain the correspondence for as long as needed to respond and, where relevant, to maintain a record of the conversation. We do not share email addresses with third parties for marketing purposes.
-
-## Information we do not collect
-
-To be explicit:
-
-- We do **not** use advertising cookies.
-- We do **not** use social media tracking pixels.
-- We do **not** require an account or login to access any part of this website.
-- We do **not** collect personal data from users of the software itself. Your deployment is yours; we have no visibility into it.
-
-## Third-party services
-
-### Fonts
-
-The fonts on this website are served from our own server. No request is sent to Google for them.
-
-### Let's Encrypt
-
-TLS certificates for this site are issued by Let's Encrypt. Their issuance process is governed by Let's Encrypt's own privacy policy.
-
-Apart from Google Analytics, described above, we do not use any other third-party services on this website.
+When you write or call, we keep the information you give us to answer, to prepare a quotation and to carry out the contract. We do not share it with third parties for marketing. Please do not send passwords or keys.
 
 ## Your rights
 
-Depending on your jurisdiction, you may have rights regarding personal data, including the right to access, correct, or delete information about you, and the right to object to certain processing. Because we collect so little information, most of these rights are moot in practice — but if you have a specific concern, contact us and we will respond.
+Under the KVKK and, where it applies, the GDPR, you can ask for access to your data, for its correction or deletion, and you can object to its processing. Write to [info@stratumfw.com](mailto:info@stratumfw.com).
 
-For visitors in the European Union, the applicable framework is the GDPR. For visitors in Turkey, the applicable framework is the KVKK.
+## Changes
 
-## Data retention
-
-Server logs are retained for a limited period, typically no longer than 30 days, unless a longer period is required for security or legal reasons. Email correspondence is retained as long as necessary to provide support and maintain continuity of communication.
-
-## Security
-
-We take reasonable technical and organizational measures to protect the limited information we do handle. The website is served over HTTPS, and our infrastructure is kept current with security updates. That said, no system is perfectly secure, and we cannot guarantee absolute security.
-
-## Children's privacy
-
-This website is not directed at children, and we do not knowingly collect information from children.
-
-## Changes to this policy
-
-We may update this policy from time to time. When we do, we will update the "Last updated" date at the top. Substantive changes will be reflected on this page; we do not use notification popups or similar mechanisms.
-
-## Contact
-
-For questions about this policy or about how we handle information:
-
-**Email:** [info@stratumfw.com](mailto:info@stratumfw.com)
-
----
-
-*This policy applies to the stratumfw.com website and its associated services. It does not apply to third-party websites that may be linked from this site.*
+When this policy changes, we update the date above.

@@ -138,6 +138,27 @@
     </div>
   </section>
 
+  <section class="home-sec" id="family">
+    <div class="home-wrap">
+      <div class="home-head"><h2>{{ $d.family.title }}</h2><p>{{ $d.family.lead }}</p></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="{{ $d.family.title }}"><table class="run-table wide-table stack-table">
+        <thead><tr>{{ range $d.family.th }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+        <tbody>{{ range $d.family.rows }}<tr><th scope="row"><a href="{{ $p }}{{ .u }}">{{ .n }}</a></th><td data-th="{{ index $d.family.th 1 }}">{{ .d }}</td><td data-th="{{ index $d.family.th 2 }}">{{ .g }}</td></tr>{{ end }}</tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="home-sec home-tint" id="plans">
+    <div class="home-wrap">
+      <div class="home-head"><h2>{{ $d.plans.title }}</h2><p>{{ $d.plans.lead }}</p></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="{{ $d.plans.title }}"><table class="run-table wide-table stack-table">
+        <thead><tr>{{ range $d.plans.th }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
+        <tbody>{{ range $d.plans.rows }}<tr>{{ range $i, $c := . }}{{ if eq $i 0 }}<th scope="row">{{ $c }}</th>{{ else }}<td data-th="{{ index $d.plans.th $i }}">{{ $c }}</td>{{ end }}{{ end }}</tr>{{ end }}</tbody>
+      </table></div>
+      <p class="sec-more"><a class="home-link" href="{{ if $tr }}/tr/destek/{{ else }}/support/{{ end }}">{{ $d.plans.more }}</a></p>
+    </div>
+  </section>
+
   <section class="home-sec home-dark home-start" id="start">
     <div class="home-wrap">
       <div class="home-head"><h2>{{ $d.start.title }}</h2></div>
@@ -151,7 +172,7 @@
         </li>
         {{- end }}
       </ol>
-      <p class="start-foot"><span>{{ $r := .Site.Data.release }}{{ if eq .Site.Language.Lang "tr" }}Güncel sürüm {{ $r.current }}. {{ if eq $r.current $r.installer }}Kurulum dosyaları da bu sürümdür.{{ else }}Kurulum dosyası {{ $r.installer }} sürümüdür, kurulumdan sonra panelden güncellenir.{{ end }}{{ else }}The current version is {{ $r.current }}. {{ if eq $r.current $r.installer }}The installer is the same version.{{ else }}The installer is {{ $r.installer }}; you update it from the panel after installing.{{ end }}{{ end }}</span> <span>{{ $d.start.mail }} <a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a>, <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
+      <p class="start-foot"><span>{{ $d.start.mail }} <a href="tel:{{ replace .Site.Params.contactPhone " " "" }}">{{ .Site.Params.contactPhone }}</a>, <a href="mailto:{{ .Site.Params.contactEmail }}">{{ .Site.Params.contactEmail }}</a></span></p>
     </div>
   </section>
 

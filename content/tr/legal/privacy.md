@@ -1,30 +1,46 @@
 ---
 title: "Gizlilik Politikası"
-lead: "stratumfw.com ve ilgili hizmetlerinde bilgileri nasıl işlediğimiz."
+lead: "stratumfw.com ve Stratum ürünlerinde hangi bilgileri, neden işlediğimiz."
 ---
-**Son güncelleme: Aralık 2026**
+**Son güncelleme: 28 Aralık 2026**
 
-Bu Gizlilik Politikası, Stratum Security'nin ("biz", "bize" veya "bizim") **stratumfw.com** web sitesi ve ilgili hizmetleriyle bağlantılı olarak bilgileri nasıl işlediğini açıklar.
+Bu politika, Stratum Security'nin ("biz") **stratumfw.com** sitesinde, Stratum FW yazılımında ve bağlı hizmetlerde bilgileri nasıl işlediğini açıklar.
 
-## Yaklaşımımız
-Stratum Firewall kendi sunucunuzda barındırılan bir yazılımdır. Bulut hizmeti işletmiyoruz, müşteri verilerini yönetmiyoruz ve yazılımımızı kullanmak için herhangi bir hesap gerektirmiyoruz.
+## Kısaca
 
-## Topladığımız bilgiler
-### Web sitesi ziyaretleri
-**stratumfw.com** web sitesi statik bir sitedir. Web sitemizi ziyaretçilerin nasıl kullandığını anlamak için **Google Analytics 4 (GA4)** kullanıyoruz. Google Analytics; IP adresiniz (anonimleştirilmiş), tarayıcı türünüz, cihaz bilgileriniz ve ziyaret ettiğiniz sayfalar gibi bilgileri toplar. Bu veriler Google tarafından işlenir ve yalnızca web sitemizi geliştirmek için kullanılır. Analiz çerezleri yalnızca çerez bildiriminde **Kabul Et** derseniz yerleştirilir; **Reddet** derseniz analiz çerezi saklanmaz. Kullanıcı profilleri oluşturmuyoruz ve ziyaretçi verilerini satmıyor, kiralamıyor veya paylaşmıyoruz.
+- Stratum FW kendi cihazınızda çalışır. Trafik kayıtlarınız, kullanıcılarınız ve ayarlarınız sizde kalır, bize gönderilmez.
+- Yazılımı indirmek ve kullanmak için hesap açmazsınız.
+- Stratum Hotspot ve Stratum Central, hesapla girilen ayrı hizmetlerdir. Yalnızca kullanırsanız bu hizmetlerde veri işlenir.
 
-Barındırma altyapımız güvenlik ve işletim amacıyla sunucu erişim kayıtları tutar: IP adresi, istek zamanı, istenen adres ve tarayıcı bilgisi.
+## Web sitesi
 
-### Canlı panel demosu
-Canlı panel demosu, bir demo örneğine karşı çalışır. Kişisel bilgi toplamaz.
+**Google Analytics 4.** Sitenin nasıl kullanıldığını anlamak için kullanırız. Analiz çerezleri yalnızca çerez bildiriminde **Kabul Et** derseniz yerleştirilir. Veriler Google tarafından işlenir.
 
-## Toplamadığımız bilgiler
-- Reklam çerezi kullanmıyoruz.
-- Bu sitenin herhangi bir bölümüne erişmek için hesap istemiyoruz.
-- Yazılımımızın kullanıcılarından kişisel veri toplamıyoruz.
+**Kendi ziyaret sayacımız.** Sunucumuzda çalışır. Açtığınız sayfayı, geldiğiniz bağlantıyı, sayfada kaldığınız süreyi, IP adresinizi, tarayıcı türünüzü, dilinizi, saat diliminizi ve ekran boyutunuzu kaydeder. Tarayıcınızı yeniden tanımak için bir yıl geçerli rastgele bir numara (`stratum_vid`), bir tanıtım bağlantısından geldiyseniz 30 gün geçerli `stratum_utm` çerezi kullanır. Bu kayıtları üçüncü taraflarla paylaşmaz, reklam için kullanmayız.
 
-## Üçüncü taraf hizmetler
-Sitedeki yazı tipleri kendi sunucumuzdan yüklenir. Bunlar için Google'a istek gönderilmez.
+**Sunucu kayıtları.** Güvenlik ve işletim için erişim kayıtları tutarız: IP adresi, tarih ve saat, istenen adres ve tarayıcı bilgisi.
+
+**Canlı demo.** Kayıt istemez ve salt okunur çalışır. Demo sayfaları da yukarıdaki sayaç ve sunucu kayıtlarına dahildir.
+
+## Güncelleme sunucusu
+
+Stratum FW yeni sürüm, koruma listesi veya paket almak için `update.stratumfw.com` adresine bağlanır. Sunucumuz bu bağlantının IP adresini, zamanını ve indirilen dosyayı kaydeder. Bunu hizmeti işletmek, sürüm dağılımını görmek ve çalışan kurulum sayısını tahmin etmek için kullanırız. Cihaz bize ağınızdaki kullanıcıları, ziyaret edilen siteleri veya trafik kayıtlarını göndermez.
+
+## Hesapla kullanılan hizmetler
+
+- **Stratum Hotspot:** Panel kullanıcılarının hesap bilgileri ile misafir girişi ve oturum kayıtları bulutta tutulur. Misafir verilerinden hizmeti kullanan kurum sorumludur, biz bu verileri kurum adına işleriz.
+- **Stratum Central:** Bağladığınız cihazın çevrimiçi olup olmadığı, sürümü, işlemci ve bellek durumu gibi bilgiler tutulur.
+- **Stratum SOC:** Müşterinin kendi SOC sunucusunda çalışır, kayıtlar o sunucuda kalır.
+- **AI Assistant:** Açarsanız sorunuz ve yanıt için okunan veriler, seçtiğiniz yapay zeka sağlayıcısına gider. Bu veriler bizim sunucumuzdan geçmez.
+
+## Yazışmalar ve destek
+
+Bize yazdığınızda veya aradığınızda verdiğiniz bilgileri yanıt vermek, teklif hazırlamak ve sözleşmeyi yürütmek için saklarız. Pazarlama amacıyla üçüncü taraflarla paylaşmayız. Parola veya anahtar göndermeyin.
 
 ## Haklarınız
-GDPR ve KVKK kapsamında haklarınız vardır. İletişim: info@stratumfw.com
+
+KVKK ve geçerli olduğu durumda GDPR kapsamında verilerinize erişmeyi, düzeltilmesini veya silinmesini isteyebilir, işlenmesine itiraz edebilirsiniz. Başvuru: [info@stratumfw.com](mailto:info@stratumfw.com)
+
+## Değişiklikler
+
+Politika değiştiğinde yukarıdaki tarihi güncelleriz.

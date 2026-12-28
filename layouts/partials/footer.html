@@ -22,7 +22,10 @@
         <ul>
           <li><a href="{{ $p }}/stratum-intel/">Stratum Intel</a></li>
           <li><a href="{{ $p }}/product/features/">{{ if $isTR }}Özellikler{{ else }}Features{{ end }}</a></li>
+          <li><a href="{{ $p }}/product/security-guard/">Security Guard</a></li>
+          <li><a href="{{ $p }}/product/ai-assistant/">{{ if $isTR }}Yapay zeka asistanı{{ else }}AI Assistant{{ end }}</a></li>
           <li><a href="{{ $p }}/product/architecture/">{{ if $isTR }}Mimari{{ else }}Architecture{{ end }}</a></li>
+          <li><a href="{{ $p }}/product/security/">{{ if $isTR }}Ürün güvenliği{{ else }}Product security{{ end }}</a></li>
           <li><a href="{{ $p }}/product/hardware/">{{ if $isTR }}Donanım{{ else }}Hardware{{ end }}</a></li>
           <li><a href="{{ $p }}/compare/">{{ if $isTR }}Karşılaştırma{{ else }}Comparison{{ end }}</a></li>
           <li><a href="{{ $p }}/download/">{{ if $isTR }}İndir{{ else }}Download{{ end }}</a></li>
@@ -36,14 +39,23 @@
           <li><a href="{{ $p }}/solutions/enterprise/">{{ if $isTR }}Kurumsal{{ else }}Enterprise{{ end }}</a></li>
           <li><a href="{{ $p }}/solutions/education/">{{ if $isTR }}Eğitim{{ else }}Education{{ end }}</a></li>
           <li><a href="{{ if $isTR }}/tr/opnsense-gecisi/{{ else }}/opnsense-migration/{{ end }}">{{ if $isTR }}OPNsense'ten geçiş{{ else }}Move from OPNsense{{ end }}</a></li>
-          <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
-          <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
         </ul>
       </div>
 
       <div class="sfw-footer-col">
-        <h4>{{ if $isTR }}Kaynaklar{{ else }}Resources{{ end }}</h4>
+        <h4>{{ if $isTR }}Ürün ailesi{{ else }}Product family{{ end }}</h4>
         <ul>
+          <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
+          <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
+          <li><a href="{{ $p }}/manual/system-stratum-central/">Stratum Central</a></li>
+          <li><a href="{{ $p }}/plusclouds/">Cloud Edition</a></li>
+        </ul>
+      </div>
+
+      <div class="sfw-footer-col">
+        <h4>{{ if $isTR }}Destek ve kaynaklar{{ else }}Support and resources{{ end }}</h4>
+        <ul>
+          <li><a href="{{ if $isTR }}/tr/destek/{{ else }}/support/{{ end }}">{{ if $isTR }}Kurulum ve bakım desteği{{ else }}Installation and maintenance{{ end }}</a></li>
           <li><a href="{{ $p }}/manual/">{{ if $isTR }}Kullanım kılavuzu{{ else }}User Manual{{ end }}</a></li>
           <li><a href="{{ $p }}/resources/documentation/">{{ if $isTR }}Dokümantasyon{{ else }}Documentation{{ end }}</a></li>
           <li><a href="{{ $p }}/download/#changelog">{{ if $isTR }}Sürüm notları{{ else }}Release Notes{{ end }}</a></li>

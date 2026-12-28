@@ -3,7 +3,7 @@ title: "Company"
 h1: "Who is behind Stratum FW?"
 seo_title: "Stratum Security: About and Contact"
 description: "About Stratum Security, the maker of Stratum FW, how to contact us, and our infrastructure partner PlusClouds."
-lead: "The people who build the product are the people who support it. Your question comes straight to us, not to a call centre."
+lead: "Stratum Security develops Stratum FW and the Hotspot, SOC and Central products, and provides installation and maintenance services."
 hide_pages: true
 sections:
   - type: rows

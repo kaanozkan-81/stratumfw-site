@@ -3,7 +3,7 @@ title: "Şirket"
 h1: "Stratum FW'nin arkasında kim var?"
 seo_title: "Stratum Security: Hakkımızda ve İletişim"
 description: "Stratum FW'yi geliştiren Stratum Security hakkında bilgi, iletişim ve altyapı ortağımız PlusClouds."
-lead: "Ürünü geliştiren ve desteğini veren aynı kişiler. Sorunuz çağrı merkezine değil, doğrudan bize gelir."
+lead: "Stratum Security, Stratum FW ile Hotspot, SOC ve Central ürünlerini geliştirir, kurulum ve bakım hizmetini verir."
 hide_pages: true
 sections:
   - type: rows

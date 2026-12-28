@@ -40,23 +40,26 @@
             <li><a href="{{ $p }}/solutions/smb/">{{ if $isTR }}Küçük işletme{{ else }}Small Business{{ end }}</a></li>
             <li><a href="{{ $p }}/solutions/enterprise/">{{ if $isTR }}Kurumsal{{ else }}Enterprise{{ end }}</a></li>
             <li><a href="{{ $p }}/solutions/education/">{{ if $isTR }}Eğitim{{ else }}Education{{ end }}</a></li>
+            <li><a href="{{ if $isTR }}/tr/opnsense-gecisi/{{ else }}/opnsense-migration/{{ end }}">{{ if $isTR }}OPNsense'ten geçiş{{ else }}Move from OPNsense{{ end }}</a></li>
           </ul>
         </li>
 
         <li class="sfw-nav-item">
-          <a href="{{ $p }}/hotspot/" class="sfw-nav-link">
-            <span>Hotspot</span>
+          <a href="{{ $homeURL }}#family" class="sfw-nav-link">
+            <span>{{ if $isTR }}Ürün ailesi{{ else }}Product family{{ end }}</span>
             <svg class="sfw-caret" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
           </a>
           <ul class="sfw-dropdown">
-            <li><a href="{{ $p }}/hotspot/">{{ if $isTR }}Genel bakış{{ else }}Overview{{ end }}</a></li>
-            <li><a href="{{ $p }}/hotspot/user-manual/">{{ if $isTR }}Panel kılavuzu{{ else }}Panel Manual{{ end }}</a></li>
-            <li><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener">{{ if $isTR }}Panele giriş{{ else }}Sign in to Panel{{ end }}</a></li>
+            <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
+            <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
+            <li><a href="{{ $p }}/manual/system-stratum-central/">Stratum Central</a></li>
+            <li><a href="{{ $p }}/plusclouds/">Cloud Edition</a></li>
+            <li><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener">{{ if $isTR }}Hotspot paneline giriş{{ else }}Sign in to Hotspot{{ end }}</a></li>
           </ul>
         </li>
 
         <li class="sfw-nav-item">
-          <a href="{{ $p }}/soc/" class="sfw-nav-link"><span>SOC</span></a>
+          <a href="{{ if $isTR }}/tr/destek/{{ else }}/support/{{ end }}" class="sfw-nav-link"><span>{{ if $isTR }}Destek{{ else }}Support{{ end }}</span></a>
         </li>
 
         <li class="sfw-nav-item">

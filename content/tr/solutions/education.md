@@ -3,7 +3,7 @@ title: "Eğitim"
 h1: "Okul ağında herkesin yeri ayrı olsun"
 seo_title: "Okul ve Kampüs Güvenlik Duvarı: Web Filter ve Hız Sınırı"
 description: "Okul, yurt ve kütüphaneler için Stratum FW: idare, öğretmen ve öğrenci ağlarını ayırma, içerik filtresi, Safe Search ve cihaz başına hız sınırı."
-lead: "Öğrenci telefonu, öğretmen bilgisayarı ve idare sunucusu aynı kurala tabi olmamalı. Stratum FW ile her ağa kendi filtresini ve hızını verirsiniz. Öğrenci sayısı ücreti değiştirmez."
+lead: "Öğrenci telefonu, öğretmen bilgisayarı ve idare sunucusu aynı kurala tabi olmamalı. Stratum FW ile her ağa kendi filtresini ve hızını verirsiniz. Öğrenci sayısında sınır yoktur."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
   - { t: "Bize ulaşın", u: "/company/contact/" }

@@ -2,6 +2,7 @@
 translationKey: "stratum-vs-pfsense-mcp"
 title: "Stratum FW vs pfSense: The AI-Powered (MCP) Next-Gen Firewall"
 date: 2026-11-05
+updated: 2026-12-28
 description: "Discover Stratum FW, the modern pfSense alternative. Learn about its FreeBSD-based architecture, WireGuard support, and groundbreaking MCP (Model Context Protocol) integration for AI assistants."
 tags: ["pfSense", "FreeBSD", "Firewall", "AI", "MCP"]
 categories: ["Security", "Technology"]
@@ -33,6 +34,6 @@ Your AI can answer these questions in seconds by securely reading the firewall s
 *   **DNS and IP Blocklists:** Automatically updating lists to keep ads, malware, and known threat networks out of your network.
 
 ## Conclusion
-Stratum FW isn't just a pfSense alternative; it's one of the first free firewall operating systems adapted for the age of AI. With its lightweight structure, modern interface, and unique MCP integration, it's ready to take your network into the future.
+Stratum FW isn't just a pfSense alternative; it's a free firewall that AI tools can read safely. If you need help with installation or maintenance, [get in touch](/support/).
 
-**Want to try it out?** Check out the latest version on our [Download page](/download/) or explore the source code on our [GitHub page](https://github.com/kaanozkan-81/stratum-panel). Follow all the latest updates on our [Changelog](/download/#changelog) page.
+**Want to try it out?** Check out the latest version on our [Download page](/download/) or walk through the panel in the [live demo](https://demo.stratumfw.com). Follow all the latest updates on our [Changelog](/download/#changelog) page.

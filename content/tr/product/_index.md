@@ -3,7 +3,7 @@ title: "Ürün"
 h1: "Güvenlik duvarı, VPN ve tehdit koruması tek üründe"
 seo_title: "Stratum FW Nedir? Ücretsiz Güvenlik Duvarı (Firewall) ve VPN"
 description: "Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz güvenlik duvarıdır. Ne işe yaradığı, neler yaptığı ve altında ne çalıştığı."
-lead: "Stratum FW, ağınızla internet arasında durur. Ofisinizdeki her cihaz internete onun üzerinden çıkar, dışarıdan gelen her bağlantıyı önce o karşılar. Tamamı web panelinden yönetilir."
+lead: "Stratum FW, ağınızla internet arasında durur. Kurumunuzdaki her cihaz internete onun üzerinden çıkar, dışarıdan gelen her bağlantıyı önce o karşılar. Tamamı web panelinden yönetilir."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
   - { t: "Bütün özellikler", u: "/product/features/" }
@@ -33,7 +33,7 @@ sections:
     alt: "Panelde Stratum Central sayfası: cihazı onay koduyla kaydetme"
   - type: table
     h: "Altında ne çalışıyor?"
-    p: "Kendi icadımız kapalı motorlar yerine yıllardır kullanılan, bilinen bileşenler. Stratum FW bunları tek panelde birleştirir ve birlikte ayarlar."
+    p: "Yıllardır kullanılan açık kaynak bileşenler. Stratum FW bunları tek panelde birleştirir. Panel, Stratum Intel ve Zero-Day Protection bizim geliştirmemizdir."
     th: ["Görev", "Bileşen"]
     rows:
       - ["İşletim sistemi ve dosya sistemi", "FreeBSD 15.1, ZFS"]

@@ -9,7 +9,7 @@ translationKey: "stratum-soc"
 hero_img: "soc/durum-tr.webp"
 hero_alt: "Stratum SOC durum ekranı: tanınmayan bir giriş için soru ve son 24 saatteki denemelerin grafiği"
 cta_h: "Stratum SOC'u sunucularınızda görün"
-cta_p: "Kaç sunucunuz olduğunu ve nerede çalıştıklarını yazın, kapsamı ve fiyatı birlikte belirleyelim."
+cta_p: "Kaç sunucunuz olduğunu ve nerede çalıştıklarını yazın, size uygun kapsamı birlikte belirleyelim."
 actions:
   - { t: "SOC için yazın", u: "/company/contact/" }
   - { t: "Nasıl çalışır?", u: "#nasil" }

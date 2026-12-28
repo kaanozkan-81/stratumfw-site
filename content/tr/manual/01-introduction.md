@@ -13,7 +13,7 @@ translationKey: "manual-00-introduction"
 
 Stratum FW, ağınızla internet arasında duran bir güvenlik duvarı ve yönlendirici işletim sistemidir. Bir bilgisayara, sunucuya, ağ cihazına veya sanal makineye kurulur. Ofisinizdeki her cihaz internete onun üzerinden çıkar, dışarıdan gelen her bağlantıyı önce o karşılar.
 
-Yönetimin tamamı web panelinden yapılır. Komut satırı bilmeniz gerekmez. Kullanımı ücretsizdir: abonelik, lisans anahtarı veya ücretle açılan özellik yoktur.
+Yönetimin tamamı web panelinden yapılır. Komut satırı bilmeniz gerekmez. Kullanımı ücretsizdir: abonelik, lisans anahtarı veya ek lisansla açılan özellik yoktur.
 
 ## Neler yapar?
 

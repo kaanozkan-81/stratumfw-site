@@ -3,7 +3,7 @@ title: "Security Guard"
 h1: "Yedi koruma katmanı ve bunları açmanın doğru sırası"
 seo_title: "Security Guard: DNS Security, Web Filter, IPS, Anti Virus"
 description: "DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus ve Zero-Day Protection: ne yapar, hangi sırayla açılır, ne kadar bellek ister."
-lead: "Security Guard, Stratum FW'nin tehdit koruması bölümüdür. Yedi katman birbirinden bağımsız çalışır ve hepsi üründe hazırdır. Ayrı bir abonelik yoktur."
+lead: "Security Guard, Stratum FW'nin tehdit koruması bölümüdür. Yedi katmanın hepsi üründe hazırdır, ihtiyacınız olanı açarsınız. Ayrı bir abonelik yoktur."
 date: 2026-11-18
 translationKey: "product-security-guard"
 aliases: ["/tr/security-guard/"]
@@ -47,7 +47,7 @@ sections:
   - type: rows
     h: "Bilmeniz gereken sınırlar"
     items:
-      - { h: "Dosya taraması vekil sunucudan geçer", d: "Anti Virus ve Zero-Day Protection, Download Control kurulu bilgisayarların indirmelerini tarar. 25 MB'tan büyük dosyalar varsayılan ayarda taranmadan geçer." }
+      - { h: "Dosya taraması vekil sunucudan geçer", d: "Anti Virus için Download Control, Zero-Day Protection için Anti Virus açık olmalıdır. Üçü de yalnızca vekil sunucuyu ve sertifikayı tanımladığınız bilgisayarların indirmelerini tarar. 25 MB'tan büyük dosyalar varsayılan ayarda taranmadan geçer." }
       - { h: "Bilgisayardaki antivirüsün yerine geçmez", d: "Ağ geçidindeki tarama ikinci bir katmandır. İkisini birlikte kullanın." }
       - { h: "Bellek seçiminizi belirler", d: "DNS listeleri ve Web Filter için 4 GB, Intrusion Detection için 8 GB ve üzeri önerilir. Listeler belleğin en fazla %40'ını kullanır, sığmayan liste yüklenmez ve sayfada yazar." }
       - { h: "\"Engellendi\" sayfası sertifika ister", d: "Tarayıcıda açıklama sayfasının görünmesi için güvenlik duvarının sertifikasını cihazlara yüklemeniz gerekir. Yüklemezseniz site yalnızca açılmaz." }

@@ -1,15 +1,15 @@
 ---
 title: "Hakkımızda"
-h1: "Ağları yıllarca işleten bir mühendisin yaptığı güvenlik duvarı"
+h1: "Ağ işletmeciliğinin içinden gelen bir güvenlik duvarı"
 seo_title: "Hakkımızda: Kaan Özkan ve Stratum FW"
 description: "Stratum FW'yi 2004'ten beri ağ ve sistem yöneten Kaan Özkan geliştiriyor. Neden başladığı ve nasıl çalıştığı."
-lead: "Stratum FW'yi Kaan Özkan geliştiriyor. 2004'ten beri otellerde ve bulut ortamlarında ağ ve sunucu altyapısı kuruyor, yönetiyor."
+lead: "Stratum FW'nin kurucusu ve geliştiricisi Kaan Özkan, 2004'ten beri otellerde ve bulut ortamlarında ağ ve sunucu altyapısı kurup yönetiyor. Ürün bu deneyimden doğdu."
 actions:
   - { t: "Bize ulaşın", u: "/company/contact/" }
   - { t: "LinkedIn", u: "https://www.linkedin.com/in/kaan-özkan-462b03146" }
 sections:
   - type: rows
-    h: "Buraya nasıl geldik?"
+    h: "Arkasındaki deneyim"
     items:
       - { h: "Sistem mühendisliği", d: "Büyük ölçekli sistemler ve hibrit ağlar." }
       - { h: "Otellerde BT yöneticiliği", d: "Günün her saati çalışması gereken ağlar." }
@@ -18,12 +18,12 @@ sections:
   - type: text
     tone: tint
     h: "Neden yeni bir güvenlik duvarı?"
-    body: "Otel altyapısında güvenlik katmanı pfSense, pfBlockerNG ve Suricata gibi açık kaynak araçlarla kuruldu ve işini yaptı. Zamanla bu araçlar ağırlaştı, lisans modelleri değişti, kullanıcılar aboneliklere yönlendirilmeye başladı.\n\nStratum FW daha yalın bir şey yapma isteğiyle başladı: FreeBSD ve pf'in sağlam temeli üzerinde, bütün koruma katmanlarını tek panelde toplayan ve abonelik istemeyen bir güvenlik duvarı."
+    body: "Otel altyapısında güvenlik katmanı pfSense, pfBlockerNG ve Suricata gibi açık kaynak araçlarla kuruldu ve işini yaptı. Zamanla bu araçlar ağırlaştı, lisans modelleri değişti.\n\nStratum FW daha yalın bir şey yapma isteğiyle başladı: FreeBSD ve pf'in sağlam temeli üzerinde, bütün koruma katmanlarını tek panelde toplayan ve abonelik istemeyen bir güvenlik duvarı."
   - type: rows
     h: "Nasıl çalışıyoruz?"
     items:
-      - { h: "Kullanım ücretsiz", d: "Üründe ücretle açılan özellik yok. Kurulum, geçiş ve bakım hizmeti isteyen kurumlarla ayrıca çalışıyoruz." }
+      - { h: "Bütün özellikler açık", d: "Üründe ek lisansla açılan özellik yok. Kurulum, geçiş ve bakımda kurumların yanında oluruz.", u: "/destek/" }
       - { h: "Sahadan gelen istekler", d: "High Availability, Traffic Log ve Anti Virus, ürünü sahada deneyen müşteri ve bayilerin isteğiyle geldi." }
       - { h: "Sınırları yazıyoruz", d: "Bir özellik henüz yoksa veya koşulu varsa kılavuzda ve bu sitede söylüyoruz." }
-      - { h: "Altyapı", d: "Sunucularımız PlusClouds altyapısında çalışıyor.", u: "/plusclouds/" }
+      - { h: "Altyapı ortağımız", d: "Sunucularımız PlusClouds altyapısında çalışıyor.", u: "/plusclouds/" }
 ---

@@ -9,7 +9,7 @@ translationKey: "stratum-soc"
 hero_img: "soc/durum-en.webp"
 hero_alt: "Stratum SOC status screen: a question about an unknown login and a chart of the attempts in the last 24 hours"
 cta_h: "See Stratum SOC on your servers"
-cta_p: "Tell us how many servers you have and where they run, and we will agree on the scope and price together."
+cta_p: "Tell us how many servers you have and where they run, and we will agree on the scope together."
 actions:
   - { t: "Ask about SOC", u: "/company/contact/" }
   - { t: "How does it work?", u: "#how" }

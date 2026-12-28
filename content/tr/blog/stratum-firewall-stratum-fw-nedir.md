@@ -1,40 +1,35 @@
 ---
 translationKey: "what-is-stratum-fw"
-title: "Stratum Firewall (Stratum FW) Nedir? Yeni Nesil FreeBSD Güvenlik Duvarı"
+title: "Stratum Firewall (Stratum FW) Nedir? Ücretsiz FreeBSD Güvenlik Duvarı"
 date: 2026-11-06
-description: "Stratum Firewall (Stratum FW) nedir? FreeBSD tabanlı, yapay zeka destekli ve modern API mimarisine sahip açık kaynak güvenlik duvarı Stratum FW'nin tüm özelliklerini keşfedin."
+updated: 2026-12-28
+description: "Stratum Firewall (Stratum FW) nedir, ne işe yarar? FreeBSD tabanlı ücretsiz güvenlik duvarının özellikleri, çalıştığı donanım ve destek modeli."
 tags: ["Stratum Firewall", "Stratum FW", "FreeBSD", "Güvenlik Duvarı", "Firewall", "Yapay Zeka"]
 categories: ["Güvenlik", "Ürün"]
 author: "Stratum Security"
 ---
 
-Ağ güvenliği dünyasında yeni bir isim hızla duyuluyor: **Stratum Firewall**. Kısaca **Stratum FW** olarak da bilinen bu proje, geleneksel güvenlik duvarlarının (firewall) sınırlarını yeniden çiziyor. 
+**Stratum FW** (Stratum Firewall), ağınızla internet arasında duran, FreeBSD 15.1 ve pf üzerinde çalışan ücretsiz bir güvenlik duvarıdır. Kendi sunucunuza, ağ cihazınıza veya sanal makinenize kurar, tamamını web panelinden yönetirsiniz.
 
-Peki Stratum Firewall'u bu kadar özel kılan ne? Neden IT profesyonelleri ve homelab meraklıları pfSense veya OPNsense yerine **Stratum FW**'yi tercih etmeye başlıyor? İşte bu sorunun cevabı:
+## Ne yapar?
 
-## Stratum Firewall (Stratum FW) Nedir?
-**Stratum Firewall**, tamamen sıfırdan geliştirilmiş, kurumsal düzeyde güvenlik sunan **ücretsiz ve aboneliksiz bir FreeBSD güvenlik duvarı (firewall) işletim sistemidir**. 
+- **Ağları ayırır:** VLAN'lar, ağ bazında kurallar, NAT, DHCP ve DNS.
+- **Tehditleri durdurur:** DNS Security, Web Filter, Application Control, Intrusion Detection (Suricata), Download Control, Anti Virus ve Zero-Day Protection. [Yedi katmanın ayrıntısı](/tr/product/security-guard/)
+- **Uzaktan bağlanmayı sağlar:** OpenVPN ve WireGuard, şubeler arasında WireGuard ve IPsec.
+- **Kesintiye hazırlar:** Birden fazla internet hattı ve iki cihazla [High Availability](/tr/product/features/#high-availability).
+- **Kayıt tutar:** Traffic Log her bağlantının kimden, nereye, ne zaman yapıldığını ve hangi kuralla engellendiğini gösterir.
+- **Sorunuzu yanıtlar:** [AI Assistant](/tr/product/ai-assistant/) cihazın canlı durumuna bakar, isterseniz değişikliği hazırlar. Uygulama kararı yöneticidedir.
 
-Geleneksel firewall'ların aksine Stratum FW; PHP tabanlı eski mimariler yerine, modern bir Python (FastAPI) API'si ve ZFS dosya sistemi üzerine inşa edilmiştir. Amacı, ağınızı korurken size esneklik, hız ve en önemlisi **geleceğin teknolojilerini** (yapay zeka gibi) sunmaktır.
+## Açık kaynak mı, ücretsiz mi?
 
-## Neden Stratum Firewall Kullanmalısınız?
-Bir güvenlik duvarının (firewall) sadece paketleri engellemesi yetmez; aynı zamanda ağınızı anlamalı ve sizinle konuşmalıdır. İşte Stratum FW'yi diğer firewall'lardan ayıran temel özellikler:
+Stratum FW **ücretsizdir**: lisans anahtarı, kullanıcı sınırı veya ek lisansla açılan özellik yoktur. Altındaki FreeBSD, pf, Suricata, Unbound, OpenVPN ve WireGuard gibi bileşenler açık kaynaktır. Panelin kaynak kodu ise yayınlanmamıştır, bu yüzden ürünün bütününe açık kaynak demiyoruz.
 
-### 1. Yapay Zeka Desteği (MCP Entegrasyonu)
-Stratum Firewall'un en çığır açan özelliği, **Model Context Protocol (MCP)** desteğidir. Bu sayede ChatGPT, Claude veya DeepSeek gibi yapay zeka asistanlarını doğrudan firewall'ınıza bağlayabilirsiniz. 
-* *"Son 24 saatte Stratum Firewall üzerinde hangi saldırılar engellendi?"* gibi sorular sorabilir ve doğal dil ile ağınızı analiz edebilirsiniz.
+Kurulumda, geçişte veya bakımda yardıma ihtiyacınız olursa [bizimle iletişime geçin](/tr/destek/).
 
-### 2. Geleneksel Firewall'ları Geride Bırakan Özellikler
-*   **IPS (Saldırı Önleme Sistemi):** Suricata 8 ile satır içi engelleme (Inline IPS).
-*   **Web Filter:** DNS tabanlı 55 farklı kategori ile site engelleme ve Safe Search zorunluluğu.
-*   **Web Activity:** Hangi cihazın (MAC/Hostname) hangi siteye girdiğini gösteren detaylı ağ gizlilik takibi.
-*   **WAN Failover:** Çoklu WAN desteği ile kesintisiz internet (Failover).
-*   **Şifreli Yedekleme:** Sırları ve sertifikaları da içeren AES-256 şifreli yedekler.
+## Kimler için uygun?
 
-## Stratum FW vs Diğer Firewall'lar
-Eğer `open source firewall` veya `FreeBSD firewall` arıyorsanız, Stratum Firewall size modern bir alternatif sunar. Hafif yapısı, ZFS önyükleme ortamları sayesinde hatasız güncellemeler ve şık web paneli ile ağ yönetimini bir zevke dönüştürür.
+Küçük işletmeler, çok şubeli kurumlar ve okullar için [örnek ağ düzenleri](/tr/solutions/) hazırladık. İç ağlarda IPv6 veya Active Directory gruplarına göre filtre gerekiyorsa önce [karşılaştırma sayfasına](/tr/compare/) bakın, bugün olmayan özellikler orada yazar.
 
-## Sonuç
-Stratum Firewall (Stratum FW), sadece bir güvenlik duvarı değil; aynı zamanda geleceğin ağ güvenliği vizyonudur. İster bir kurumsal ağ yöneticisi olun, ister ev laboratuvarınızı (homelab) koruyun, Stratum FW ihtiyacınız olan tüm gücü ve modernliği size sunar.
+## Nasıl denenir?
 
-Hemen [indirme sayfamızdan](/tr/download/) Stratum Firewall'u indirin ve [sürüm notlarımızdan](/tr/download/#changelog) en son özellikleri takip edin!
+[Canlı demo](https://demo.stratumfw.com) tarayıcınızda açılır. Kendi ortamınızda denemek için [kurulum dosyasını indirin](/tr/download/) ve [kurulum yazısını](/tr/blog/ucretsiz-guvenlik-duvari-kurulumu/) izleyin.

@@ -3,7 +3,7 @@ title: "Features"
 h1: "What can you do with Stratum FW?"
 seo_title: "Stratum FW Features: VLAN, Multi-WAN, VPN, Web Filter, HA"
 description: "VLANs, several internet lines, NAT, OpenVPN, WireGuard, IPsec, seven layers of protection, High Availability, captive portal, Traffic Log and migration from OPNsense."
-lead: "Everything below comes in the same installation. There is no licence key to enter and no charge per user."
+lead: "Everything below comes in the same installation. The software is free: there is no licence key and no user limit. If you need help, [get in touch](/support/)."
 actions:
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
   - { t: "Download the manual (PDF)", u: "/docs/Stratum-FW-User-Manual-EN.pdf" }
@@ -44,7 +44,7 @@ sections:
     alt: "Firewall rules of the guest network"
   - type: split
     id: "vpn"
-    h: "Home workers and branches on the same network"
+    h: "VPN for remote staff and branches"
     p: "Staff connect with OpenVPN or WireGuard. You tick the networks they may reach, and everything else stays closed."
     points:
       - "WireGuard: a QR code for the phone, a file for the computer"
@@ -81,7 +81,7 @@ sections:
   - type: split
     id: "guest"
     h: "Give guests a network of their own"
-    p: "Hotel, café and office guests first see the page you prepared. It can be shown in Turkish, English, Russian and German."
+    p: "Guests first see the page you prepared. It can be shown in Turkish, English, Russian and German. To manage several buildings in one place there is a separate product, [Stratum Hotspot](/hotspot/)."
     points:
       - "Sign in by accepting the terms, with a local account or through your RADIUS server"
       - "A time limit, and a speed limit per device"
@@ -93,7 +93,7 @@ sections:
     id: "visibility"
     flip: true
     tone: tint
-    h: "See what happened, even afterwards"
+    h: "Traffic records and reports for later"
     p: "Traffic Log records every connection: who, where to, when and how much data. A blocked line names the rule that blocked it."
     points:
       - "Detailed records stay on your own disk for 30 days, and you can change that."

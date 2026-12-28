@@ -53,7 +53,7 @@ Bulut sağlayıcılarında varsayılan olarak açık gelen `PUB-1` maskeleme kat
 
 ### 4. %100 Yerel `Ollama` Dahil Beş Sağlayıcı Seçeneği
 
-Stratum Firewall sizi ücretli bir bulut aboneliğine veya aracı sunucuya bağlamaz (`$0/yıl`):
+Stratum Firewall sizi bir bulut aboneliğine veya aracı sunucuya bağlamaz:
 
 - **Yerel Ağı Terk Etmeyen `Ollama` Desteği:** Yönetim VLAN'ınızda veya yerel GPU sunucunuzda çalışan bir `Ollama` servisine (`Qwen`, `Llama`, `Mistral`, `DeepSeek` vb.) bağlanarak tüm tanılama sürecini kapalı devre ağınızda çalıştırabilirsiniz.
 - **Esnek Bulut API Desteği:** İhtiyacınıza göre kendi API anahtarınızla **Anthropic Claude**, **OpenAI**, **DeepSeek** veya **Google Gemini** modellerini `PUB-1` IP maskeleme koruması ve yerleşik **Test** düğmesiyle doğrudan kullanabilirsiniz.

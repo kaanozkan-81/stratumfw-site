@@ -40,5 +40,5 @@ sections:
     h: "Which one suits you?"
     items:
       - { h: "One building: Captive Portal inside Stratum FW", d: "No extra server. The sign-in page, local accounts and speed limits come with the firewall.", u: "/manual/services-captive-portal/" }
-      - { h: "Several buildings or customers: Stratum Hotspot", d: "Every site in one panel, with separate roles. Write to us for price and setup.", u: "/company/contact/" }
+      - { h: "Several buildings or customers: Stratum Hotspot", d: "Every site in one panel, with separate roles. Write to us for details and setup.", u: "/company/contact/" }
 ---

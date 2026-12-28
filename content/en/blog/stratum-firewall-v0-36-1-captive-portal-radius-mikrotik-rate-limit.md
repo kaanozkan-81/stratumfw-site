@@ -50,4 +50,4 @@ Because every untrusted device on a guest network can reach the captive portal l
 ### Deploy or Upgrade to
 
 - **One-Click Online Upgrade:** Existing appliances update directly to signed under **`System > Update`** (`stratum-update run`) with automatic OpenZFS Boot Environment (`bectl`) protection.
-- **Explore Hardware & Downloads:** Pair with our [4-Port, 8-Port SFP+ & 12-Port 1U Hardware Profiles](https://stratumfw.com/product/hardware/) or any `amd64` server/VM via [Download Stratum Firewall](https://stratumfw.com/download/), test the UI in the [Live Demo](https://demo.stratumfw.com), and follow releases on [GitHub (`stratum-panel`)](https://github.com/kaanozkan-81/stratum-panel).
+- **Explore Hardware & Downloads:** See the [hardware requirements](/product/hardware/) or any `amd64` server/VM via [Download Stratum Firewall](https://stratumfw.com/download/), test the UI in the [Live Demo](https://demo.stratumfw.com), and follow releases on [GitHub (`stratum-panel`)](https://github.com/kaanozkan-81/stratum-panel).

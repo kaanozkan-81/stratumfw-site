@@ -3,7 +3,7 @@ title: "Küçük işletme"
 h1: "Tek cihazla güvenli ofis ağı"
 seo_title: "KOBİ için Ücretsiz Firewall (UTM): Yedek Hat, VPN, Web Filtresi"
 description: "Küçük işletmeler için Stratum FW: iki internet hattı, misafir Wi-Fi'ı ayırma, evden çalışanlar için VPN, zararlı site ve dosya koruması. Kullanımı ücretsiz."
-lead: "Ayrı bir güvenlik ekibiniz olmasa da yönetebileceğiniz bir güvenlik duvarı. Kullanımı ücretsizdir, kullanıcı sayısına göre ödeme yapmazsınız."
+lead: "Ayrı bir güvenlik ekibiniz olmasa da yönetebileceğiniz bir güvenlik duvarı. Ücretsizdir ve kullanıcı sınırı yoktur. Kurulumda veya bakımda yardıma ihtiyacınız olursa yanınızdayız."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
   - { t: "Bize ulaşın", u: "/company/contact/" }
@@ -30,7 +30,7 @@ sections:
       - { h: "Zararlı siteler açılmaz", d: "DNS Security oltalama ve zararlı yazılım adreslerini cihazlara bir şey kurmadan engeller.", u: "/manual/security-dns-security/" }
   - type: table
     h: "Tek cihazda UTM: neler dahil?"
-    p: "UTM, güvenlik duvarının yanındaki korumaların aynı cihazda toplanmasıdır. Stratum FW'de hepsi kurulumla gelir, sonradan ücretle açılan bölüm yoktur."
+    p: "UTM, güvenlik duvarının yanındaki korumaların aynı cihazda toplanmasıdır. Stratum FW'de hepsi kurulumla gelir, ek lisansla açılan bölüm yoktur."
     th: ["İhtiyaç", "Karşılığı", "Önerilen bellek"]
     rows:
       - ["Ağları ayırma, VPN, yedek hat", "Kurallar, VLAN, OpenVPN, WireGuard, IPsec, WAN failover", "2 GB"]
@@ -50,10 +50,10 @@ sections:
     tone: tint
     h: "Sık sorulanlar"
     items:
-      - { q: "Kullanıcı sayısına göre ücret var mı?", a: "Hayır. Kullanıcı, cihaz veya özellik sınırı yoktur. Kurulum ve bakımı bizden isterseniz ayrıca sözleşme yaparız." }
+      - { q: "Kullanıcı sayısında sınır var mı?", a: "Hayır. Kullanıcı, cihaz veya özellik sınırı yoktur. Kurulum veya bakımda yardıma ihtiyacınız olursa [bizimle iletişime geçin](/tr/destek/)." }
       - { q: "Modemimin yerine mi geçer?", a: "Hayır, modemin arkasında durur. Sağlayıcınız izin veriyorsa modemi köprü (bridge) kipine almak en temiz çözümdür." }
       - { q: "Yedek hat için ne gerekir?", a: "İkinci bir internet hattı veya 4G/5G modem ve cihazda boş bir port. Ayrıntısı [yedek internet hattı yazısında](/tr/blog/multi-wan-failover-explained/)." }
-      - { q: "Kendim kurabilir miyim?", a: "Evet. [Kurulum yazısı](/tr/blog/ucretsiz-guvenlik-duvari-kurulumu/) adımları gösterir. Takılırsanız bize ulaşın." }
+      - { q: "Kendim kurabilir miyim?", a: "Evet. [Kurulum yazısı](/tr/blog/ucretsiz-guvenlik-duvari-kurulumu/) adımları gösterir. Yardıma ihtiyacınız olursa [bizimle iletişime geçin](/tr/destek/)." }
   - type: steps
     tone: dark
     h: "Nasıl başlarsınız?"

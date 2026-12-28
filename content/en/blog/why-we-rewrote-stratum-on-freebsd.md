@@ -6,6 +6,8 @@ description: "A deep dive into our engineering journey from a fragmented Linux p
 tags: ["freebsd", "architecture", "ngfw", "declarative-config"]
 ---
 
+> **Historical note:** This article describes the first development period of the product. For the present design, see the [Architecture](/product/architecture/) page.
+
 If you've been following the Stratum Firewall project since the beginning, you might have noticed a massive architectural shift. We went from a heavy, Debian-based Linux appliance with a dozen different external dependencies (Suricata, CrowdSec, Stalwart) to a sleek, cohesive **FreeBSD-based Network Security Operating System**.
 
 We didn't do this because Linux is bad. We did it because we wanted to build a firewall that we, as network engineers, would actually want to use. 
@@ -41,22 +43,18 @@ You configure your intent in the web UI. We save that intent to a single, human-
 
 **Why is this a game-changer?**
 
-- **Zero Lockouts (Safe-Apply):** Before any configuration is applied to the kernel, our engine tests it using `pfctl -nf`. If you make a typo that would cut your connection, the system prevents you from applying it. If you accidentally block your WAN IP, a countdown gives you 120 seconds to confirm connectivity before it automatically rolls back.
-- **Infrastructure-as-Code:** Because everything is driven by a single JSON file and a REST API, you can version-control your firewall. You can deploy a new branch office in seconds using Ansible or Terraform.
+- **Zero Lockouts (Safe-Apply):** Before any configuration is applied to the kernel, our engine tests it using `pfctl -nf`. If you make a typo that would cut your connection, the system prevents you from applying it. A rule that protects access to the panel from the LAN also stays open in every case.
+- **One configuration file:** Because every setting is in one file, backing up, going back in history and moving to another device are simple.
 - **Absolute Transparency:** We don't hide our configurations in an SQLite database or a proprietary binary blob. You can SSH into the box, open `/etc/pf.conf`, and see exactly what the kernel is executing.
 
 ## Zero-Dependency WireGuard
 
 To prove our commitment to a minimal attack surface, we didn't just wrap an external VPN library. We implemented the X25519 cryptography ourselves (following RFC 7748). This means WireGuard in Stratum FW has zero external dependencies, reducing the attack surface and ensuring it runs with maximum efficiency. *(Note: Key generation now uses OpenSSL through the audited Python `cryptography` package — cryptography is best left to audited libraries.)*
 
-## The Road Ahead
+## Today
 
-We are currently at (Developer Preview)**. The core engine is running, the API is stable, and the FreeBSD foundation is rock solid.
-
-Over the coming months, we will release our pre-built ISO installer, finalize the IP/DNS Blocklists (for layer 3 and layer 7 threat protection), and introduce Multi-WAN failover logic.
-
-We are building the firewall we always wanted. If you are a network engineer tired of bloated legacy appliances or cloud-managed systems that hold your data hostage, we invite you to join us.
+The base described here is complete. The installers are available, and multiple internet lines, threat protection and High Availability are part of the product. The [release notes](/download/#changelog) show what arrived in which version.
 
 ---
 
-*Want to see the architecture for yourself? Read our [Architecture Overview](/product/architecture/) or check out the source code on [GitHub](https://github.com/kaanozkan-81/stratum-panel).*
+*For a closer look, read the [Architecture](/product/architecture/) page or walk through the panel in the [live demo](https://demo.stratumfw.com).*

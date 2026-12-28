@@ -53,7 +53,7 @@ When `PUB-1` masking is active (enabled by default for all cloud providers), a c
 
 ### 4. Five Supported Providers Including 100% Air-Gapped Local `Ollama`
 
-Stratum Firewall never locks you into a Stratum-hosted cloud proxy or recurring AI subscription (`$0/year`):
+Stratum Firewall never locks you into a Stratum-hosted cloud proxy or recurring AI subscription:
 
 - **Local `Ollama` on LAN (Zero External Traffic):** Point Stratum Firewall at any `Ollama` server on your management LAN or GPU workstation running `Qwen`, `Llama`, `Mistral`, or `DeepSeek` models. Every diagnostic query stays completely inside your perimeter.
 - **Bring Your Own API Key:** Connect **Anthropic Claude**, **OpenAI**, **DeepSeek**, or **Google Gemini** directly with automatic `PUB-1` IP masking and a built-in connection **Test** button.

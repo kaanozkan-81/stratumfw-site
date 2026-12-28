@@ -6,6 +6,8 @@ description: "Parçalanmış bir Linux prototipinden modern, FreeBSD tabanlı, A
 tags: ["freebsd", "architecture", "ngfw", "declarative-config", "mimari"]
 ---
 
+> **Tarihsel not:** Bu yazı ürünün ilk geliştirme dönemini anlatır. Bugünkü yapı için [Mimari](/tr/product/architecture/) sayfasına bakın.
+
 Stratum Firewall projesini başından beri takip ediyorsanız, devasa bir mimari değişimi fark etmişsinizdir. Onlarca farklı harici bağımlılığa (Suricata, CrowdSec, Stalwart) sahip, Debian tabanlı ağır bir Linux cihazından, yepyeni ve derli toplu bir **FreeBSD tabanlı Ağ Güvenliği İşletim Sistemine** geçtik.
 
 Bunu Linux kötü olduğu için yapmadık. Bunu, ağ mühendisleri olarak bizim bile kullanmak isteyeceğimiz bir güvenlik duvarı inşa etmek istediğimiz için yaptık.
@@ -41,22 +43,18 @@ Niyetinizi web arayüzünde yapılandırırsınız. Biz bu niyeti tek bir, insan
 
 **Bu neden oyunun kurallarını değiştirir?**
 
-- **Sıfır Kilitlenme (Safe-Apply):** Herhangi bir yapılandırma çekirdeğe uygulanmadan önce, motorumuz `pfctl -nf` kullanarak test eder. Bağlantınızı kesecek bir yazım hatası yaparsanız, sistem bunu uygulamanızı engeller. Yanlışlıkla WAN IP'nizi engellerseniz, otomatik olarak geri alınmadan önce bağlantıyı onaylamanız için 120 saniyelik bir geri sayım başlar.
-- **Altyapı-Kod-Olarak (IaC):** Her şey tek bir JSON dosyası ve bir REST API tarafından yönetildiğinden, güvenlik duvarınızı sürüm kontrolüne alabilirsiniz. Ansible veya Terraform kullanarak saniyeler içinde yeni bir şube ofisi kurabilirsiniz.
+- **Sıfır Kilitlenme (Safe-Apply):** Herhangi bir yapılandırma çekirdeğe uygulanmadan önce, motorumuz `pfctl -nf` kullanarak test eder. Bağlantınızı kesecek bir yazım hatası yaparsanız, sistem bunu uygulamanızı engeller. Panele LAN'dan erişimi koruyan bir kural da her durumda açık kalır.
+- **Tek yapılandırma dosyası:** Bütün ayarlar tek dosyada durduğu için yedeklemek, geçmişe dönmek ve başka bir cihaza taşımak kolaydır.
 - **Mutlak Şeffaflık:** Yapılandırmalarımızı bir SQLite veritabanında veya tescilli bir ikili dosyada saklamıyoruz. Sunucuya SSH ile bağlanabilir, `/etc/pf.conf` dosyasını açabilir ve çekirdeğin tam olarak ne çalıştırdığını görebilirsiniz.
 
 ## Sıfır Bağımlılıklı WireGuard
 
 Minimal bir saldırı yüzeyine olan bağlılığımızı kanıtlamak için, sadece harici bir VPN kütüphanesini sarmalamadık. X25519 kriptografisini kendimiz uyguladık. Bu, Stratum FW'deki WireGuard'ın harici bağımlılıklarının olmadığı ve maksimum verimlilikle çalıştığı anlamına gelir. *(Not: Anahtar üretimi artık denetlenmiş Python `cryptography` paketi üzerinden OpenSSL kullanmaktadır; kriptografi denetlenmiş kütüphanelere bırakılmalıdır.)*
 
-## İleriye Bakış
+## Bugün
 
-Şu anda (Geliştirici Önizlemesi)** aşamasındayız. Çekirdek motor çalışıyor, API kararlı ve FreeBSD temeli kaya gibi sağlam.
-
-Önümüzdeki aylarda, önceden oluşturulmuş ISO kurulum medyamızı yayınlayacağız, L3 ve L7 tehdit koruması için IP/DNS Karalistelerini tamamlayacağız ve Çoklu WAN yedeklilik mantığını tanıtacağız.
-
-Her zaman istediğimiz güvenlik duvarını inşa ediyoruz. Eğer siz de hantal eski cihazlardan veya verilerinizi rehin tutan bulut tabanlı sistemlerden bıktıysanız, bize katılmanızı bekliyoruz.
+Bu yazıda anlatılan temel tamamlandı. Kurulum dosyaları yayında, birden fazla internet hattı, tehdit koruması ve High Availability ürünün içinde. Neyin hangi sürümde geldiğini [sürüm notlarında](/tr/download/#changelog) görebilirsiniz.
 
 ---
 
-*Mimariyi kendiniz görmek ister misiniz? [Mimari Genel Bakış](/tr/product/architecture/) sayfamızı okuyun veya kaynak koduna [GitHub](https://github.com/kaanozkan-81/stratum-panel) üzerinden göz atın.*
+*Mimariyi yakından görmek için [Mimari](/tr/product/architecture/) sayfasını okuyun veya paneli [canlı demoda](https://demo.stratumfw.com) gezin.*

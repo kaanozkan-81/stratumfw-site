@@ -3,7 +3,7 @@ title: "Security Guard"
 h1: "Seven layers of protection, and the right order to switch them on"
 seo_title: "Security Guard: DNS Security, Web Filter, IPS, Anti Virus"
 description: "DNS Security, Web Filter, Application Control, Intrusion Detection, Download Control, Anti Virus and Zero-Day Protection: what each does, the order to start and the memory they need."
-lead: "Security Guard is the threat protection part of Stratum FW. Its seven layers work independently of each other and are all included. There is no separate subscription."
+lead: "Security Guard is the threat protection part of Stratum FW. All seven layers are included, and you turn on the ones you need. There is no separate subscription."
 date: 2026-11-18
 translationKey: "product-security-guard"
 aliases: ["/security-guard/"]
@@ -47,7 +47,7 @@ sections:
   - type: rows
     h: "Limits you should know about"
     items:
-      - { h: "File scanning goes through the proxy", d: "Anti Virus and Zero-Day Protection scan the downloads of computers set up for Download Control. By default, files over 25 MB pass without a scan." }
+      - { h: "File scanning goes through the proxy", d: "Anti Virus needs Download Control, and Zero-Day Protection needs Anti Virus. All three scan only the downloads of computers where you set the proxy and installed the certificate. By default, files over 25 MB pass without a scan." }
       - { h: "It does not replace antivirus on the computer", d: "Scanning at the gateway is a second layer. Use both." }
       - { h: "Memory decides what you can run", d: "We recommend 4 GB for DNS lists and Web Filter, and 8 GB or more for Intrusion Detection. Lists use at most 40% of the memory. A list that does not fit is not loaded, and the page says so." }
       - { h: "The \"blocked\" page needs a certificate", d: "To show an explanation in the browser, the firewall's certificate has to be installed on the devices. Without it the site simply does not open." }

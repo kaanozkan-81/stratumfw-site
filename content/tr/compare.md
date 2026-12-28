@@ -14,10 +14,10 @@ aliases:
   - /tr/watchguard-alternatifi/
 sections:
   - type: table
-    h: "Neye ödeme yaparsınız, abonelik biterse ne olur?"
-    th: ["Ürün", "Ücret modeli", "Abonelik biterse"]
+    h: "Lisans modeli nedir, abonelik biterse ne olur?"
+    th: ["Ürün", "Lisans modeli", "Abonelik biterse"]
     rows:
-      - ["Stratum FW", "Ücretsiz. İsteyene kurulum ve bakım sözleşmesi.", "Abonelik yok, özellikler çalışmaya devam eder."]
+      - ["Stratum FW", "Ücretsiz. İsteyene aylık veya yıllık bakım anlaşması.", "Abonelik yok, özellikler çalışmaya devam eder."]
       - ["OPNsense", "Community Edition ücretsiz ve açık kaynak. Business Edition lisanslı.", "Business Edition'a özgü ek özellikler ve güncelleme deposu etkilenir."]
       - ["pfSense", "26.10 sürümüyle CE ve Plus birleşiyor, özelliklerin neredeyse tamamı ücretsiz oluyor.", "Yeni ana sürümlere çevrimiçi yükseltme, abonelik veya Netgate donanımı ister."]
       - ["FortiGate", "Cihaz artı FortiGuard abonelikleri.", "Güvenlik duvarı çalışır. Kategoriye göre site filtresi durur, IPS son indirilen imzalarla sürer."]

@@ -3,7 +3,7 @@ title: "Small business"
 h1: "A safe office network with a single device"
 seo_title: "SMB Firewall and UTM: Free, with WAN Failover and VPN"
 description: "A free SMB firewall and UTM: two internet lines, separate guest Wi-Fi, VPN for home workers, protection from harmful sites and files. Free to use."
-lead: "A firewall you can manage without a security team. It is free to use and does not charge per user."
+lead: "A firewall you can manage without a security team. It is free and has no user limit. If you need help with installation or maintenance, we are here."
 actions:
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
   - { t: "Contact us", u: "/company/contact/" }
@@ -30,7 +30,7 @@ sections:
       - { h: "Harmful sites do not open", d: "DNS Security blocks phishing and malware addresses without installing anything on the devices.", u: "/manual/security-dns-security/" }
   - type: table
     h: "UTM in one device: what is included?"
-    p: "UTM means that the protections around a firewall are gathered in the same device. In Stratum FW they all come with the installation, and nothing is unlocked for a fee."
+    p: "UTM means that the protections around a firewall are gathered in the same device. In Stratum FW they all come with the installation, and nothing needs an extra licence."
     th: ["What you need", "What covers it", "Suggested memory"]
     rows:
       - ["Separate networks, VPN, backup line", "Rules, VLANs, OpenVPN, WireGuard, IPsec, WAN failover", "2 GB"]
@@ -50,10 +50,10 @@ sections:
     tone: tint
     h: "Frequently asked questions"
     items:
-      - { q: "Is there a fee per user?", a: "No. There is no limit on users, devices or features. If you want us to install and maintain it, we make a separate agreement." }
+      - { q: "Is there a limit on users?", a: "No. There is no limit on users, devices or features. If you need help with installation or maintenance, [get in touch](/support/)." }
       - { q: "Does it replace my modem?", a: "No, it stands behind the modem. If your provider allows it, putting the modem in bridge mode is the cleanest solution." }
       - { q: "What do I need for a backup line?", a: "A second internet line or a 4G/5G modem, and a free port on the device. The [WAN failover article](/blog/multi-wan-failover-explained/) has the details." }
-      - { q: "Can I install it myself?", a: "Yes. The [installation article](/blog/free-firewall-iso-installation/) shows the steps. Contact us if you get stuck." }
+      - { q: "Can I install it myself?", a: "Yes. The [installation article](/blog/free-firewall-iso-installation/) shows the steps. If you need help, [get in touch](/support/)." }
   - type: steps
     tone: dark
     h: "How do you start?"

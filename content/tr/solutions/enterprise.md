@@ -3,14 +3,14 @@ title: "Kurumsal"
 h1: "Merkez ve şubeler için yedekli güvenlik duvarı"
 seo_title: "Kurumsal Güvenlik Duvarı: High Availability, IPsec, Şube VPN"
 description: "Çok şubeli kurumlar için Stratum FW: High Availability, FortiGate, MikroTik ve Cisco ile IPsec, Stratum Central, rol ayrımı, SNMP, syslog ve denetim kayıtları."
-lead: "Merkezde iki cihaz birbirini yedekler, şubeler tünelle bağlanır, hepsini tek listede izlersiniz. Bakımını aylık veya yıllık sözleşmeyle bize bırakabilirsiniz."
+lead: "Merkezde iki cihaz birbirini yedekler, şubeler tünelle bağlanır, cihazlarınızı tek listede izlersiniz. Kurulumda ve bakımda [yanınızdayız](/tr/destek/)."
 actions:
-  - { t: "Görüşme isteyin", u: "/company/contact/" }
+  - { t: "Bizimle iletişime geçin", u: "/company/contact/" }
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
 sections:
   - type: split
     id: "high-availability"
-    h: "Merkezde tek bir cihaza bağlı kalmayın"
+    h: "Merkezde yedekli çalışma"
     p: "High Availability ile iki Stratum FW tek güvenlik duvarı gibi çalışır. Biri kapanırsa öbürü birkaç saniye içinde devralır, açık bağlantılar sürer."
     points:
       - "Ayarları yalnızca birinci cihazda değiştirirsiniz."
@@ -22,7 +22,7 @@ sections:
   - type: topo
     tone: tint
     h: "Örnek: merkez ve üç şube"
-    p: "Şubedeki cihazın Stratum FW olması gerekmez. IPsec, başka marka güvenlik duvarlarıyla da çalışır."
+    p: "Şubedeki cihazın Stratum FW olması gerekmez. IPsec, başka marka güvenlik duvarlarıyla da çalışır. Şube tünelleri devralmada ikinci cihaza henüz kendiliğinden geçmez: IPsec ve siteler arası VPN anahtarları yedeğe gönderilmez. [Neler eşitlenir?](/tr/manual/system-high-availability/)"
     up:
       - { n: "Şube A", d: "Stratum FW, WireGuard tüneli" }
       - { n: "Şube B", d: "FortiGate, IPsec tüneli" }
@@ -59,5 +59,5 @@ sections:
     steps:
       - { h: "Ağınızı konuşuruz", d: "Şube sayısı, hatlar, mevcut cihaz ve kurallarınız.", a: "İletişime geçin", u: "/company/contact/" }
       - { h: "Deneme kurarız", d: "Canlı ağınıza dokunmadan bir sanal makinede veya yedek cihazda.", a: "OPNsense'ten geçiş", u: "/manual/migrating-from-opnsense/" }
-      - { h: "Bakımını üstleniriz", d: "Kurulum, geçiş ve aylık veya yıllık bakım. Kapsamı birlikte yazarız." }
+      - { h: "Devreye alır, bakımını üstleniriz", d: "Aylık veya yıllık bakım anlaşmasıyla, yazılı kapsamla.", a: "Destek", u: "/destek/" }
 ---

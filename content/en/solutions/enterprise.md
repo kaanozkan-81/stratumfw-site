@@ -3,14 +3,14 @@ title: "Enterprise"
 h1: "A redundant firewall for head office and branches"
 seo_title: "Enterprise Firewall: High Availability, IPsec, Branch VPN"
 description: "Stratum FW for organisations with several sites: High Availability, IPsec with FortiGate, MikroTik and Cisco, Stratum Central, roles, SNMP, syslog and audit records."
-lead: "Two devices at head office back each other up, branches connect through tunnels, and you watch them all in one list. You can leave maintenance to us with a monthly or yearly contract."
+lead: "Two devices at head office back each other up, branches connect through tunnels, and you watch them all in one list. We are [here to help](/support/) with installation and maintenance."
 actions:
-  - { t: "Ask for a call", u: "/company/contact/" }
+  - { t: "Get in touch", u: "/company/contact/" }
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
 sections:
   - type: split
     id: "high-availability"
-    h: "Do not depend on a single device at head office"
+    h: "Redundancy at head office"
     p: "With High Availability, two Stratum FWs work as one firewall. If one is switched off, the other takes over within seconds and open connections carry on."
     points:
       - "You change settings on the first device only."
@@ -22,7 +22,7 @@ sections:
   - type: topo
     tone: tint
     h: "Example: head office and three branches"
-    p: "The device in a branch does not have to be a Stratum FW. IPsec works with other brands of firewall too."
+    p: "The device in a branch does not have to be a Stratum FW. IPsec works with other brands of firewall too. Branch tunnels do not move to the second device by themselves yet: IPsec and site-to-site VPN keys are not sent to the standby. [What is synchronised?](/manual/system-high-availability/)"
     up:
       - { n: "Branch A", d: "Stratum FW, WireGuard tunnel" }
       - { n: "Branch B", d: "FortiGate, IPsec tunnel" }
@@ -59,5 +59,5 @@ sections:
     steps:
       - { h: "We talk about your network", d: "The number of sites, the lines, your current firewall and its rules.", a: "Get in touch", u: "/company/contact/" }
       - { h: "We set up a trial", d: "On a virtual machine or a spare device, without touching your live network.", a: "Moving from OPNsense", u: "/manual/migrating-from-opnsense/" }
-      - { h: "We take on maintenance", d: "Installation, migration and monthly or yearly maintenance. We write the scope together." }
+      - { h: "We go live and maintain it", d: "With a monthly or yearly maintenance agreement and a written scope.", a: "Support", u: "/support/" }
 ---

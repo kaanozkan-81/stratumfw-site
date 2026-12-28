@@ -40,5 +40,5 @@ sections:
     h: "Hangisi size uygun?"
     items:
       - { h: "Tek bina: Stratum FW içindeki Captive Portal", d: "Ek sunucu gerekmez. Giriş sayfası, yerel hesaplar ve hız sınırı güvenlik duvarının içinde gelir.", u: "/manual/services-captive-portal/" }
-      - { h: "Birden fazla bina veya müşteri: Stratum Hotspot", d: "Bütün lokasyonlar tek panelde, roller ayrılmış. Fiyat ve kurulum için bize yazın.", u: "/company/contact/" }
+      - { h: "Birden fazla bina veya müşteri: Stratum Hotspot", d: "Bütün lokasyonlar tek panelde, roller ayrılmış. Ayrıntılar ve kurulum için bize yazın.", u: "/company/contact/" }
 ---

@@ -3,7 +3,7 @@ title: "Product"
 h1: "Firewall, VPN and threat protection in one product"
 seo_title: "What Is Stratum FW? A Free Firewall with VPN"
 description: "Stratum FW is a firewall you install on your own hardware or virtual machine. What it is for, what it does and what runs underneath."
-lead: "Stratum FW sits between your network and the internet. Every device in your office goes out through it, and it is the first to receive every connection from outside. All of it is managed from a web panel."
+lead: "Stratum FW sits between your network and the internet. Every device in your organisation goes out through it, and it is the first to receive every connection from outside. All of it is managed from a web panel."
 actions:
   - { t: "Open the live demo", u: "https://demo.stratumfw.com" }
   - { t: "All features", u: "/product/features/" }
@@ -33,7 +33,7 @@ sections:
     alt: "The Stratum Central page in the panel: registering the firewall with an approval code"
   - type: table
     h: "What runs underneath?"
-    p: "Well-known components that have been in use for years, rather than closed engines of our own. Stratum FW brings them together in one panel and configures them together."
+    p: "Open source components that have been in use for years. Stratum FW brings them together in one panel. The panel, Stratum Intel and Zero-Day Protection are our own work."
     th: ["Job", "Component"]
     rows:
       - ["Operating system and file system", "FreeBSD 15.1, ZFS"]

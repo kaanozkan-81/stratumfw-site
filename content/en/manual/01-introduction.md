@@ -13,7 +13,7 @@ translationKey: "manual-00-introduction"
 
 Stratum FW is a firewall and router operating system that sits between your network and the internet. You install it on a computer, a server, a network appliance or a virtual machine. Every device in your office reaches the internet through it, and it meets every connection that arrives from outside.
 
-Everything is managed from a web panel. You do not need to know the command line. It is free to use: there is no subscription, no licence key and no feature that unlocks for a fee.
+Everything is managed from a web panel. You do not need to know the command line. It is free to use: there is no subscription, no licence key and no feature that needs an extra licence.
 
 ## What does it do?
 

@@ -6,11 +6,13 @@ description: "Is Stratum FW free, what hardware does it run on, how do you move 
 lead: "If your question is not answered here, write to [info@stratumfw.com](mailto:info@stratumfw.com)."
 sections:
   - type: faq
-    h: "Price and support"
+    h: "Licensing and support"
     items:
-      - { q: "Does Stratum FW cost anything?", a: "No. It is free to use. There is no subscription, licence key, user limit or paid feature." }
-      - { q: "Do you offer paid services?", a: "Yes, they are optional. You can hire us for installation, migration and monthly or yearly maintenance. You do not need a service to use the product." }
-      - { q: "Who provides support?", a: "The people who build the product. Reach us by the phone or e-mail on the [contact page](/company/contact/)." }
+      - { q: "Is Stratum FW free?", a: "Yes. There is no subscription, licence key, user limit or feature that needs an extra licence." }
+      - { q: "What should I do if I need help?", a: "The manual and the troubleshooting pages are open to everyone. For installation, migration or maintenance, [get in touch](/support/) and we will agree a scope that suits you. Regular support continues with a monthly or yearly maintenance agreement." }
+      - { q: "Who provides support?", a: "The people who build the product. The scope and the response time are written in the maintenance agreement." }
+      - { q: "Is it open source?", a: "The components underneath, such as FreeBSD, pf, Suricata, Unbound, OpenVPN and WireGuard, are open source. The source code of the panel has not been published. The product is free, but it is not open source as a whole." }
+      - { q: "Does my device keep working if Stratum stops its service?", a: "Yes. The firewall does not connect to a licence server; its rules and VPN run on the device. What would be affected is updates from us and the Stratum Intel list." }
       - { q: "What language is the panel in?", a: "The panel is in English. The [user manual](/manual/) is available in English and Turkish. AI Assistant replies in the language you write in." }
   - type: faq
     tone: tint
@@ -25,7 +27,7 @@ sections:
     h: "Security and VPN"
     items:
       - { q: "Are the security features on after installation?", a: "No, they all come switched off. Turn on what you need, watch it for a few days, then move on to the next. [Recommended order](/manual/security/)" }
-      - { q: "Does it open encrypted HTTPS traffic?", a: "Web Filter and DNS Security do not. They only look at the name of the site. Download Control does open the HTTPS connection to inspect downloads, and only on computers where you installed its certificate and set the proxy. Banks and government sites stay on the never-opened list. [Download Control](/manual/firewall-download-control/)" }
+      - { q: "Does it open encrypted HTTPS traffic?", a: "Web Filter and DNS Security do not. They only look at the name of the site. The three layers that scan files do: Download Control, Anti Virus and Zero-Day Protection share one proxy and one certificate. This happens only on computers where you installed the certificate and set the proxy; downloads of other computers are not scanned. You can add banks and government sites to the never-opened list with one click. [Download Control](/manual/firewall-download-control/)" }
       - { q: "Can I build a tunnel with another brand of firewall?", a: "Yes, with IPsec: FortiGate, MikroTik, Cisco and others. [IPsec chapter](/manual/vpn-ipsec/)" }
       - { q: "The filters stop my TV from working. What should I do?", a: "Add it to [Trusted Devices](/manual/security-trusted-devices/). It then reaches the internet without passing through the security filters." }
       - { q: "Is IPv6 supported?", a: "For now only on the main internet line and for the firewall itself. Devices on the internal networks do not get IPv6 in this version." }
@@ -33,7 +35,7 @@ sections:
     tone: tint
     h: "Redundancy, updates and records"
     items:
-      - { q: "What happens if the device breaks down?", a: "If you set up High Availability with two devices, the standby takes over within seconds. With a single device, load your encrypted backup on a new one and carry on." }
+      - { q: "What happens if the device breaks down?", a: "If you set up High Availability with two devices, the standby takes over within seconds. Tunnels between branches (IPsec and WireGuard) are not part of this takeover yet. With a single device, load your encrypted backup on a new one and carry on." }
       - { q: "Do updates install themselves?", a: "No. The panel checks for a new version every night and tells you. You choose the time." }
       - { q: "Can I go back if an update causes trouble?", a: "Yes. A copy of the system is made before every update. Pick it from the list to return to it." }
       - { q: "Where do my traffic records go?", a: "They stay on the disk of your own firewall. You can send them to your own syslog server." }

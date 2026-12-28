@@ -38,7 +38,7 @@ sections:
     tone: tint
     h: "Hangi veri nereye gider?"
     items:
-      - { h: "Seçtiğiniz sağlayıcıya", d: "Sorunuz ve yanıt için okunan veriler, seçtiğiniz yapay zeka sağlayıcısına gönderilir. Kullanım ücretini sağlayıcı belirler." }
+      - { h: "Seçtiğiniz sağlayıcıya", d: "Sorunuz ve yanıt için okunan veriler, seçtiğiniz yapay zeka sağlayıcısına gönderilir. Kullanım bedelini sağlayıcı belirler." }
       - { h: "Hiçbir zaman gönderilmeyenler", d: "Parolalar, anahtarlar ve VPN yapılandırmaları." }
       - { h: "Genel IP adresleri", d: "Varsayılan ayarda PUB-1 gibi takma adlarla değiştirilir, ekranda gerçek adresi görürsünüz." }
       - { h: "Ağınızdan hiç çıkmasın isterseniz", d: "Kendi sunucunuzda çalışan Ollama'yı seçin. API anahtarı istemez." }

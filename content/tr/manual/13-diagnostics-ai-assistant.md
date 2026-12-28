@@ -21,7 +21,7 @@ Güvenlik duvarınıza kendi sözlerinizle soru sorar, isterseniz değişiklik h
 3. Sağlayıcınızdan aldığınız API anahtarını yapıştırın. Ollama anahtar istemez.
 4. **Save**, sonra **Test** düğmesine basın.
 
-Kullanım ücreti seçtiğiniz sağlayıcıya göre değişir. Verinin ağınızdan çıkmasını istemiyorsanız Ollama kullanın.
+Kullanım bedeli seçtiğiniz sağlayıcıya göre değişir. Verinin ağınızdan çıkmasını istemiyorsanız Ollama kullanın.
 
 ## Neler sorabilirsiniz?
 
@@ -82,4 +82,4 @@ Bulut tabanlı bir sağlayıcı kullanıldığında **sorunuz ve araçların dö
 | OpenAI, Gemini, DeepSeek | OpenAI uyumlu API uç noktaları üzerinden çalışır. |
 | Ollama | Ücretsiz ve %100 yereldir; akıcı hız için GPU'lu bir sunucu ve araç çağırmayı destekleyen bir model gerektirir. Küçük modeller daha sade yanıtlar üretir. |
 
-Bulut sağlayıcıları kullanım başına ücretlendirir; **Tool steps per question** ayarı tek bir sorunun tüketebileceği üst sınırı korur.
+Bulut sağlayıcıları kullanıma göre fiyatlandırır; **Tool steps per question** ayarı tek bir sorunun tüketebileceği üst sınırı korur.

@@ -1,40 +1,35 @@
 ---
 translationKey: "what-is-stratum-fw"
-title: "What is Stratum Firewall (Stratum FW)? The Next-Gen FreeBSD Firewall"
+title: "What is Stratum Firewall (Stratum FW)? A Free FreeBSD Firewall"
 date: 2026-11-06
-description: "What is Stratum Firewall (Stratum FW)? Discover the features of this free, AI-powered FreeBSD firewall with a modern API architecture."
+updated: 2026-12-28
+description: "What is Stratum Firewall (Stratum FW) and what is it for? The features of this free FreeBSD firewall, the hardware it runs on and how support works."
 tags: ["Stratum Firewall", "Stratum FW", "FreeBSD", "Firewall", "free", "AI"]
 categories: ["Security", "Product"]
 author: "Stratum Security"
 ---
 
-A new name is quickly making waves in the network security world: **Stratum Firewall**. Also known simply as **Stratum FW**, this project is redefining the boundaries of traditional firewalls.
+**Stratum FW** (Stratum Firewall) is a free firewall that stands between your network and the internet and runs on FreeBSD 15.1 and pf. You install it on your own server, network appliance or virtual machine and manage all of it from a web panel.
 
-So, what makes Stratum Firewall so special? Why are IT professionals and homelab enthusiasts starting to choose **Stratum FW** over pfSense or OPNsense? Here is the answer:
+## What does it do?
 
-## What is Stratum Firewall (Stratum FW)?
-**Stratum Firewall** is an **free FreeBSD-based firewall operating system** built from scratch, offering enterprise-grade security.
+- **Separates networks:** VLANs, rules per network, NAT, DHCP and DNS.
+- **Stops threats:** DNS Security, Web Filter, Application Control, Intrusion Detection (Suricata), Download Control, Anti Virus and Zero-Day Protection. [The seven layers in detail](/product/security-guard/)
+- **Connects remote staff and branches:** OpenVPN and WireGuard, with WireGuard and IPsec between sites.
+- **Prepares for failures:** Several internet lines, and [High Availability](/product/features/#high-availability) with two devices.
+- **Keeps records:** Traffic Log shows who connected where and when, and which rule blocked a connection.
+- **Answers questions:** The [AI Assistant](/product/ai-assistant/) looks at the live state of the device and can prepare a change. The administrator decides whether to apply it.
 
-Unlike traditional firewalls, Stratum FW is built on a modern Python (FastAPI) API and the ZFS file system, rather than legacy PHP-based architectures. Its goal is to protect your network while giving you flexibility, speed, and most importantly, **the technologies of the future** (like Artificial Intelligence).
+## Open source or free?
 
-## Why Should You Use Stratum Firewall?
-A firewall shouldn't just block packets; it should understand your network and communicate with you. Here are the key features that set Stratum FW apart:
+Stratum FW is **free**: there is no licence key, user limit or feature that needs an extra licence. The components underneath, such as FreeBSD, pf, Suricata, Unbound, OpenVPN and WireGuard, are open source. The source code of the panel has not been published, so we do not call the product as a whole open source.
 
-### 1. Artificial Intelligence Support (MCP Integration)
-The most groundbreaking feature of Stratum Firewall is its **Model Context Protocol (MCP)** support. This allows you to connect AI assistants like ChatGPT, Claude, or DeepSeek directly to your firewall. 
-* You can ask questions like *"What attacks were blocked by Stratum Firewall in the last 24 hours?"* and analyze your network using natural language.
+If you need help with installation, migration or maintenance, [get in touch](/support/).
 
-### 2. Features That Leave Traditional Firewalls Behind
-*   **IPS (Intrusion Prevention System):** Inline blocking with Suricata 8.
-*   **Web Filter:** DNS-based site blocking with 55 categories and enforced Safe Search.
-*   **Web Activity:** Detailed network privacy tracking showing which device (MAC/Hostname) visited which site.
-*   **WAN Failover:** Uninterrupted internet with multi-WAN support.
-*   **Encrypted Backups:** AES-256 encrypted backups including secrets and certificates.
+## Who is it for?
 
-## Stratum FW vs Other Firewalls
-If you are looking for an `open source firewall` or a `FreeBSD firewall`, Stratum Firewall offers you a modern alternative. With its lightweight structure, faultless updates thanks to ZFS boot environments, and a sleek web panel, it turns network management into a pleasure.
+We prepared [example networks](/solutions/) for small businesses, organisations with several sites and schools. If you need IPv6 on internal networks or filtering by Active Directory group, look at the [comparison page](/compare/) first: it lists what is not available today.
 
-## Conclusion
-Stratum Firewall (Stratum FW) is not just a firewall; it is the vision of future network security. Whether you are an enterprise network administrator or protecting your homelab, Stratum FW provides all the power and modernity you need.
+## How do you try it?
 
-Download Stratum Firewall immediately from our [download page](/download/) and follow the latest features on our [changelog](/download/#changelog)!
+The [live demo](https://demo.stratumfw.com) opens in your browser. To try it in your own environment, [download the installer](/download/) and follow the [installation article](/blog/free-firewall-iso-installation/).

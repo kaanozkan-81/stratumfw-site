@@ -1,9 +1,9 @@
 ---
 title: "Donanım"
-h1: "Hangi cihaza kurmalısınız?"
+h1: "Donanım gereksinimleri ve cihaz seçimi"
 seo_title: "Stratum FW Donanım Gereksinimleri: Mini PC, Sunucu, Sanal Makine"
 description: "Stratum FW için işlemci, bellek, disk ve ağ kartı seçimi. Mini PC, ağ cihazı, sunucu, Proxmox, KVM, VMware ESXi, Hyper-V ve VirtualBox."
-lead: "64 bit x86 bir cihaz yeterlidir: mini PC, eski bir güvenlik duvarı kutusu, sunucu veya sanal makine. Seçimi belirleyen, hangi korumaları açacağınızdır."
+lead: "Stratum FW belirli bir donanım markasına bağlı değildir. Sunucuya, ağ cihazına, sanal makineye veya şubedeki küçük bir cihaza kurulur. Seçimi belirleyen, hangi korumaları açacağınızdır."
 translationKey: "product-hardware"
 actions:
   - { t: "Kurulum dosyasını indirin", u: "/download/" }
@@ -22,10 +22,10 @@ sections:
     tone: tint
     h: "Nereye kurulur?"
     items:
-      - { h: "Mini PC ve ağ cihazı", d: "Küçük ofis için yeterlidir. Ekran çıkışı yoksa kurulum konsol portundan yapılır (115200 baud, 8N1)." }
       - { h: "Sunucu", d: "ISO dosyasını iDRAC, iLO veya IPMI üzerinden bağlayarak da kurabilirsiniz." }
       - { h: "Sanal makine", d: "Proxmox, KVM, VMware ESXi, Hyper-V ve VirtualBox. Başlamadan önce makineye en az iki ağ kartı ekleyin." }
-      - { h: "PlusClouds bulutu", d: "Stratum FW Cloud Edition, PlusClouds'ta hazır olarak çalışır.", u: "/plusclouds/" }
+      - { h: "Ağ cihazı ve mini PC", d: "Şube ve küçük ofis için uygundur. Ekran çıkışı yoksa kurulum konsol portundan yapılır (115200 baud, 8N1)." }
+      - { h: "PlusClouds bulutu", d: "Bulut sunucularınız için ayrı sürüm olan Stratum FW Cloud Edition, PlusClouds'ta hazır gelir.", u: "/plusclouds/" }
   - type: split
     h: "Portlar ve VLAN'lar"
     p: "Panel portları Port0, Port1, Port2 diye adlandırır, siz de her ağa kendi adını verirsiniz. Yönetilebilir bir switch ile tek port üzerinden birden fazla ağ taşıyabilirsiniz."

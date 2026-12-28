@@ -10,7 +10,7 @@ disableKinds = ["taxonomy", "term"]
     languageCode = 'en-us'
     languageName = 'English'
     weight = 1
-    title = 'Stratum Firewall (FW)'
+    title = 'Stratum FW'
     [languages.en.params]
       tagline = 'Free FreeBSD Network Firewall & pfSense Alternative'
       description = 'Stratum FW is a free firewall for your own hardware or virtual machine. It brings threat protection, OpenVPN, WireGuard and IPsec, traffic records, High Availability and an AI assistant together in one web panel.'
@@ -138,7 +138,7 @@ disableKinds = ["taxonomy", "term"]
     languageCode = 'tr-tr'
     languageName = 'Türkçe'
     weight = 2
-    title = 'Stratum Firewall (FW)'
+    title = 'Stratum FW'
     [languages.tr.params]
       tagline = 'ücretsiz ve aboneliksiz FreeBSD güvenlik duvarı (pfSense & OPNsense Alternatifi)'
       description = 'Stratum FW, kendi donanımınıza veya sanal makinenize kurduğunuz ücretsiz bir güvenlik duvarıdır. Tehdit koruması, OpenVPN, WireGuard ve IPsec, trafik kayıtları, High Availability ve yapay zeka asistanı tek web panelinde.'

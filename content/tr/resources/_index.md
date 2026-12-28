@@ -11,7 +11,7 @@ sections:
     items:
       - { h: "Kullanım kılavuzu", d: "Panelin menü sırasıyla, ekran görüntüleriyle bütün sayfalar.", u: "/manual/" }
       - { h: "Dokümantasyon", d: "Ne yapmak istediğinize göre doğru kılavuz sayfası ve PDF.", u: "/resources/documentation/" }
-      - { h: "Sık sorulanlar", d: "Ücret, donanım, geçiş, güncelleme ve destek.", u: "/resources/faq/" }
+      - { h: "Sık sorulanlar", d: "Lisans, donanım, geçiş, güncelleme ve destek.", u: "/resources/faq/" }
       - { h: "Sürüm notları", d: "Hangi sürümde ne değişti.", u: "/download/#changelog" }
       - { h: "Blog", d: "Yeni özellikler ve ağ güvenliği üzerine yazılar.", u: "/blog/" }
       - { h: "Canlı demo", d: "Panelin gerçek ekranları, kurulum gerekmez.", u: "https://demo.stratumfw.com" }
