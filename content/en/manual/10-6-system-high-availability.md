@@ -41,4 +41,11 @@ From then on, change settings **only on the first device**. Every Apply reaches 
 
 When the first device comes back, it takes the traffic back by itself.
 
-> **Note:** Panel users, VPN keys and captive portal users are not sent to the second device. Remote-access VPNs do not move to the other device in a takeover.
+### VPN and users
+
+With 0.55.31, remote-access VPN comes back by itself after a takeover, without asking for the password again. OpenVPN answers from the shared WAN address, and VPN users get the shared address as DNS server too.
+
+- **Sent to the second device:** panel and VPN users, OpenVPN certificates, WireGuard keys, and the certificates of the Block Page and Download Control. They are sent encrypted, within a minute after a change.
+- **Not sent yet:** IPsec and site-to-site keys, the panel's own web certificate and captive portal users.
+
+> **Note:** In 0.55.27 and earlier, panel users and VPN keys are not sent and VPNs do not move to the other device. Update both devices.

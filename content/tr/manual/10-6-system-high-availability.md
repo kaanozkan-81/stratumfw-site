@@ -41,4 +41,11 @@ Kurulumdan sonra ayarları **yalnızca birinci cihazda** değiştirin. Her Apply
 
 Birinci cihaz geri geldiğinde görevi kendiliğinden geri alır.
 
-> **Not:** Panel kullanıcıları, VPN anahtarları ve captive portal kullanıcıları ikinci cihaza gönderilmez. Uzaktan erişim VPN'i devralma sırasında öbür cihaza geçmez.
+### VPN ve kullanıcılar
+
+0.55.31 ile uzaktan erişim VPN'i devralmadan sonra kendiliğinden geri gelir, parola yeniden sorulmaz. OpenVPN paylaşılan WAN adresinden yanıt verir, VPN kullanıcıları DNS için de paylaşılan adresi kullanır.
+
+- **Yedek cihaza gidenler:** panel ve VPN kullanıcıları, OpenVPN sertifikaları, WireGuard anahtarları, Block Page ve Download Control sertifikaları. Şifreli olarak, değişiklikten sonra bir dakika içinde gönderilir.
+- **Henüz gitmeyenler:** IPsec ve siteler arası VPN anahtarları, panelin kendi web sertifikası, captive portal kullanıcıları.
+
+> **Not:** 0.55.27 ve önceki sürümlerde panel kullanıcıları ve VPN anahtarları gönderilmez, VPN öbür cihaza geçmez. İki cihazı da güncelleyin.

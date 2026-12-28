@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-09-06-system-certificates"
 ---
 
+> **From 0.55.27:** Block Page has a page of its own under **Security**. Web Filter, Application Control and DNS Security use it.
+
 - **Web panel certificate:** Install your own certificate or create a new one. It takes effect at once.
 - **Block Page CA:** Needed to show the "site blocked" page without a warning.
 - **Inspection CA:** Needed by Download Control and Anti Virus to look into HTTPS downloads.

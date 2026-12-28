@@ -28,6 +28,7 @@ sections:
     th: ["Layer", "Source", "Refreshed"]
     rows:
       - ["DNS Security", "HaGeZi and NoCoin lists", "Every 6 hours"]
+      - ["Stratum Threat Hunter (in DNS Security, on trial)", "New phishing and scam sites found by [our own hunter](/stratum-intel/#hunter)", "Once an hour"]
       - ["Anti Virus", "Official ClamAV database (Cisco Talos)", "12 times a day"]
       - ["Intrusion Detection", "52 rule categories for Suricata", "Scheduled, automatic"]
       - ["Web Filter", "International lists and [Stratum Intel](/stratum-intel/) for Türkiye", "The Stratum Intel list every day"]

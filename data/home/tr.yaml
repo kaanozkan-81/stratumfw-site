@@ -35,7 +35,7 @@ ha:
   points:
     - "Ayarları yalnızca birinci cihazda değiştirirsiniz, ikinciye kendiliğinden gider."
     - "Dashboard yedeğin hazır olup olmadığını ve hangi kablonun çıktığını söyler."
-    - "Uzaktan erişim VPN'i bu sürümde devralmaya dahil değildir."
+    - "Uzaktan erişim VPN'i devralmadan sonra kendiliğinden geri gelir, parola yeniden sorulmaz."
   more: "Nasıl kurulur?"
   net: "İnternet"
   lan: "İç ağınız"

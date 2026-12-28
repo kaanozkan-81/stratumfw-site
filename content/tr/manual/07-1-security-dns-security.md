@@ -10,7 +10,7 @@ aliases:
 translationKey: "manual-06-11-security-dns-security"
 ---
 
-> **0.55.21 ve sonrası:** Blocklists sayfası bu sayfayla birleşti. Tehlikeli siteler, saldırgan adresleri ve reklamlar için birer anahtar vardır, listeleri güvenlik duvarı seçer. Aşağıdaki ekranlar 0.55.14 sürümündendir.
+> **0.55.21 ve sonrası:** Blocklists sayfası bu sayfayla birleşti. Tehlikeli siteler, saldırgan adresleri ve reklamlar için birer anahtar vardır, listeleri güvenlik duvarı seçer. 0.55.27 ile [Stratum Threat Hunter](/tr/stratum-intel/#avci) kategorisi eklendi, kapalı gelir. Aşağıdaki ekranlar 0.55.14 sürümündendir.
 
 Cihazlar bir siteye bağlanmadan önce adını sorar. DNS Security bu adı tehdit listeleriyle karşılaştırır ve zararlıysa bağlantı kurulmadan durdurur. Cihazlara bir şey kurulmaz.
 

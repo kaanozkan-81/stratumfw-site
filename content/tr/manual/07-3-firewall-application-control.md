@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-06-08-firewall-application-control"
 ---
 
+> **0.55.27 ve sonrası:** Block Page'in **Security** altında kendi sayfası vardır. Web Filter, Application Control ve DNS Security bu sayfayı kullanır.
+
 Ağınızda hangi uygulamaların kullanıldığını tanır ve isterseniz engeller.
 
 ![Kullanılan uygulamalar](/images/manual/v055/appctl.png)

@@ -15,7 +15,7 @@ sections:
     points:
       - "Ayarları yalnızca birinci cihazda değiştirirsiniz."
       - "Dashboard yedeğin hazır olup olmadığını ve hangi kablonun çıktığını söyler."
-      - "Uzaktan erişim VPN'i bu sürümde devralmaya dahil değildir, panel kullanıcıları iki cihazda ayrı tanımlanır."
+      - "Uzaktan erişim VPN'i devralmadan sonra kendiliğinden geri gelir. Panel ve VPN kullanıcıları yedek cihaza şifreli olarak gider."
     more: [{ t: "Kurulum ve gereksinimler", u: "/manual/system-high-availability/" }]
     img: "pages/ha.webp"
     alt: "High Availability sayfası: cihazın durumu, eşitlenen bağlantılar ve ayarlar"

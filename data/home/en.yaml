@@ -35,7 +35,7 @@ ha:
   points:
     - "You change settings on the first device only; they reach the second by themselves."
     - "The Dashboard tells you whether the backup is ready and which cable is out."
-    - "Remote-access VPNs are not part of a takeover in this version."
+    - "Remote-access VPN comes back by itself after a takeover, without asking for the password again."
   more: "How to set it up"
   net: "Internet"
   lan: "Your network"

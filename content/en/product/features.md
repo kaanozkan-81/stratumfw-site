@@ -75,7 +75,7 @@ sections:
     points:
       - "Rules and settings travel from the first device to the second by themselves."
       - "When the first device returns, it takes its job back."
-      - "Remote access VPN and the captive portal are not part of the takeover in this version."
+      - "Remote access VPN comes back by itself after a takeover. IPsec, site-to-site keys and captive portal users are not sent to the standby yet."
     more: [{ t: "Setting up High Availability", u: "/manual/system-high-availability/" }]
     img: "ha"
   - type: split

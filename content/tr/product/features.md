@@ -75,7 +75,7 @@ sections:
     points:
       - "Kurallar ve ayarlar birinciden ikinciye kendiliğinden gider."
       - "Birinci cihaz geri geldiğinde görevi geri alır."
-      - "Uzaktan erişim VPN'i ve captive portal bu sürümde devralmaya dahil değildir."
+      - "Uzaktan erişim VPN'i devralmadan sonra kendiliğinden geri gelir. IPsec, siteler arası VPN anahtarları ve captive portal kullanıcıları henüz yedeğe gönderilmez."
     more: [{ t: "High Availability kurulumu", u: "/manual/system-high-availability/" }]
     img: "ha"
   - type: split

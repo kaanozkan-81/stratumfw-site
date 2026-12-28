@@ -28,6 +28,7 @@ sections:
     th: ["Katman", "Kaynak", "Yenileme"]
     rows:
       - ["DNS Security", "HaGeZi ve NoCoin listeleri", "6 saatte bir"]
+      - ["Stratum Threat Hunter (DNS Security içinde, deneme aşamasında)", "[Kendi avcımızın](/tr/stratum-intel/#avci) bulduğu yeni oltalama ve dolandırıcılık siteleri", "Saatte bir"]
       - ["Anti Virus", "ClamAV resmi veritabanı (Cisco Talos)", "Günde 12 kez"]
       - ["Intrusion Detection", "Suricata için 52 kural kategorisi", "Zamanlanmış, otomatik"]
       - ["Web Filter", "Uluslararası listeler ve Türkiye için [Stratum Intel](/tr/stratum-intel/)", "Stratum Intel listesi her gün"]

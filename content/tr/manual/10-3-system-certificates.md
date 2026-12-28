@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-09-06-system-certificates"
 ---
 
+> **0.55.27 ve sonrası:** Block Page'in **Security** altında kendi sayfası vardır. Web Filter, Application Control ve DNS Security bu sayfayı kullanır.
+
 - **Web panel certificate:** Kendi sertifikanızı yükleyebilir veya yeni bir tane oluşturabilirsiniz. Hemen çalışır.
 - **Block Page CA:** "Site engellendi" sayfasının uyarı vermeden açılması için gereklidir.
 - **Inspection CA:** Download Control ve Anti Virus'ün HTTPS indirmelerini görebilmesi için gereklidir.

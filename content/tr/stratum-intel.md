@@ -12,12 +12,12 @@ actions:
 sections:
   - type: rows
     h: "Neden kendi listemizi hazırlıyoruz?"
-    p: "Rakamlar 26 Aralık 2026 tarihlidir."
+    p: "Rakamlar 28 Aralık 2026, %69 oranı 26 Aralık 2026 tarihlidir."
     cols: 3
     items:
       - { h: "%69'u hazır listelerde yoktu", d: "İncelediğimiz 7.340 bahis ve yetişkin sitesinden, kullandığımız hazır listelerde bulunmayanların oranı." }
-      - { h: "61.443 engellenebilir ad", d: "Listedeki siteler ve sıradaki numaraları birlikte." }
-      - { h: "350.000 site sırada", d: "İnceleme sürüyor, liste her gün yenileniyor." }
+      - { h: "Günlük listede 276.000 ad", d: "Numara değiştiren sitelerin sıradaki numaraları dahil." }
+      - { h: "452.000 site incelendi", d: "Türkiye'de en çok ziyaret edilen sitelerin ilk turu tamamlandı." }
   - type: steps
     id: nasil
     tone: dark
@@ -47,14 +47,20 @@ sections:
       - { h: "Bağlantı kesilirse liste kalır", d: "Yeni liste alınamazsa son sağlam liste çalışmayı sürdürür." }
       - { h: "Gezinme bilgisi bize gelmez", d: "Güvenlik duvarınız listeyi yalnızca indirir. Ziyaret edilen siteler ve kullanıcı bilgileri gönderilmez." }
       - { h: "Hiçbir liste her siteyi bilmez", d: "Yeni açılan bir site listeye girene kadar açılabilir. Kaçan veya yanlış engellenen siteyi bize yazın.", u: "/company/contact/" }
-  - type: text
+  - type: rows
+    id: avci
     tone: tint
-    h: "Sırada: yeni açılan zararlı siteleri arayan avcı"
-    body: "Dolandırıcılık siteleri çoğu zaman yalnızca birkaç gün yaşar. Geliştirdiğimiz avcı, yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını izler. Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit edenleri arar.\n\n**Şu an gözlem aşamasında ve henüz engellemiyor.** Bulduklarını doğruluyoruz. Zararlı siteleri bugün [DNS Security](/tr/manual/security-dns-security/) engeller."
+    h: "Stratum Threat Hunter yeni açılan zararlı siteleri arar"
+    p: "Dolandırıcılık siteleri çoğu zaman yalnızca birkaç gün yaşar. Kendi avcımız onları açıldıkları anda arar."
+    items:
+      - { h: "Neye bakar?", d: "Yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını izler. Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit edenleri ayırır, sayfayı açıp okur." }
+      - { h: "Artık engelliyor", d: "En emin olduğu siteler saatte bir güvenlik duvarına ulaşır. İlk üç gününde 12 siteyi, USOM listesine girmeden önce yakaladı." }
+      - { h: "Deneme aşamasında, kapalı gelir", d: "**Security > DNS Security** sayfasında **Stratum Threat Hunter** ile açarsınız. Siz açana kadar hiçbir şey değişmez." }
+      - { h: "Neyi yakaladığını görürsünüz", d: "**Threat log**, yalnızca başka hiçbir listenin bilmediği siteleri bu adla gösterir." }
   - type: faq
     h: "Sık sorulanlar"
     items:
-      - { q: "Hangi sürümde var?", a: "Stratum FW 0.55.25 ve sonrasında. Kurulu cihazınızda **System > Update** sayfasından güncelleyin." }
+      - { q: "Hangi sürümde var?", a: "Site listesi 0.55.25, Stratum Threat Hunter 0.55.27 ve sonrasında. Kurulu cihazınızda **System > Update** sayfasından güncelleyin." }
       - { q: "Bilgisayarlara bir şey kurmam gerekir mi?", a: "Hayır. Engelleme güvenlik duvarında, site adına bakılarak yapılır. Yalnızca tarayıcıda açıklama sayfası görünsün isterseniz cihazlara sertifika yüklersiniz." }
       - { q: "Küçük cihazda çalışır mı?", a: "Web Filter için 4 GB bellek öneririz. Bir kategori belleğe sığmazsa eklerimiz olmadan yüklenir, tamamen bırakılmaz." }
       - { q: "Engellenen siteye VPN ile girilirse?", a: "Web Filter site adına bakar, VPN tünelinin içini görmez. VPN sitelerini Web Filter, VPN uygulamalarını [Application Control](/tr/manual/firewall-application-control/) ile engelleyebilirsiniz." }

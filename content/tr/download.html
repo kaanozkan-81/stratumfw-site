@@ -20,7 +20,8 @@ sections:
     h: "Son yenilikler"
     items:
       - { h: "Türkiye için günlük site listesi", d: "Web Filter, Stratum Intel'in her gün yenilenen listesiyle Türkçe zararlı içerik sitelerini ve numara değiştiren kopyalarını da engeller.", u: "/stratum-intel/" }
-      - { h: "High Availability", d: "İki cihaz tek güvenlik duvarı gibi çalışır, ayarlar ve bağlantılar eşitlenir.", u: "/manual/system-high-availability/" }
+      - { h: "Stratum Threat Hunter", d: "Yeni açılan oltalama ve dolandırıcılık sitelerini engeller. Deneme aşamasındadır, kapalı gelir.", u: "/stratum-intel/#avci" }
+      - { h: "High Availability", d: "İki cihaz tek güvenlik duvarı gibi çalışır. VPN de devralmadan sonra kendiliğinden geri gelir.", u: "/manual/system-high-availability/" }
       - { h: "Değişiklik hazırlayan AI Assistant", d: "Kural, port yönlendirme ve takma ad hazırlar, siz onaylarsınız.", u: "/product/ai-assistant/" }
       - { h: "Zero-Day Protection", d: "İmzası olmayan zararlı dosyaları yapısından tanır.", u: "/manual/security-zero-day-protection/" }
       - { h: "Trusted Devices", d: "Akıllı televizyon gibi cihazları filtrelerin dışında tutar.", u: "/manual/security-trusted-devices/" }
@@ -48,10 +49,27 @@ sections:
 <section class="si-hero" aria-labelledby="si-h">
 <h3 id="si-h">Türkiye için kendi web filtremiz ve kendi zararlı içerik avcımız var</h3>
 <p>Hazır yabancı listeler Türkçe bahis sitelerini, adını her hafta değiştiren kopyaları ve Türkiye’ye özel dolandırıcılıkları çoğu zaman kaçırır. Bu yüzden Stratum FW’ye, Türkiye’de gerçekten ziyaret edilen siteleri tek tek inceleyen kendi sistemimizi kurduk: <strong>Stratum Intel</strong>. <a href="/tr/stratum-intel/">Nasıl çalıştığını okuyun</a></p>
-<dl><div><dt>site Stratum Intel’in inceleme sırasında, inceleme sürüyor</dt><dd>350.000</dd></div><div><dt>incelediğimiz 7.340 bahis ve yetişkin sitesinden, kullandığımız hazır listelerde bulunmayanların oranı</dt><dd>%69</dd></div><div><dt>engellenebilir ad, sitelerin sıradaki numaraları dahil</dt><dd>61.443</dd></div><div><dt>yeni liste, sürüm güncellemesi beklemeden</dt><dd>Her gün</dd></div></dl>
-<div class="si-two"><div><h4>Web Filter: dünya listeleri, üstüne Türkiye katmanı</h4><p>Yüz binlerce adres içeren uluslararası listeler, Türkiye için hazırladığımız günlük listeyle birlikte çalışır.</p><ul><li>Sitenin sayfasını iki ayrı yapay zekâ modeli okur. Karar için ikisinin de aynı sonuca varması gerekir.</li><li>Numara değiştiren bahis siteleri, sıradaki adresleriyle birlikte engellenir. Yaklaşık 450 bahis ailesi adından tanınır.</li><li>Kamu kurumları ve en çok bilinen temiz siteler tehlikeli bir kategoriye giremez.</li><li>Liste imzalıdır. İmzası tutmayan liste kullanılmaz.</li></ul></div><div><h4>Zararlı içerik avcısı: yeni açılan siteleri izler</h4><p>Dolandırıcılık siteleri çoğu zaman birkaç gün yaşar. Hazır listelere girdiklerinde iş işten geçmiş olabilir. Avcı onları açıldıkları anda arar.</p><ul><li>Yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını gün boyu izler.</li><li>Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit eden adları ayırır.</li><li>Sayfayı açıp okur. Şüpheli bir ad tek başına yeterli sayılmaz.</li><li><strong>Şu an gözlem aşamasında:</strong> bulduklarını doğruluyoruz, henüz engellemiyor. Zararlı siteleri bugün DNS Security engeller.</li></ul></div></div>
-<p class="si-note">Rakamlar 26 Aralık 2026 tarihlidir. İncelenecek siteler Google’ın Chrome UX Report verisinden seçilir (CC BY 4.0). Güvenlik duvarınız listeyi yalnızca indirir: ziyaret edilen siteler ve kullanıcı bilgileri bize gönderilmez.</p>
+<dl><div><dt>site incelendi, Türkiye’de en çok ziyaret edilenlerin ilk turu tamamlandı</dt><dd>452.000</dd></div><div><dt>incelediğimiz 7.340 bahis ve yetişkin sitesinden, kullandığımız hazır listelerde bulunmayanların oranı</dt><dd>%69</dd></div><div><dt>ad günlük listede, sitelerin sıradaki numaraları dahil</dt><dd>276.000</dd></div><div><dt>yeni liste, sürüm güncellemesi beklemeden</dt><dd>Her gün</dd></div></dl>
+<div class="si-two"><div><h4>Web Filter: dünya listeleri, üstüne Türkiye katmanı</h4><p>Yüz binlerce adres içeren uluslararası listeler, Türkiye için hazırladığımız günlük listeyle birlikte çalışır.</p><ul><li>Sitenin sayfasını iki ayrı yapay zekâ modeli okur. Karar için ikisinin de aynı sonuca varması gerekir.</li><li>Numara değiştiren bahis siteleri, sıradaki adresleriyle birlikte engellenir. Yaklaşık 450 bahis ailesi adından tanınır.</li><li>Kamu kurumları ve en çok bilinen temiz siteler tehlikeli bir kategoriye giremez.</li><li>Liste imzalıdır. İmzası tutmayan liste kullanılmaz.</li></ul></div><div><h4>Zararlı içerik avcısı: yeni açılan siteleri izler</h4><p>Dolandırıcılık siteleri çoğu zaman birkaç gün yaşar. Hazır listelere girdiklerinde iş işten geçmiş olabilir. Avcı onları açıldıkları anda arar.</p><ul><li>Yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını gün boyu izler.</li><li>Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit eden adları ayırır.</li><li>Sayfayı açıp okur. Şüpheli bir ad tek başına yeterli sayılmaz.</li><li><strong>Artık engelliyor.</strong> En emin olduğu siteler saatte bir güvenlik duvarına ulaşır. İlk üç gününde 12 siteyi, USOM listesine girmeden önce yakaladı.</li><li>Deneme aşamasındadır ve kapalı gelir. Security &gt; DNS Security sayfasında <strong>Stratum Threat Hunter</strong> ile açılır.</li></ul></div></div>
+<p class="si-note">Rakamlar 28 Aralık 2026, %69 oranı 26 Aralık 2026 tarihlidir. İncelenecek siteler Google’ın Chrome UX Report verisinden seçilir (CC BY 4.0). Güvenlik duvarınız listeyi yalnızca indirir: ziyaret edilen siteler ve kullanıcı bilgileri bize gönderilmez.</p>
 </section>
+<h3 class="dl-cl-ver">0.55.28 – 0.55.31 — 28 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>High Availability: VPN, devralmadan sonra kendiliğinden geri gelir.</strong> Testimizde yedek cihaz, ana cihazın elektriği kesildikten 25 saniye sonra VPN’i sürdürdü. Görev geri verilirken 5 saniye sürdü. Parola yeniden sorulmadı.</li>
+<li>Panel ve VPN kullanıcıları, OpenVPN sertifikaları, WireGuard anahtarları ile Block Page ve Download Control sertifikaları yedek cihaza şifreli olarak, değişiklikten sonra bir dakika içinde gider.</li>
+<li>OpenVPN paylaşılan WAN adresinden yanıt verir. VPN kullanıcıları DNS için de paylaşılan adresi kullanır, devralmadan sonra adlar çözülmeye devam eder.</li>
+<li>VPN sunucusunun her başlatılışı kontrol edilir. Çalışmazsa Apply bunu FAILED olarak gösterir.</li>
+<li><strong>Apply sürerken sayfadan ayrılabilirsiniz.</strong> “Keep changes” uyarısı artık yanlışlıkla çıkmaz. İlerleme ve sonuç, hangi sayfada olursanız olun görünür.</li>
+<li>IPsec ve siteler arası VPN anahtarları, panelin kendi web sertifikası ve captive portal kullanıcıları henüz yedek cihaza gönderilmez.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.26 – 0.55.27 — 27 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>DNS Security’de yeni kategori: Stratum Threat Hunter (deneme aşamasında).</strong> Kendi avcımızın bulduğu yeni oltalama ve dolandırıcılık sitelerini engeller. Güncellemeden sonra kapalıdır, siz açana kadar hiçbir şey değişmez.</li>
+<li>Güvenlik duvarı yeni bulguları saatte bir alır. Liste imzalıdır. Kamu kurumları ve bilinen siteler bu listeye giremez.</li>
+<li>Threat log, yalnızca başka hiçbir listenin bilmediği siteleri bu adla gösterir.</li>
+<li>Block Page’in Security altında kendi sayfası var. Web Filter, Application Control ve DNS Security bu sayfayı kullanır.</li>
+<li>Ülke listeleri Firewall &gt; Aliases altında <strong>Country groups</strong> sekmesine taşındı. Oluşturduğunuz gruplar olduğu gibi kalır, eski bağlantılar çalışır.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.24 – 0.55.25 — 26 Aralık 2026</h3>
 <ul class="dl-cl-list">
 <li><strong>Türkiye için kendi site listemiz:</strong> bahis, yetişkin, korsan yayın, oyun, arkadaşlık, alışveriş ve diğer kategoriler. Hazır listeleri tamamlar.</li>

@@ -15,7 +15,7 @@ sections:
     points:
       - "You change settings on the first device only."
       - "The dashboard tells you whether the standby is ready and which cable has come out."
-      - "Remote access VPN is not part of the takeover in this version, and panel users are created on each device separately."
+      - "Remote access VPN comes back by itself after a takeover. Panel and VPN users are sent to the standby, encrypted."
     more: [{ t: "Setup and requirements", u: "/manual/system-high-availability/" }]
     img: "pages/ha.webp"
     alt: "High Availability page: state of the device, synchronised connections and settings"

@@ -10,7 +10,7 @@ aliases:
 translationKey: "manual-06-03-firewall-aliases"
 ---
 
-> **From 0.55.15:** country lists have a page of their own: **Firewall > Countries**. The screens below are from version 0.55.14.
+> **From 0.55.27:** country lists are on the **Country groups** tab of this page. The screens below are from version 0.55.14.
 
 An alias is a name for a group of addresses or ports. You use the name in rules, and when you change the list, every rule that uses it follows.
 

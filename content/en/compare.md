@@ -34,7 +34,7 @@ sections:
     h: "What Stratum FW does not have today"
     p: "So that you know before you decide. If one of these is a must for you, write to us and we will tell you where it stands."
     items:
-      - { h: "Remote access VPN during a takeover", d: "High Availability covers rules, settings and open connections. It does not cover remote access VPN." }
+      - { h: "IPsec and site-to-site VPN during a takeover", d: "High Availability covers rules, settings, open connections and remote access VPN. IPsec and site-to-site keys are not sent to the standby yet." }
       - { h: "Filtering by Active Directory group", d: "You can see the signed-in user, but a policy cannot be given to an AD group. It can be given to people and device groups." }
       - { h: "IPv6 on internal networks", d: "IPv6 is only for the main internet line and the firewall itself." }
       - { h: "Cloud sandbox", d: "Zero-Day Protection examines the structure of a file on the firewall. It does not run the file to test it." }

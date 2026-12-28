@@ -11,14 +11,14 @@ sections:
   - type: rows
     h: "How did we get here?"
     items:
-      - { h: "Systems engineering", d: "Large systems and hybrid networks at Company." }
-      - { h: "IT management in hotels", d: "Networks that have to work around the clock, at Hotel and Resort resorts." }
-      - { h: "Hotel", d: "A server room built from scratch, an 8-node Proxmox cluster and a 10G backbone carrying more than 1,500 Wi-Fi access points." }
+      - { h: "Systems engineering", d: "Large systems and hybrid networks." }
+      - { h: "IT management in hotels", d: "Networks that have to work around the clock." }
+      - { h: "Infrastructure from scratch", d: "A server room, an 8-node Proxmox cluster and a 10G backbone carrying more than 1,500 Wi-Fi access points." }
       - { h: "Stratum FW", d: "The idea of bringing security layers built with open source tools into one panel that is easier to manage." }
   - type: text
     tone: tint
     h: "Why another firewall?"
-    body: "At Hotel, security was built with open source tools such as pfSense, pfBlockerNG and Suricata, and it did its job. Over time these tools grew heavier, licensing models changed and users were steered towards subscriptions.\n\nStratum FW began with the wish for something leaner: a firewall on the solid base of FreeBSD and pf that gathers every layer of protection in one panel and asks for no subscription."
+    body: "In the hotel infrastructure, security was built with open source tools such as pfSense, pfBlockerNG and Suricata, and it did its job. Over time these tools grew heavier, licensing models changed and users were steered towards subscriptions.\n\nStratum FW began with the wish for something leaner: a firewall on the solid base of FreeBSD and pf that gathers every layer of protection in one panel and asks for no subscription."
   - type: rows
     h: "How do we work?"
     items:

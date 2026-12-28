@@ -10,7 +10,7 @@ aliases:
 translationKey: "manual-06-03-firewall-aliases"
 ---
 
-> **0.55.15 ve sonrası:** Ülke listelerinin kendi sayfası vardır: **Firewall > Countries**. Aşağıdaki ekranlar 0.55.14 sürümündendir.
+> **0.55.27 ve sonrası:** Ülke listeleri bu sayfadaki **Country groups** sekmesindedir. Aşağıdaki ekranlar 0.55.14 sürümündendir.
 
 Takma ad, bir grup adrese veya porta verdiğiniz isimdir. Kurallarda isim kullanırsınız; listeyi değiştirdiğinizde onu kullanan bütün kurallar güncellenir.
 

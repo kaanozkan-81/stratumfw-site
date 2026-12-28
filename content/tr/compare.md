@@ -34,7 +34,7 @@ sections:
     h: "Stratum FW'de bugün olmayanlar"
     p: "Karar vermeden önce bilmeniz için. Bunlardan biri sizin için şartsa bize yazın, son durumu söyleyelim."
     items:
-      - { h: "Devralmada uzaktan erişim VPN'i", d: "High Availability kuralları, ayarları ve açık bağlantıları kapsar. Uzaktan erişim VPN'i kapsamaz." }
+      - { h: "Devralmada IPsec ve siteler arası VPN", d: "High Availability kuralları, ayarları, açık bağlantıları ve uzaktan erişim VPN'ini kapsar. IPsec ve siteler arası VPN anahtarları henüz yedeğe gönderilmez." }
       - { h: "Active Directory gruplarına göre filtre", d: "Oturum açan kullanıcı görünür, ama ilke AD grubuna verilemez. Kişi ve cihaz gruplarına verilir." }
       - { h: "İç ağlarda IPv6", d: "IPv6 yalnızca ana internet hattında, güvenlik duvarının kendisi içindir." }
       - { h: "Bulut sandbox", d: "Zero-Day Protection dosyanın yapısını cihazda inceler, dosyayı çalıştırarak denemez." }

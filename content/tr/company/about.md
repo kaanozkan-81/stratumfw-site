@@ -11,14 +11,14 @@ sections:
   - type: rows
     h: "Buraya nasıl geldik?"
     items:
-      - { h: "Sistem mühendisliği", d: "Company'de büyük ölçekli sistemler ve hibrit ağlar." }
-      - { h: "Otellerde BT yöneticiliği", d: "Hotel ve Resort tesislerinde günün her saati çalışması gereken ağlar." }
-      - { h: "Hotel", d: "Sıfırdan kurulan sistem odası, 8 düğümlü Proxmox kümesi ve 1.500'den fazla Wi-Fi erişim noktasını taşıyan 10G omurga." }
+      - { h: "Sistem mühendisliği", d: "Büyük ölçekli sistemler ve hibrit ağlar." }
+      - { h: "Otellerde BT yöneticiliği", d: "Günün her saati çalışması gereken ağlar." }
+      - { h: "Sıfırdan kurulan altyapı", d: "Sistem odası, 8 düğümlü Proxmox kümesi ve 1.500'den fazla Wi-Fi erişim noktasını taşıyan 10G omurga." }
       - { h: "Stratum FW", d: "Açık kaynak araçlarla kurulan güvenlik katmanlarını tek panelde, daha kolay yönetilir hale getirme fikri." }
   - type: text
     tone: tint
     h: "Neden yeni bir güvenlik duvarı?"
-    body: "Hotel'te güvenlik katmanı pfSense, pfBlockerNG ve Suricata gibi açık kaynak araçlarla kuruldu ve işini yaptı. Zamanla bu araçlar ağırlaştı, lisans modelleri değişti, kullanıcılar aboneliklere yönlendirilmeye başladı.\n\nStratum FW daha yalın bir şey yapma isteğiyle başladı: FreeBSD ve pf'in sağlam temeli üzerinde, bütün koruma katmanlarını tek panelde toplayan ve abonelik istemeyen bir güvenlik duvarı."
+    body: "Otel altyapısında güvenlik katmanı pfSense, pfBlockerNG ve Suricata gibi açık kaynak araçlarla kuruldu ve işini yaptı. Zamanla bu araçlar ağırlaştı, lisans modelleri değişti, kullanıcılar aboneliklere yönlendirilmeye başladı.\n\nStratum FW daha yalın bir şey yapma isteğiyle başladı: FreeBSD ve pf'in sağlam temeli üzerinde, bütün koruma katmanlarını tek panelde toplayan ve abonelik istemeyen bir güvenlik duvarı."
   - type: rows
     h: "Nasıl çalışıyoruz?"
     items:

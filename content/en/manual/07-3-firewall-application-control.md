@@ -10,6 +10,8 @@ aliases:
 translationKey: "manual-06-08-firewall-application-control"
 ---
 
+> **From 0.55.27:** Block Page has a page of its own under **Security**. Web Filter, Application Control and DNS Security use it.
+
 Application Control recognises which applications are used on your network and blocks them if you want.
 
 ![Applications in use](/images/manual/v055/appctl.png)

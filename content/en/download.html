@@ -20,7 +20,8 @@ sections:
     h: "Recent additions"
     items:
       - { h: "A daily site list for Türkiye", d: "With a list renewed every day by Stratum Intel, Web Filter also blocks harmful Turkish content and the copies that change their number.", u: "/stratum-intel/" }
-      - { h: "High Availability", d: "Two devices work as one firewall, with settings and connections kept in sync.", u: "/manual/system-high-availability/" }
+      - { h: "Stratum Threat Hunter", d: "Blocks newly opened phishing and scam sites. It is on trial and comes switched off.", u: "/stratum-intel/#hunter" }
+      - { h: "High Availability", d: "Two devices work as one firewall. The VPN also comes back by itself after a takeover.", u: "/manual/system-high-availability/" }
       - { h: "AI Assistant that prepares changes", d: "It prepares rules, port forwards and aliases, and you approve them.", u: "/product/ai-assistant/" }
       - { h: "Zero-Day Protection", d: "Recognises harmful files without a signature by their structure.", u: "/manual/security-zero-day-protection/" }
       - { h: "Trusted Devices", d: "Keeps devices such as smart TVs outside the filters.", u: "/manual/security-trusted-devices/" }
@@ -48,10 +49,27 @@ sections:
 <section class="si-hero" aria-labelledby="si-h">
 <h3 id="si-h">Our own web filter for Türkiye, and our own threat hunter</h3>
 <p>Ready-made foreign lists often miss Turkish betting sites, the copies that change their name every week, and fraud aimed at people in Türkiye. So we built our own system for Stratum FW, which reads the sites people in Türkiye really visit, one by one: <strong>Stratum Intel</strong>. <a href="/stratum-intel/">Read how it works</a></p>
-<dl><div><dt>sites on Stratum Intel’s list to review, still in progress</dt><dd>350,000</dd></div><div><dt>of the 7,340 betting and adult sites we checked were missing from the ready-made lists we use</dt><dd>69%</dd></div><div><dt>names that can be blocked, including the next numbers of those sites</dt><dd>61,443</dd></div><div><dt>a new list, without waiting for a new version</dt><dd>Every day</dd></div></dl>
-<div class="si-two"><div><h4>Web Filter: worldwide lists, with a layer for Türkiye on top</h4><p>International lists with hundreds of thousands of addresses work together with the daily list we make for Türkiye.</p><ul><li>Two separate AI models read the page of a site. Both must reach the same result.</li><li>Betting sites that change their number are blocked together with their next addresses. About 450 betting families are recognised by name.</li><li>Public bodies and the best-known clean sites cannot get into a dangerous category.</li><li>The list is signed. A list with a wrong signature is not used.</li></ul></div><div><h4>Threat hunter: watches sites as they open</h4><p>Fraud sites often live for only a few days. By the time they reach the ready-made lists, the damage may be done. The hunter looks for them as soon as they open.</p><ul><li>Watches new site certificates and newly registered domain names all day.</li><li>Picks out names that imitate banks, public services, carriers and shops.</li><li>Opens the page and reads it. A suspicious name alone is not enough.</li><li><strong>Now in its observation phase:</strong> we are verifying what it finds, and it does not block yet. Today, harmful sites are blocked by DNS Security.</li></ul></div></div>
-<p class="si-note">Figures as of 26 December 2026. The sites to review are chosen from Google’s Chrome UX Report (CC BY 4.0). Your firewall only downloads the list: visited sites and user data are never sent to us.</p>
+<dl><div><dt>sites reviewed; the first round of the most visited sites in Türkiye is complete</dt><dd>452,000</dd></div><div><dt>of the 7,340 betting and adult sites we checked were missing from the ready-made lists we use</dt><dd>69%</dd></div><div><dt>names in the daily list, including the next numbers of those sites</dt><dd>276,000</dd></div><div><dt>a new list, without waiting for a new version</dt><dd>Every day</dd></div></dl>
+<div class="si-two"><div><h4>Web Filter: worldwide lists, with a layer for Türkiye on top</h4><p>International lists with hundreds of thousands of addresses work together with the daily list we make for Türkiye.</p><ul><li>Two separate AI models read the page of a site. Both must reach the same result.</li><li>Betting sites that change their number are blocked together with their next addresses. About 450 betting families are recognised by name.</li><li>Public bodies and the best-known clean sites cannot get into a dangerous category.</li><li>The list is signed. A list with a wrong signature is not used.</li></ul></div><div><h4>Threat hunter: watches sites as they open</h4><p>Fraud sites often live for only a few days. By the time they reach the ready-made lists, the damage may be done. The hunter looks for them as soon as they open.</p><ul><li>Watches new site certificates and newly registered domain names all day.</li><li>Picks out names that imitate banks, public services, carriers and shops.</li><li>Opens the page and reads it. A suspicious name alone is not enough.</li><li><strong>It blocks now.</strong> The finds it is surest of reach the firewall once an hour. In its first three days it caught 12 sites before they were on the list of USOM, Türkiye’s national cyber incident response centre.</li><li>It is on trial and comes switched off. Turn on <strong>Stratum Threat Hunter</strong> under Security &gt; DNS Security.</li></ul></div></div>
+<p class="si-note">Figures as of 28 December 2026; the 69% as of 26 December 2026. The sites to review are chosen from Google’s Chrome UX Report (CC BY 4.0). Your firewall only downloads the list: visited sites and user data are never sent to us.</p>
 </section>
+<h3 class="dl-cl-ver">0.55.28 – 0.55.31 — 28 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>High Availability: the VPN comes back by itself after a takeover.</strong> In our test, the VPN was running on the secondary 25 seconds after the primary lost its power. Handing back took 5 seconds. The password was not asked again.</li>
+<li>Panel and VPN users, OpenVPN certificates, WireGuard keys and the certificates of the Block Page and Download Control are sent to the secondary, encrypted, within a minute after a change.</li>
+<li>OpenVPN answers from the shared WAN address. VPN users get the shared address as DNS server too, so names keep working after a takeover.</li>
+<li>Every start of the VPN server is checked. If it does not run, Apply says FAILED.</li>
+<li><strong>You can leave the page while an Apply is running.</strong> “Keep changes” no longer appears by mistake. The progress and the result are shown on whichever page you are on.</li>
+<li>Not sent to the secondary yet: IPsec and site-to-site keys, the panel’s own web certificate and captive portal users.</li>
+</ul>
+<h3 class="dl-cl-ver">0.55.26 – 0.55.27 — 27 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>A new category in DNS Security: Stratum Threat Hunter (on trial).</strong> It blocks new phishing and scam sites found by our own hunter. It is off after the update, and nothing changes until you switch it on.</li>
+<li>The firewall takes new finds once an hour. The list is signed. Public bodies and well-known sites cannot be in it.</li>
+<li>The Threat log shows under this name only the sites that no other list knew.</li>
+<li>Block Page has a page of its own under Security. Web Filter, Application Control and DNS Security use it.</li>
+<li>Country lists moved to the <strong>Country groups</strong> tab of Firewall &gt; Aliases. The groups you made stay as they are, and old links still work.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.24 – 0.55.25 — 26 December 2026</h3>
 <ul class="dl-cl-list">
 <li><strong>Our own site list for Türkiye:</strong> betting, adult, piracy, games, dating, shopping and more. It completes the ready-made lists.</li>
