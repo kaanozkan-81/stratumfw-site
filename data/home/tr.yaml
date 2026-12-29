@@ -96,6 +96,7 @@ family:
     - { n: "Stratum Hotspot", u: "/hotspot/", d: "Birden fazla binanın misafir Wi-Fi girişlerini tek yerden yöneten bulut paneli.", g: "Bizimle iletişime geçin." }
     - { n: "Stratum SOC", u: "/soc/", d: "Sunuculara yapılan girişleri ve saldırıları izleyip uyaran yazılım.", g: "Bizimle iletişime geçin." }
     - { n: "Stratum Central", u: "/central/", d: "Birden fazla Stratum FW'nin durumunu tek listede gösteren merkezi izleme.", g: "Güvenlik duvarının panelinden bağlanır." }
+    - { n: "Stratum Analiz", u: "/web-analiz/", d: "Web sitenize gelen gerçek kişileri robotlardan ayıran ziyaretçi analizi.", g: "Bizimle iletişime geçin." }
     - { n: "Cloud Edition", u: "/plusclouds/", d: "Bulut sunucularınızı koruyan ayrı sürüm. Özellikleri standart sürümden farklıdır.", g: "PlusClouds bulutunda sunulur." }
 plans:
   title: "Yardıma mı ihtiyacınız var?"

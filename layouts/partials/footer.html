@@ -48,6 +48,7 @@
           <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
           <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
           <li><a href="{{ $p }}/central/">Stratum Central</a></li>
+          <li><a href="{{ if $isTR }}/tr/web-analiz/{{ else }}/web-analytics/{{ end }}">{{ if $isTR }}Stratum Analiz{{ else }}Stratum Analytics{{ end }}</a></li>
           <li><a href="{{ $p }}/plusclouds/">Cloud Edition</a></li>
         </ul>
       </div>

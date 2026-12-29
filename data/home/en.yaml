@@ -96,6 +96,7 @@ family:
     - { n: "Stratum Hotspot", u: "/hotspot/", d: "A cloud panel that manages guest Wi-Fi sign-ins for several buildings in one place.", g: "Get in touch with us." }
     - { n: "Stratum SOC", u: "/soc/", d: "Software that watches sign-ins and attacks on your servers and warns you.", g: "Get in touch with us." }
     - { n: "Stratum Central", u: "/central/", d: "Central monitoring that shows the state of several Stratum FW devices in one list.", g: "Connected from the panel of the firewall." }
+    - { n: "Stratum Analytics", u: "/web-analytics/", d: "Visitor analytics that tells the real people on your website from robots.", g: "Get in touch with us." }
     - { n: "Cloud Edition", u: "/plusclouds/", d: "A separate version that protects your cloud servers. Its features differ from the standard version.", g: "Offered on the PlusClouds cloud." }
 plans:
   title: "Need help?"

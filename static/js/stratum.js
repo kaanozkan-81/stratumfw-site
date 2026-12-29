@@ -9,6 +9,16 @@
       if (e.key === "Escape" && header.classList.contains("is-open")) { burger.click(); burger.focus(); }
     });
   }
+  var who = document.querySelector("[data-who]");
+  if (who) {
+    var picks = who.querySelectorAll("[data-v]"), cases = who.querySelectorAll(".wh-case");
+    picks.forEach(function (b, i) {
+      b.addEventListener("click", function () {
+        picks.forEach(function (x, j) { x.setAttribute("aria-pressed", i === j ? "true" : "false"); });
+        cases.forEach(function (c, j) { c.hidden = i !== j; });
+      });
+    });
+  }
   var cx = document.querySelector("[data-central]");
   if (cx) {
     var log = cx.querySelector(".cx-log"), allow = cx.querySelector(".cx-allow input"), ops = cx.querySelectorAll("[data-op]"), timers = [];

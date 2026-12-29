@@ -1,0 +1,16 @@
+{{- /* "Person or robot?" on the Stratum Analiz page. Pick a visitor, see the evidence and where it lands. */ -}}
+{{- $s := .s -}}
+<div class="wh" data-who>
+  <div class="wh-pick" role="group" aria-label="{{ $s.pick }}">
+    {{- range $i, $v := $s.visitors }}<button type="button" data-v="{{ $i }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}"><b>{{ $v.n }}</b><span>{{ $v.d }}</span></button>{{ end -}}
+  </div>
+  <div class="wh-out" aria-live="polite">
+    {{- range $i, $v := $s.visitors }}
+    <div class="wh-case is-{{ $v.r }}"{{ if ne $i 0 }} hidden{{ end }}>
+      <ul>{{ range $j, $e := $v.e }}<li class="{{ if $e.ok }}is-ok{{ else }}is-no{{ end }}" style="--i:{{ $j }}">{{ $e.t }}</li>{{ end }}</ul>
+      <div class="wh-scale" style="--p:{{ $v.p }}%" aria-hidden="true"><i></i><span>{{ $s.robot }}</span><span>{{ $s.unsure }}</span><span>{{ $s.person }}</span></div>
+      <p><b>{{ if eq $v.r "person" }}{{ $s.person }}{{ else if eq $v.r "robot" }}{{ $s.robot }}{{ else }}{{ $s.unsure }}{{ end }}.</b> {{ $v.a }}</p>
+    </div>
+    {{- end }}
+  </div>
+</div>

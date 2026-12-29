@@ -71,6 +71,8 @@
         <div class="topo-fw"><img src="/images/logo.svg" alt="" width="34" height="34"><b>{{ .fw.n }}</b><span>{{ .fw.d }}</span></div>
         <ul class="topo-row topo-down">{{ range .down }}<li><b>{{ .n }}</b><span>{{ .d }}</span></li>{{ end }}</ul>
       </div>
+      {{- else if eq .type "who" }}
+      {{ partial "who.html" (dict "s" $s) }}
       {{- else if eq .type "central" }}
       {{ partial "central.html" (dict "s" $s) }}
       {{- else if eq .type "faq" }}

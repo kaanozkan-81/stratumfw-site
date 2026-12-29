@@ -53,6 +53,7 @@
             <li><a href="{{ $p }}/hotspot/">Stratum Hotspot</a></li>
             <li><a href="{{ $p }}/soc/">Stratum SOC</a></li>
             <li><a href="{{ $p }}/central/">Stratum Central</a></li>
+            <li><a href="{{ if $isTR }}/tr/web-analiz/{{ else }}/web-analytics/{{ end }}">{{ if $isTR }}Stratum Analiz{{ else }}Stratum Analytics{{ end }}</a></li>
             <li><a href="{{ $p }}/plusclouds/">Cloud Edition</a></li>
             <li><a href="https://hotspot.stratumfw.com" target="_blank" rel="noopener">{{ if $isTR }}Hotspot paneline giriş{{ else }}Sign in to Hotspot{{ end }}</a></li>
             <li><a href="https://central.stratumfw.com" target="_blank" rel="noopener">{{ if $isTR }}Central paneline giriş{{ else }}Sign in to Central{{ end }}</a></li>
