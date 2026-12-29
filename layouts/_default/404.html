@@ -1,26 +1,22 @@
 {{ define "main" }}
-<section class="hero" style="min-height: 60vh; display: flex; align-items: center;">
-  <div class="wrap" style="text-align: center;">
-    <div class="hero-badge" style="background: rgba(245, 158, 11, 0.15); color: #D97706; border: 1px solid rgba(245, 158, 11, 0.3);">
-      {{ if eq .Lang "tr" }}Hata 404{{ else }}Error 404{{ end }}
-    </div>
-    <h1 style="font-size: 56px; margin-bottom: 20px;">
-      {{ if eq .Lang "tr" }}Sayfa Bulunamadı{{ else }}Page Not Found{{ end }}
-    </h1>
-    <p style="font-size: 18px; max-width: 600px; margin: 0 auto 32px auto; color: #4B5563;">
-      {{ if eq .Lang "tr" }}
-        Aradığınız sayfa silinmiş, taşınmış veya hiç var olmamış olabilir. Aşağıdaki bağlantılardan devam edebilirsiniz.
-      {{ else }}
-        The page you're looking for has been removed, renamed, or never existed. You can continue from the links below.
-      {{ end }}
-    </p>
-    <div class="hero-ctas">
-      <a href="{{ if eq .Lang "tr" }}/tr/{{ else }}/{{ end }}" class="btn btn-primary">
-        {{ if eq .Lang "tr" }}Ana Sayfaya Dön{{ else }}Back to Home{{ end }}
-      </a>
-      <a href="{{ if eq .Lang "tr" }}/tr/resources/documentation/{{ else }}/resources/documentation/{{ end }}" class="btn btn-secondary">
-        {{ if eq .Lang "tr" }}Dokümantasyon{{ else }}Documentation{{ end }}
-      </a>
+{{- $tr := eq .Site.Language.Lang "tr" -}}{{- $p := cond $tr "/tr" "" }}
+<section class="page-header">
+  <div class="wrap">
+    <h1>{{ if $tr }}Bu sayfa bulunamadı{{ else }}This page was not found{{ end }}</h1>
+    <p class="lead">{{ if $tr }}Adres değişmiş veya yanlış yazılmış olabilir. Aradığınız konu büyük olasılıkla aşağıdaki sayfalardan birinde.{{ else }}The address may have changed or been mistyped. What you are looking for is probably on one of the pages below.{{ end }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="prose">
+      <ul>
+        <li><a href="{{ $p }}/">{{ if $tr }}Ana sayfa{{ else }}Home page{{ end }}</a></li>
+        <li><a href="{{ $p }}/download/">{{ if $tr }}Stratum FW'yi indirin{{ else }}Download Stratum FW{{ end }}</a></li>
+        <li><a href="{{ $p }}/manual/">{{ if $tr }}Kullanım kılavuzu{{ else }}User manual{{ end }}</a></li>
+        <li><a href="{{ $p }}/download/#changelog">{{ if $tr }}Sürüm notları{{ else }}Release notes{{ end }}</a></li>
+        <li><a href="{{ $p }}/blog/">Blog</a></li>
+        <li><a href="{{ $p }}/company/contact/">{{ if $tr }}Bize ulaşın{{ else }}Contact us{{ end }}</a></li>
+      </ul>
     </div>
   </div>
 </section>

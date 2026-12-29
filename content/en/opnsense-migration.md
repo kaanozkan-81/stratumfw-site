@@ -5,6 +5,8 @@ seo_title: "OPNsense Migration: Import config.xml, Firewall Rules and OpenVPN"
 description: "Import your OPNsense config.xml into Stratum FW: interfaces, firewall rules, NAT, DHCP, DNS and OpenVPN. What is not carried over, and how to go back."
 lead: "Upload the config.xml you downloaded from OPNsense and see the result on screen first. The profiles on your OpenVPN users' computers stay the same."
 url: "/opnsense-migration/"
+aliases:
+  - "/resources/documentation/opnsense-migration/"
 translationKey: "opnsense-migration-page"
 actions:
   - { t: "Download Stratum FW", u: "/download/" }

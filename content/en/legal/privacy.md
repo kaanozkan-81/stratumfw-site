@@ -2,7 +2,7 @@
 title: "Privacy Policy"
 lead: "Which information we process on stratumfw.com and in the Stratum products, and why."
 ---
-**Last updated: 28 December 2026**
+**Last updated: 29 December 2026**
 
 This policy explains how Stratum Security ("we") handles information on the **stratumfw.com** website, in the Stratum FW software and in the related services.
 
@@ -14,13 +14,19 @@ This policy explains how Stratum Security ("we") handles information on the **st
 
 ## Website
 
-**Google Analytics 4.** We use it to understand how the site is used. Analytics cookies are set only if you choose **Accept** in the cookie notice. The data is processed by Google.
+**Google Analytics 4.** We use it to understand how the site is used. It is loaded, and uses cookies, only if you choose **Accept** in the cookie notice. It does not run if you have not chosen yet or have rejected it. The data is processed by Google.
 
-**Our own visit counter.** It runs on our server. It records the page you open, the link you came from, the time you spend on the page, your IP address, browser type, language, time zone and screen size. To recognise your browser again it uses a random number that is valid for one year (`stratum_vid`) and, if you came through a campaign link, a `stratum_utm` cookie that is valid for 30 days. We do not share these records with third parties or use them for advertising.
+**Our own visit counter.** It runs on our server. It records the page you open, the link you came from, the time you spend on the page, your IP address, browser type, language, time zone and screen size. We do not share these records with third parties or use them for advertising. Your choice decides how the counter works:
 
-**Server logs.** We keep access logs for security and operation: IP address, date and time, requested address and browser information.
+- **You have not chosen yet:** The visit is counted, but the counter stores nothing in your browser.
+- **Accept:** To recognise your browser again, a random number that is valid for one year (`stratum_vid`) is used and, if you came through a campaign link, a `stratum_utm` cookie that is valid for 30 days.
+- **Reject:** The counter stops, and that number and cookie are deleted from your browser.
 
-**Live demo.** It asks for no registration and is read-only. The demo pages are part of the counter and the server logs described above.
+**Your cookie choice.** We keep it in a `stratum_consent` cookie that is valid for one year and in your browser's local storage (`cookie_consent`). If you change your mind, use the **Cookie preferences** link at the bottom of every page. <button type="button" class="link-btn" data-cookie-settings>Open cookie preferences</button>
+
+**Server logs.** We keep access logs for security, operation and visit statistics: IP address, date and time, requested address and browser information. They do not depend on your cookie choice.
+
+**Live demo.** It asks for no registration and is read-only. The demo pages are part of the counter and the server logs described above, and follow the cookie choice you make on this site.
 
 ## Update server
 

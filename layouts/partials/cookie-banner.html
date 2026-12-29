@@ -1,65 +1,36 @@
-<div id="cookie-banner" class="cookie-banner" style="display: none;">
+{{- $tr := eq .Lang "tr" -}}
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="{{ if $tr }}Çerez tercihleri{{ else }}Cookie preferences{{ end }}" hidden>
   <div class="cookie-content">
     <p>
-      {{ if eq .Lang "tr" }}
-        Web sitemizde deneyiminizi iyileştirmek için çerezler (Google Analytics) kullanıyoruz. Detaylar için <a href="/tr/legal/privacy/">Gizlilik Politikamıza</a> göz atın.
-      {{ else }}
-        We use cookies (Google Analytics) to improve your experience on our website. See our <a href="/legal/privacy/">Privacy Policy</a> for details.
-      {{ end }}
+      {{- if $tr -}}
+        Sitemizin nasıl kullanıldığını Google Analytics ve kendi ziyaret sayacımızla ölçüyoruz. Kabul ederseniz tarayıcınızı yeniden tanımak için çerez kullanılır. Reddederseniz ikisi de çalışmaz. <a href="/tr/legal/privacy/">Gizlilik politikası</a>
+      {{- else -}}
+        We measure how our site is used with Google Analytics and our own visit counter. If you accept, cookies are used to recognise your browser again. If you reject, neither of them runs. <a href="/legal/privacy/">Privacy policy</a>
+      {{- end -}}
     </p>
+    <p class="cookie-now" data-granted="{{ if $tr }}Şu anki seçiminiz: kabul edildi.{{ else }}Your current choice: accepted.{{ end }}" data-denied="{{ if $tr }}Şu anki seçiminiz: reddedildi.{{ else }}Your current choice: rejected.{{ end }}" hidden></p>
   </div>
   <div class="cookie-actions">
-    <button id="cookie-reject" class="btn btn-secondary btn-sm">
-      {{ if eq .Lang "tr" }}Reddet{{ else }}Reject{{ end }}
-    </button>
-    <button id="cookie-accept" class="btn btn-primary btn-sm">
-      {{ if eq .Lang "tr" }}Kabul Et{{ else }}Accept{{ end }}
-    </button>
+    <button type="button" id="cookie-reject" class="btn btn-secondary btn-sm">{{ if $tr }}Reddet{{ else }}Reject{{ end }}</button>
+    <button type="button" id="cookie-accept" class="btn btn-primary btn-sm">{{ if $tr }}Kabul Et{{ else }}Accept{{ end }}</button>
   </div>
 </div>
-
 <script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const banner = document.getElementById('cookie-banner');
-    const acceptBtn = document.getElementById('cookie-accept');
-    const rejectBtn = document.getElementById('cookie-reject');
-    const consent = localStorage.getItem('cookie_consent');
-
-    // Eğer daha önce kabul edildiyse GA4 izinlerini güncelle
-    if (consent === 'granted') {
-      if (typeof gtag === 'function') {
-        gtag('consent', 'update', {
-          'ad_storage': 'granted',
-          'ad_user_data': 'granted',
-          'ad_personalization': 'granted',
-          'analytics_storage': 'granted'
-        });
-      }
-    }
-
-    // Eğer henüz seçim yapılmadıysa banner'ı göster
-    if (!consent) {
-      banner.style.display = 'flex';
-    }
-
-    // Kabul Et butonu
-    acceptBtn.addEventListener('click', function() {
-      localStorage.setItem('cookie_consent', 'granted');
-      if (typeof gtag === 'function') {
-        gtag('consent', 'update', {
-          'ad_storage': 'granted',
-          'ad_user_data': 'granted',
-          'ad_personalization': 'granted',
-          'analytics_storage': 'granted'
-        });
-      }
-      banner.style.display = 'none';
-    });
-
-    // Reddet butonu
-    rejectBtn.addEventListener('click', function() {
-      localStorage.setItem('cookie_consent', 'denied');
-      banner.style.display = 'none';
-    });
+(function () {
+  var box = document.getElementById("cookie-banner"), now = box.querySelector(".cookie-now");
+  function show(manual) {
+    var c = stratumConsent.get();
+    now.hidden = !c;
+    now.textContent = c ? now.getAttribute("data-" + c) : "";
+    box.hidden = false;
+    if (manual) document.getElementById("cookie-accept").focus();
+  }
+  function choose(v) { stratumConsent.set(v); box.hidden = true; }
+  document.getElementById("cookie-accept").onclick = function () { choose("granted"); };
+  document.getElementById("cookie-reject").onclick = function () { choose("denied"); };
+  document.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest("[data-cookie-settings]")) show(true);
   });
+  if (!stratumConsent.get()) show(false);
+})();
 </script>

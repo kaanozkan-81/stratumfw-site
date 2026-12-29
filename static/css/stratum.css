@@ -53,6 +53,8 @@
 .sfw-footer-col a, .sfw-footer-legal a { display: inline-block; padding: 5px 0; color: inherit; text-decoration: none; }
 .sfw-footer-col a:hover, .sfw-footer-legal a:hover { color: #fff; text-decoration: underline; }
 .sfw-footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 28px; margin-top: 44px; padding-top: 20px; border-top: 1px solid #1f3a48; font-size: 14px; }
+.sfw-footer-legal button { padding: 5px 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.sfw-footer-legal button:hover { color: #fff; text-decoration: underline; }
 .sfw-footer-legal { display: flex; flex-wrap: wrap; gap: 22px; }
 
 /* ---------- home ---------- */
@@ -470,3 +472,5 @@ body { font-family: var(--st-font); color: var(--st-ink); }
 .home .wh-case p { margin: 24px 0 0; max-width: none; font-size: 18px; color: #fff; }
 @media (max-width: 900px) { .wh { grid-template-columns: minmax(0, 1fr); } .wh-out { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .wh-case li, .wh-scale i { animation: none; } }
+.link-btn { padding: 0; border: 0; background: none; color: var(--st-rust); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+.cookie-content .cookie-now { margin-top: 4px; font-weight: 600; }

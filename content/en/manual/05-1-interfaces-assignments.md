@@ -6,6 +6,7 @@ weight: 50
 chapter_num: "05.1"
 url: "/manual/interfaces-assignments/"
 aliases:
+  - "/resources/documentation/network-basics/"
   - "/manual/interfaces-vlans/"
   - "/manual/05-02-interfaces-vlans/"
   - "/manual/05-01-interfaces-assignments/"

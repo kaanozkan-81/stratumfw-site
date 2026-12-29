@@ -1,25 +1,54 @@
 <head>
-  <!-- Google tag (gtag.js) with Consent Mode v2 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FKM9BDBY1L"></script>
+  <meta charset="UTF-8">
+  <!-- Google Analytics is loaded only after the visitor accepts. The choice is also kept in a cookie so that the other stratumfw.com pages follow it. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('consent', 'default', {
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied',
-      'analytics_storage': 'denied'
-    });
-    gtag('config', 'G-FKM9BDBY1L');
+    var stratumConsent = (function () {
+      var GA = "G-FKM9BDBY1L", loaded = false, tail = location.protocol === "https:" ? "; Secure" : "";
+      var dom = /(^|\.)stratumfw\.com$/.test(location.hostname) ? "; Domain=.stratumfw.com" : "";
+      function cookie(n, v, age) { document.cookie = n + "=" + v + "; Path=/; Max-Age=" + age + "; SameSite=Lax" + dom + tail; }
+      function get() {
+        var m = document.cookie.match(/(?:^|;\s*)stratum_consent=(granted|denied)/), c = m ? m[1] : "";
+        if (!c) { try { c = localStorage.getItem("cookie_consent") || ""; } catch (e) {} }
+        return c === "granted" || c === "denied" ? c : "";
+      }
+      function keep(v) {
+        cookie("stratum_consent", v, 31536000);
+        try { localStorage.setItem("cookie_consent", v); } catch (e) {}
+      }
+      function load() {
+        window["ga-disable-" + GA] = false;
+        if (loaded) return;
+        loaded = true;
+        gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+        gtag("js", new Date());
+        gtag("config", GA);
+        var s = document.createElement("script");
+        s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA;
+        document.head.appendChild(s);
+      }
+      function stop() {
+        window["ga-disable-" + GA] = true;
+        (document.cookie.match(/(?:^|;\s*)_ga[^=;]*/g) || []).forEach(function (n) { cookie(n.replace(/^;?\s*/, ""), "", 0); });
+      }
+      function set(v) {
+        keep(v);
+        if (v === "granted") load(); else stop();
+        window.dispatchEvent(new CustomEvent("stratum-consent", { detail: v }));
+      }
+      var c = get();
+      if (c) keep(c);
+      if (c === "granted") load(); else stop();
+      return { get: get, set: set };
+    })();
   </script>
-  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ with .Params.seoTitle }}{{ . }}{{ else }}{{ if .IsHome }}{{ if eq .Site.Language.Lang "tr" }}Stratum FW: Ücretsiz Kurumsal Güvenlik Duvarı (Firewall) ve VPN{{ else }}Stratum FW: Free Business Firewall, VPN and Threat Protection{{ end }}{{ else }}{{ with .Params.seo_title }}{{ . }}{{ else }}{{ if .IsHome }}{{ if eq .Site.Language.Lang "tr" }}Stratum Firewall — Ücretsiz ve Aboneliksiz FreeBSD 15.1 Güvenlik Duvarı İşletim Sistemi{{ else }}Stratum Firewall — Free, Subscription-Free FreeBSD 15.1 Firewall OS (pf, FastAPI & ZFS){{ end }}{{ else }}{{ if .IsHome }}{{ .Site.Title }} — {{ .Site.Params.tagline }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}{{ end }}{{ end }}{{ end }}{{ end }}</title>
   {{ with .Params.seoDescription }}<meta name="description" content="{{ . }}">{{ else }}{{ if .IsHome }}<meta name="description" content="{{ if eq .Site.Language.Lang "tr" }}Kendi donanımınıza veya sanal makinenize kurduğunuz ücretsiz güvenlik duvarı: yedi koruma katmanı, OpenVPN, WireGuard, IPsec, trafik kayıtları ve High Availability.{{ else }}A free firewall for your own hardware or virtual machine: seven layers of protection, OpenVPN, WireGuard, IPsec, traffic records and High Availability.{{ end }}">{{ else }}<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">{{ end }}{{ end }}
   <meta name="theme-color" content="#0f2733">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
-  <link rel="canonical" href="{{ .Permalink }}">
+  {{ if eq .Kind "404" }}<meta name="robots" content="noindex">{{ else }}<link rel="canonical" href="{{ .Permalink }}">{{ end }}
   <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
   {{- range .Translations }}
   <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">

@@ -2518,6 +2518,7 @@ img{max-width:100%; display:block;}
     box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
     flex-wrap: wrap;
 }
+.cookie-banner[hidden] { display: none; }
 .cookie-content {
     flex: 1;
     min-width: 280px;
@@ -2529,7 +2530,7 @@ img{max-width:100%; display:block;}
     line-height: 1.5;
 }
 .cookie-content a {
-    color: #F59E0B;
+    color: #B45309;
     text-decoration: underline;
     font-weight: 600;
 }

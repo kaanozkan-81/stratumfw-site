@@ -5,6 +5,8 @@ seo_title: "OPNsense'ten Geçiş: config.xml ile Kuralları ve OpenVPN'i Taşım
 description: "OPNsense config.xml dosyanızı Stratum FW'ye aktarın: arayüzler, kurallar, NAT, DHCP, DNS ve OpenVPN. Nelerin taşınmadığı ve geri dönüş planı."
 lead: "OPNsense'ten indirdiğiniz config.xml dosyasını yükler, sonucu önce ekranda görürsünüz. OpenVPN kullanıcılarınızın bilgisayarındaki profil değişmez."
 url: "/tr/opnsense-gecisi/"
+aliases:
+  - "/tr/resources/documentation/opnsense-migration/"
 translationKey: "opnsense-migration-page"
 actions:
   - { t: "Stratum FW'yi indirin", u: "/download/" }

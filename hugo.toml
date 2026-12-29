@@ -4,6 +4,9 @@ defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
+[frontmatter]
+  lastmod = ["lastmod", "updated", ":default"]
+
 [languages]
   [languages.en]
     contentDir = 'content/en'
