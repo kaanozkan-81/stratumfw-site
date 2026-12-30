@@ -2,9 +2,9 @@
 title: "Gizlilik Politikası"
 lead: "stratumfw.com ve Stratum ürünlerinde hangi bilgileri, neden işlediğimiz."
 ---
-**Son güncelleme: 29 Aralık 2026**
+**Son güncelleme: 30 Aralık 2026**
 
-Bu politika, Stratum Security'nin ("biz") **stratumfw.com** sitesinde, Stratum FW yazılımında ve bağlı hizmetlerde bilgileri nasıl işlediğini açıklar.
+Bu politika, Stratum FW'nin geliştiricisi ve sahibi Kaan Özkan'ın ("biz") **stratumfw.com** sitesinde, Stratum FW yazılımında ve bağlı hizmetlerde bilgileri nasıl işlediğini açıklar. Kanunun istediği ayrıntılar, saklama süreleri ve haklarınızın tam listesi [KVKK aydınlatma metni](/tr/legal/kvkk/) sayfasındadır.
 
 ## Kısaca
 
@@ -14,9 +14,7 @@ Bu politika, Stratum Security'nin ("biz") **stratumfw.com** sitesinde, Stratum F
 
 ## Web sitesi
 
-**Google Analytics 4.** Sitenin nasıl kullanıldığını anlamak için kullanırız. Yalnızca çerez bildiriminde **Kabul Et** derseniz yüklenir ve çerez kullanır. Seçim yapmadıysanız veya reddettiyseniz çalışmaz. Veriler Google tarafından işlenir.
-
-**Kendi ziyaret sayacımız.** Sunucumuzda çalışır. Açtığınız sayfayı, geldiğiniz bağlantıyı, sayfada kaldığınız süreyi, IP adresinizi, tarayıcı türünüzü, dilinizi, saat diliminizi ve ekran boyutunuzu kaydeder. Bu kayıtları üçüncü taraflarla paylaşmaz, reklam için kullanmayız. Sayacın nasıl çalışacağını seçiminiz belirler:
+**Ziyaret sayacımız.** Kendi sunucumuzda çalışır. Açtığınız sayfayı, geldiğiniz bağlantıyı, sayfada kaldığınız süreyi, IP adresinizi, tarayıcı türünüzü, dilinizi, saat diliminizi ve ekran boyutunuzu kaydeder. Bu kayıtları reklam için kullanmaz, satmayız ve en fazla 6 ay saklarız. Sayacın nasıl çalışacağını seçiminiz belirler:
 
 - **Seçim yapmadıysanız:** Ziyaret sayılır, ancak sayaç tarayıcınıza hiçbir şey kaydetmez.
 - **Kabul Et:** Tarayıcınızı yeniden tanımak için bir yıl geçerli rastgele bir numara (`stratum_vid`), bir tanıtım bağlantısından geldiyseniz 30 gün geçerli `stratum_utm` çerezi kullanılır.
@@ -24,13 +22,15 @@ Bu politika, Stratum Security'nin ("biz") **stratumfw.com** sitesinde, Stratum F
 
 **Çerez tercihiniz.** Seçiminizi bir yıl geçerli `stratum_consent` çerezinde ve tarayıcınızın yerel deposunda (`cookie_consent`) saklarız. Fikrinizi değiştirirseniz her sayfanın altındaki **Çerez tercihleri** bağlantısını kullanın. <button type="button" class="link-btn" data-cookie-settings>Çerez tercihlerini aç</button>
 
-**Sunucu kayıtları.** Güvenlik, işletim ve ziyaret istatistikleri için erişim kayıtları tutarız: IP adresi, tarih ve saat, istenen adres ve tarayıcı bilgisi. Bu kayıtlar çerez tercihinizden bağımsızdır.
+**Sunucu kayıtları.** Güvenlik, işletim ve ziyaret istatistikleri için erişim kayıtları tutarız: IP adresi, tarih ve saat, istenen adres ve tarayıcı bilgisi. Bu kayıtlar çerez tercihinizden bağımsızdır ve en fazla 6 ay saklanır.
 
-**Canlı demo.** Kayıt istemez ve salt okunur çalışır. Demo sayfaları da yukarıdaki sayaç ve sunucu kayıtlarına dahildir ve bu sitede yaptığınız çerez seçimine uyar.
+**Cloudflare.** Site trafiği, saldırılara karşı koruma ve hız için Cloudflare üzerinden geçer. IP adresiniz ve bağlantı bilgileriniz Cloudflare'in yurt dışındaki sunucularında işlenebilir.
+
+**Canlı demo.** Kayıt istemez ve örnek verilerle çalışır. Demo sayfaları da yukarıdaki sayaç ve sunucu kayıtlarına dahildir ve bu sitede yaptığınız çerez seçimine uyar.
 
 ## Güncelleme sunucusu
 
-Stratum FW yeni sürüm, koruma listesi veya paket almak için `update.stratumfw.com` adresine bağlanır. Sunucumuz bu bağlantının IP adresini, zamanını ve indirilen dosyayı kaydeder. Bunu hizmeti işletmek, sürüm dağılımını görmek ve çalışan kurulum sayısını tahmin etmek için kullanırız. Cihaz bize ağınızdaki kullanıcıları, ziyaret edilen siteleri veya trafik kayıtlarını göndermez.
+Stratum FW yeni sürüm, koruma listesi veya paket almak için `update.stratumfw.com` adresine bağlanır. Sunucumuz bu bağlantının IP adresini, zamanını ve indirilen dosyayı kaydeder. Bunu hizmeti işletmek, sürüm dağılımını görmek ve çalışan kurulum sayısını tahmin etmek için kullanır, en fazla 6 ay saklarız. Cihaz bize ağınızdaki kullanıcıları, ziyaret edilen siteleri veya trafik kayıtlarını göndermez.
 
 ## Hesapla kullanılan hizmetler
 

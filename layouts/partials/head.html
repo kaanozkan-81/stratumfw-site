@@ -1,11 +1,9 @@
 <head>
   <meta charset="UTF-8">
-  <!-- Google Analytics is loaded only after the visitor accepts. The choice is also kept in a cookie so that the other stratumfw.com pages follow it. -->
+  <!-- The visitor's cookie choice. It is also kept in a cookie so that the other stratumfw.com pages follow it. -->
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
     var stratumConsent = (function () {
-      var GA = "G-FKM9BDBY1L", loaded = false, tail = location.protocol === "https:" ? "; Secure" : "";
+      var tail = location.protocol === "https:" ? "; Secure" : "";
       var dom = /(^|\.)stratumfw\.com$/.test(location.hostname) ? "; Domain=.stratumfw.com" : "";
       function cookie(n, v, age) { document.cookie = n + "=" + v + "; Path=/; Max-Age=" + age + "; SameSite=Lax" + dom + tail; }
       function get() {
@@ -17,29 +15,14 @@
         cookie("stratum_consent", v, 31536000);
         try { localStorage.setItem("cookie_consent", v); } catch (e) {}
       }
-      function load() {
-        window["ga-disable-" + GA] = false;
-        if (loaded) return;
-        loaded = true;
-        gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
-        gtag("js", new Date());
-        gtag("config", GA);
-        var s = document.createElement("script");
-        s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA;
-        document.head.appendChild(s);
-      }
-      function stop() {
-        window["ga-disable-" + GA] = true;
-        (document.cookie.match(/(?:^|;\s*)_ga[^=;]*/g) || []).forEach(function (n) { cookie(n.replace(/^;?\s*/, ""), "", 0); });
-      }
       function set(v) {
         keep(v);
-        if (v === "granted") load(); else stop();
         window.dispatchEvent(new CustomEvent("stratum-consent", { detail: v }));
       }
+      // cookies left by the Google Analytics that the site used until December 2026
+      (document.cookie.match(/(?:^|;\s*)_ga[^=;]*/g) || []).forEach(function (n) { cookie(n.replace(/^;?\s*/, ""), "", 0); });
       var c = get();
       if (c) keep(c);
-      if (c === "granted") load(); else stop();
       return { get: get, set: set };
     })();
   </script>

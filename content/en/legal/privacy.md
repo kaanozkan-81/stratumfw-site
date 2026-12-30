@@ -2,9 +2,9 @@
 title: "Privacy Policy"
 lead: "Which information we process on stratumfw.com and in the Stratum products, and why."
 ---
-**Last updated: 29 December 2026**
+**Last updated: 30 December 2026**
 
-This policy explains how Stratum Security ("we") handles information on the **stratumfw.com** website, in the Stratum FW software and in the related services.
+This policy explains how Kaan Özkan ("we"), developer and owner of Stratum FW, handles information on the **stratumfw.com** website, in the Stratum FW software and in the related services. The details required by law, the retention periods and the full list of your rights are in the [Personal data notice (KVKK)](/legal/kvkk/).
 
 ## In short
 
@@ -14,9 +14,7 @@ This policy explains how Stratum Security ("we") handles information on the **st
 
 ## Website
 
-**Google Analytics 4.** We use it to understand how the site is used. It is loaded, and uses cookies, only if you choose **Accept** in the cookie notice. It does not run if you have not chosen yet or have rejected it. The data is processed by Google.
-
-**Our own visit counter.** It runs on our server. It records the page you open, the link you came from, the time you spend on the page, your IP address, browser type, language, time zone and screen size. We do not share these records with third parties or use them for advertising. Your choice decides how the counter works:
+**Our visit counter.** It runs on our own server. It records the page you open, the link you came from, the time you spend on the page, your IP address, browser type, language, time zone and screen size. We do not use these records for advertising or sell them, and we keep them for 6 months at most. Your choice decides how the counter works:
 
 - **You have not chosen yet:** The visit is counted, but the counter stores nothing in your browser.
 - **Accept:** To recognise your browser again, a random number that is valid for one year (`stratum_vid`) is used and, if you came through a campaign link, a `stratum_utm` cookie that is valid for 30 days.
@@ -24,13 +22,15 @@ This policy explains how Stratum Security ("we") handles information on the **st
 
 **Your cookie choice.** We keep it in a `stratum_consent` cookie that is valid for one year and in your browser's local storage (`cookie_consent`). If you change your mind, use the **Cookie preferences** link at the bottom of every page. <button type="button" class="link-btn" data-cookie-settings>Open cookie preferences</button>
 
-**Server logs.** We keep access logs for security, operation and visit statistics: IP address, date and time, requested address and browser information. They do not depend on your cookie choice.
+**Server logs.** We keep access logs for security, operation and visit statistics: IP address, date and time, requested address and browser information. They do not depend on your cookie choice and are kept for 6 months at most.
 
-**Live demo.** It asks for no registration and is read-only. The demo pages are part of the counter and the server logs described above, and follow the cookie choice you make on this site.
+**Cloudflare.** Site traffic passes through Cloudflare for protection against attacks and for speed. Your IP address and connection details may be processed on Cloudflare servers outside Türkiye.
+
+**Live demo.** It asks for no registration and runs on sample data. The demo pages are part of the counter and the server logs described above, and follow the cookie choice you make on this site.
 
 ## Update server
 
-Stratum FW connects to `update.stratumfw.com` for new versions, protection lists and packages. Our server records the IP address and time of this connection and the file that was downloaded. We use this to operate the service, to see which versions are in use and to estimate the number of running installations. The device does not send us the users on your network, the sites they visit or your traffic records.
+Stratum FW connects to `update.stratumfw.com` for new versions, protection lists and packages. Our server records the IP address and time of this connection and the file that was downloaded. We use this to operate the service, to see which versions are in use and to estimate the number of running installations, and keep it for 6 months at most. The device does not send us the users on your network, the sites they visit or your traffic records.
 
 ## Services with an account
 

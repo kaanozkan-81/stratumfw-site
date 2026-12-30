@@ -3,9 +3,9 @@
   <div class="cookie-content">
     <p>
       {{- if $tr -}}
-        Sitemizin nasıl kullanıldığını Google Analytics ve kendi ziyaret sayacımızla ölçüyoruz. Kabul ederseniz tarayıcınızı yeniden tanımak için çerez kullanılır. Reddederseniz ikisi de çalışmaz. <a href="/tr/legal/privacy/">Gizlilik politikası</a>
+        Sitemizin nasıl kullanıldığını kendi ziyaret sayacımızla ölçüyoruz. Kabul ederseniz tarayıcınızı yeniden tanımak için çerez kullanılır. Reddederseniz sayaç durur. <a href="/tr/legal/kvkk/">KVKK aydınlatma metni</a> ve <a href="/tr/legal/privacy/">gizlilik politikası</a>
       {{- else -}}
-        We measure how our site is used with Google Analytics and our own visit counter. If you accept, cookies are used to recognise your browser again. If you reject, neither of them runs. <a href="/legal/privacy/">Privacy policy</a>
+        We measure how our site is used with our own visit counter. If you accept, cookies are used to recognise your browser again. If you reject, the counter stops. <a href="/legal/kvkk/">Personal data notice</a> and <a href="/legal/privacy/">privacy policy</a>
       {{- end -}}
     </p>
     <p class="cookie-now" data-granted="{{ if $tr }}Şu anki seçiminiz: kabul edildi.{{ else }}Your current choice: accepted.{{ end }}" data-denied="{{ if $tr }}Şu anki seçiminiz: reddedildi.{{ else }}Your current choice: rejected.{{ end }}" hidden></p>
