@@ -17,4 +17,6 @@ Source of the [stratumfw.com](https://stratumfw.com/) website, in English and Tu
 
 Contact: [info@stratumfw.com](mailto:info@stratumfw.com)
 
-© 2026 Kaan Özkan
+© 2026 Kaan Özkan. All rights reserved. [Terms of use](https://stratumfw.com/legal/terms/)
+
+© 2026 Kaan Özkan. Tüm hakları saklıdır. [Kullanım koşulları](https://stratumfw.com/tr/legal/terms/)
