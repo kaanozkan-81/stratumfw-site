@@ -43,4 +43,4 @@ Birden fazla internet hattına (Multi-WAN) sahip yapılarda artık yalnızca hat
 
 ### Hemen Güncelleyin veya Tarayıcıda Canlı Deneyin
 
-Mevcut [Stratum Firewall TR](https://stratumfw.com/tr/) kurulumlarınızı yönetim panelindeki **Sistem > Güncelleme** ekranından otomatik ZFS önyükleme ortamı (Boot Environment) yedeğiyle saniyeler içinde en güncel imzalı sürüme yükseltebilirsiniz. Henüz kurulum yapmadıysanız [Canlı Demo](https://demo.stratumfw.com/) üzerinden gerçek FreeBSD 15.1 sanal makinesine bağlanabilir veya [İndir](https://stratumfw.com/tr/download/) sayfasından kurulum imajlarını edinebilirsiniz.
+Mevcut [Stratum Firewall TR](https://stratumfw.com/tr/) kurulumlarınızı yönetim panelindeki **Sistem > Güncelleme** ekranından otomatik ZFS önyükleme ortamı (Boot Environment) yedeğiyle saniyeler içinde en güncel imzalı sürüme yükseltebilirsiniz. Henüz kurulum yapmadıysanız [Canlı Demo](https://demo.stratumfw.com/) üzerinde panelin gerçek ekranlarını örnek verilerle gezebilir veya [İndir](https://stratumfw.com/tr/download/) sayfasından kurulum imajlarını edinebilirsiniz.

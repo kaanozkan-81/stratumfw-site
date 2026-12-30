@@ -43,4 +43,4 @@ Two quality-of-life improvements make multi-admin operations smoother ([Changelo
 
 ### Upgrade Today or Test-Drive the Live Demo
 
-Existing [Stratum Firewall](https://stratumfw.com/) appliances can upgrade to the latest signed release directly from **System > Update**, which automatically snapshots the current system into a ZFS boot environment before applying the signed update. Want to explore the interface first? Jump into our isolated FreeBSD 15.1 [Live Demo](https://demo.stratumfw.com/) or grab the installer images from the [Download](https://stratumfw.com/download/) page.
+Existing [Stratum Firewall](https://stratumfw.com/) appliances can upgrade to the latest signed release directly from **System > Update**, which automatically snapshots the current system into a ZFS boot environment before applying the signed update. Want to explore the interface first? Walk through the panel with sample data in the [Live Demo](https://demo.stratumfw.com/) or grab the installer images from the [Download](https://stratumfw.com/download/) page.

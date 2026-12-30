@@ -34,4 +34,4 @@ Connecting a secondary cable modem, Starlink dish, or 4G/5G LTE cellular router 
 
 ### Update to or Test Live in Your Browser
 
-Existing systems can upgrade to the latest signed release under **System -> Update** (or via signed `.sfu` offline bundle) with an automatic ZFS Boot Environment snapshot. Explore the live FreeBSD 15.1 appliance at [demo.stratumfw.com](https://demo.stratumfw.com/) or download installers from the [Download](https://stratumfw.com/download/) page.
+Existing systems can upgrade to the latest signed release under **System -> Update** (or via signed `.sfu` offline bundle) with an automatic ZFS Boot Environment snapshot. Walk through the panel with sample data at [demo.stratumfw.com](https://demo.stratumfw.com/) or download installers from the [Download](https://stratumfw.com/download/) page.

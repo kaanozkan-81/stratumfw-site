@@ -53,6 +53,16 @@ sections:
 <div class="si-two"><div><h4>Web Filter: worldwide lists, with a layer for Türkiye on top</h4><p>International lists with hundreds of thousands of addresses work together with the daily list we make for Türkiye.</p><ul><li>Two separate AI models read the page of a site. Both must reach the same result.</li><li>Betting sites that change their number are blocked together with their next addresses. About 450 betting families are recognised by name.</li><li>Public bodies and the best-known clean sites cannot get into a dangerous category.</li><li>The list is signed. A list with a wrong signature is not used.</li></ul></div><div><h4>Threat hunter: watches sites as they open</h4><p>Fraud sites often live for only a few days. By the time they reach the ready-made lists, the damage may be done. The hunter looks for them as soon as they open.</p><ul><li>Watches new site certificates and newly registered domain names all day.</li><li>Picks out names that imitate banks, public services, carriers and shops.</li><li>Opens the page and reads it. A suspicious name alone is not enough.</li><li><strong>It blocks now.</strong> The finds it is surest of reach the firewall once an hour. In its first three days it caught 12 sites before they were on the list of USOM, Türkiye’s national cyber incident response centre.</li><li>It is on trial and comes switched off. Turn on <strong>Stratum Threat Hunter</strong> under Security &gt; DNS Security.</li></ul></div></div>
 <p class="si-note">Figures as of 28 December 2026; the 69% as of 26 December 2026. The sites to review are chosen from Google’s Chrome UX Report (CC BY 4.0). Your firewall only downloads the list: visited sites and user data are never sent to us.</p>
 </section>
+<h3 class="dl-cl-ver">0.55.32 – 0.55.34 — 29 December 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>New installation files:</strong> the ISO and IMG are now version 0.55.34.</li>
+<li><strong>The filters apply to devices that use Download Control as well.</strong> A browser that used the firewall as its proxy got around the Web Filter, DNS Security and Safe Search. This is fixed: the policy of the device’s network, user or group applies.</li>
+<li>A blocked site shows the warning page through the proxy too, over HTTPS as well. These visits are recorded under the device’s own address.</li>
+<li><strong>DNS answers within seconds when it has to start again.</strong> With large lists, this could take up to 2.5 minutes on a small processor. The large lists are now loaded while DNS answers. Until they are loaded, a few minutes at most, they do not block yet. Your own lists and small lists work from the first second.</li>
+<li>On firewalls without enough free memory, DNS starts as before.</li>
+<li>Web Filter &gt; Lists and settings fits the screen, and sites found by keywords have a table of their own.</li>
+<li>If you come from 0.55.31 or earlier, press <strong>Apply changes</strong> after the update. DNS and the proxy start again once.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.28 – 0.55.31 — 28 December 2026</h3>
 <ul class="dl-cl-list">
 <li><strong>High Availability: the VPN comes back by itself after a takeover.</strong> In our test, the VPN was running on the secondary 25 seconds after the primary lost its power. Handing back took 5 seconds. The password was not asked again.</li>

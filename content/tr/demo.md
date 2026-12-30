@@ -3,7 +3,7 @@ title: "Canlı demo"
 h1: "Paneli kurmadan gezin"
 seo_title: "Stratum FW Canlı Demo: Güvenlik Duvarını Tarayıcıda Deneyin"
 description: "Stratum FW panelini tarayıcınızda gezin. Kurulum, kayıt ve parola gerekmez."
-lead: "Demo, gerçek bir Stratum FW panelidir ve doğrudan Dashboard ile açılır. Salt okunur çalışır, istediğiniz sayfayı gezebilirsiniz."
+lead: "Demoda panelin gerçek ekranlarını örnek verilerle gezersiniz. Doğrudan Dashboard ile açılır, telefonda da çalışır. İstediğiniz yere tıklayın, değişiklikler kaydedilmez."
 actions:
   - { t: "Canlı demoyu açın", u: "https://demo.stratumfw.com" }
 hero_img: "home/dashboard-960.webp"

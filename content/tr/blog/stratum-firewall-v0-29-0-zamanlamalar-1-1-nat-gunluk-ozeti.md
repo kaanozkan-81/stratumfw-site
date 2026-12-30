@@ -38,4 +38,4 @@ Dahili hoparlöre (PC speaker) sahip fiziksel x86-64 güvenlik duvarı cihazlar�
 
 ### Hemen Yükseltin veya Tarayıcıda Canlı Deneyin
 
-Kurulu sistemlerinizi yönetim panelindeki **Sistem -> Güncelleme** menüsünden otomatik ZFS önyükleme ortamı yedeğiyle saniyeler içinde en güncel imzalı sürüme yükseltebilirsiniz. Henüz denemediyseniz [Canlı Demo](https://demo.stratumfw.com/) üzerindeki gerçek FreeBSD 15.1 sanal makinesine bağlanabilir veya [İndir](https://stratumfw.com/tr/download/) sayfasından kurulum imajlarını edinebilirsiniz.
+Kurulu sistemlerinizi yönetim panelindeki **Sistem -> Güncelleme** menüsünden otomatik ZFS önyükleme ortamı yedeğiyle saniyeler içinde en güncel imzalı sürüme yükseltebilirsiniz. Henüz denemediyseniz [Canlı Demo](https://demo.stratumfw.com/) üzerinde panelin gerçek ekranlarını örnek verilerle gezebilir veya [İndir](https://stratumfw.com/tr/download/) sayfasından kurulum imajlarını edinebilirsiniz.

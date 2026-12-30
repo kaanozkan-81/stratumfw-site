@@ -53,6 +53,16 @@ sections:
 <div class="si-two"><div><h4>Web Filter: dünya listeleri, üstüne Türkiye katmanı</h4><p>Yüz binlerce adres içeren uluslararası listeler, Türkiye için hazırladığımız günlük listeyle birlikte çalışır.</p><ul><li>Sitenin sayfasını iki ayrı yapay zekâ modeli okur. Karar için ikisinin de aynı sonuca varması gerekir.</li><li>Numara değiştiren bahis siteleri, sıradaki adresleriyle birlikte engellenir. Yaklaşık 450 bahis ailesi adından tanınır.</li><li>Kamu kurumları ve en çok bilinen temiz siteler tehlikeli bir kategoriye giremez.</li><li>Liste imzalıdır. İmzası tutmayan liste kullanılmaz.</li></ul></div><div><h4>Zararlı içerik avcısı: yeni açılan siteleri izler</h4><p>Dolandırıcılık siteleri çoğu zaman birkaç gün yaşar. Hazır listelere girdiklerinde iş işten geçmiş olabilir. Avcı onları açıldıkları anda arar.</p><ul><li>Yeni alınan site sertifikalarını ve yeni kaydedilen alan adlarını gün boyu izler.</li><li>Banka, kamu kurumu, kargo ve alışveriş sitelerini taklit eden adları ayırır.</li><li>Sayfayı açıp okur. Şüpheli bir ad tek başına yeterli sayılmaz.</li><li><strong>Artık engelliyor.</strong> En emin olduğu siteler saatte bir güvenlik duvarına ulaşır. İlk üç gününde 12 siteyi, USOM listesine girmeden önce yakaladı.</li><li>Deneme aşamasındadır ve kapalı gelir. Security &gt; DNS Security sayfasında <strong>Stratum Threat Hunter</strong> ile açılır.</li></ul></div></div>
 <p class="si-note">Rakamlar 28 Aralık 2026, %69 oranı 26 Aralık 2026 tarihlidir. İncelenecek siteler Google’ın Chrome UX Report verisinden seçilir (CC BY 4.0). Güvenlik duvarınız listeyi yalnızca indirir: ziyaret edilen siteler ve kullanıcı bilgileri bize gönderilmez.</p>
 </section>
+<h3 class="dl-cl-ver">0.55.32 – 0.55.34 — 29 Aralık 2026</h3>
+<ul class="dl-cl-list">
+<li><strong>Yeni kurulum dosyaları:</strong> ISO ve IMG artık 0.55.34 sürümüdür.</li>
+<li><strong>Download Control kullanan cihazlarda da filtreler geçerlidir.</strong> Güvenlik duvarını proxy olarak kullanan bir tarayıcı Web Filter, DNS Security ve Safe Search’ü atlıyordu, bu düzeltildi. Cihaza, ağının, kullanıcısının veya grubunun politikası uygulanır.</li>
+<li>Engellenen site proxy üzerinden de uyarı sayfasını gösterir, HTTPS dahil. Bu ziyaretler cihazın kendi adresiyle kaydedilir.</li>
+<li><strong>DNS, yeniden başlarken saniyeler içinde yanıt verir.</strong> Büyük listeler açıkken küçük işlemcili cihazlarda bekleme 2,5 dakikayı bulabiliyordu. Büyük listeler artık DNS yanıt verirken yüklenir. Yüklenene kadar, en çok birkaç dakika, engelleme yapmazlar. Kendi listeleriniz ve küçük listeler ilk saniyeden itibaren çalışır.</li>
+<li>Boş belleği yetersiz olan cihazlarda DNS eskisi gibi başlar.</li>
+<li>Web Filter &gt; Lists and settings sayfası ekrana sığar. Anahtar kelimeyle bulunan siteler ayrı bir tabloda gösterilir.</li>
+<li>0.55.31 veya daha eski bir sürümden geçiyorsanız güncellemeden sonra <strong>Apply changes</strong> düğmesine basın. DNS ve proxy bir kez yeniden başlar.</li>
+</ul>
 <h3 class="dl-cl-ver">0.55.28 – 0.55.31 — 28 Aralık 2026</h3>
 <ul class="dl-cl-list">
 <li><strong>High Availability: VPN, devralmadan sonra kendiliğinden geri gelir.</strong> Testimizde yedek cihaz, ana cihazın elektriği kesildikten 25 saniye sonra VPN’i sürdürdü. Görev geri verilirken 5 saniye sürdü. Parola yeniden sorulmadı.</li>

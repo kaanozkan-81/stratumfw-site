@@ -38,4 +38,4 @@ Bare-metal x86-64 appliances equipped with a PC speaker now play rising start-up
 
 ### Upgrade in Seconds or Explore Live
 
-Installed appliances can upgrade to the latest signed release via **System -> Update** with an automatic bootable ZFS Boot Environment snapshot. New to Stratum? Test-drive the live FreeBSD 15.1 VM at [demo.stratumfw.com](https://demo.stratumfw.com/) or grab the installers on the [Download](https://stratumfw.com/download/) page.
+Installed appliances can upgrade to the latest signed release via **System -> Update** with an automatic bootable ZFS Boot Environment snapshot. New to Stratum? Walk through the panel with sample data at [demo.stratumfw.com](https://demo.stratumfw.com/) or grab the installers on the [Download](https://stratumfw.com/download/) page.
